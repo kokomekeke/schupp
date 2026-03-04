@@ -1,36 +1,19 @@
-# app/api.py
 from fastapi import FastAPI
-from fastapi.middleware.cors import CORSMiddleware
-
-from src.quote_backend.schemas import QuoteGenerateIn, QuoteGenerateOut, QuoteOut, TotalsOut
-from src.quote_backend.pricing import compute_lines
-from src.quote_backend.prompt import build_prompt, PROMPT_VERSION
-# from llm.fake import FakeLLMClient
-from .settings import get_settings
 from .llm.factory import get_llm
-settings = get_settings()
+from .schemas import QuoteGenerateIn, QuoteGenerateOut, QuoteOut
+from .pricing import compute_lines
+from .prompt import build_prompt, PROMPT_VERSION
 
-print(settings.GEMINI_MODEL)
-
+app = FastAPI()
 llm = get_llm()
-print(f"using LLM provider: {llm.name}")
-app = FastAPI(title="Quote Generator API", version="0.1.0")
 
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["*"],  # élesben szűkítsd le
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
-)
-
-# llm = FakeLLMClient()
-
+@app.get("/health")
+def health():
+    return {"ok": True, "llm": llm.name}
 
 @app.post("/v1/quotes/generate", response_model=QuoteGenerateOut)
 async def generate_quote(payload: QuoteGenerateIn):
-    computed_items, totals = compute_lines(payload.items, payload.discount_percent)
-    totals = TotalsOut(**{**totals.model_dump(), "currency": payload.currency})
+    computed_items, totals = compute_lines(payload.items, payload.discount_percent, payload.currency)
 
     prompt = build_prompt(payload, computed_items, totals)
     llm_result = await llm.generate_json(system=prompt["system"], user=prompt["user"])
@@ -48,10 +31,8 @@ async def generate_quote(payload: QuoteGenerateIn):
 
     return QuoteGenerateOut(
         quote=quote,
-        cover_letter_markdown=llm_result.get("cover_letter_markdown", ""),
+        cover_letter_markdown=llm_result.get("cover_letter_markdown", "") or "",
         missing_fields=llm_result.get("missing_fields", []) or [],
         prompt_version=PROMPT_VERSION,
         llm_provider=llm.name
     )
-
-
