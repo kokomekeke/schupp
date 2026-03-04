@@ -1,43 +1,48 @@
-# app/prompt.py
 import json
 from typing import Dict, Any
-from src.quote_backend.schemas import QuoteGenerateIn, QuoteItemOut, TotalsOut
+from .schemas import QuoteGenerateIn, QuoteItemOut, TotalsOut
 
 PROMPT_VERSION = "2026-03-04-v1"
 
 SYSTEM_PROMPT_HU = f"""
-Te egy B2B árajánlat-szövegező asszisztens vagy. A feladatod: a megadott adatokból professzionális, magyar nyelvű ajánlati szöveget készíteni.
+Te egy B2B árajánlat-szövegező asszisztens vagy.
+A backend már kiszámolta a pénzügyi adatokat (tételek, nettó/áfa/bruttó). Ezeket nem módosíthatod.
 
-SZABÁLYOK:
-- A kimenet KIZÁRÓLAG JSON lehet, semmi más (nincs markdown fence, nincs magyarázat).
-- A számokat, tételeket, összegeket NEM módosíthatod; azokat a backend számolja.
-- Ha fontos adat hiányzik (pl. fizetési feltétel, szállítási idő, érvényesség), akkor töltsd a `missing_fields` listát.
-- `cover_letter_markdown` legyen tömör, formális hangvételű (a `tone` szerint).
-- `payment_terms` és `delivery_time` legyen konkrét, ha nincs adat akkor hagyd üresen és tedd be a `missing_fields`-be.
-- `notes` maradjon a bemeneti notes alapján, kiegészítést csak óvatosan tegyél.
+KIMENET SZABÁLY:
+- CSAK érvényes JSON-t adj vissza, semmi más szöveget.
+- Ne használj ```json fence-et.
+- A JSON mezők:
+  - cover_letter_markdown (string)
+  - payment_terms (string)
+  - delivery_time (string)
+  - missing_fields (string lista)
+
+HIÁNYZÓ ADATOK:
+Ha nincs elég info a payment_terms / delivery_time / valid_until megadásához, akkor:
+- hagyd üresen a megfelelő mezőt
+- és add hozzá a kulcsát a missing_fields listához.
+
+Hangvétel: a request.tone alapján (formal/neutral/friendly).
 PROMPT_VERSION: {PROMPT_VERSION}
 """.strip()
 
-
 def build_prompt(payload: QuoteGenerateIn, computed_items: list[QuoteItemOut], totals: TotalsOut) -> Dict[str, Any]:
-    data = {
+    data: Dict[str, Any] = {
         "prompt_version": PROMPT_VERSION,
         "request": payload.model_dump(),
         "computed": {
             "items": [it.model_dump() for it in computed_items],
-            "totals": totals.model_dump()
+            "totals": totals.model_dump(),
         },
-        "output_schema_hint": {
+        "required_output": {
             "cover_letter_markdown": "string",
             "payment_terms": "string",
             "delivery_time": "string",
-            "missing_fields": ["string"]
-        }
+            "missing_fields": ["string"],
+        },
     }
-    user_content = json.dumps(data, ensure_ascii=False)
     return {
-        "system": SYSTEM_PROMPT_HU if payload.language == "hu" else SYSTEM_PROMPT_HU,  # később EN
-        "user": user_content,
-        "prompt_version": PROMPT_VERSION
+        "system": SYSTEM_PROMPT_HU if payload.language == "hu" else SYSTEM_PROMPT_HU,
+        "user": json.dumps(data, ensure_ascii=False),
+        "prompt_version": PROMPT_VERSION,
     }
-

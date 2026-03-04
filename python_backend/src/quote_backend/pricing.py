@@ -10,7 +10,7 @@ def money(x: Decimal) -> Decimal:
     return x.quantize(Q, rounding=ROUND_HALF_UP)
 
 
-def compute_lines(items: List[QuoteItemIn], discount_percent: Decimal) -> Tuple[List[QuoteItemOut], TotalsOut]:
+def compute_lines(items: List[QuoteItemIn], discount_percent: Decimal, currency: str):
     # Alap megközelítés: kedvezmény arányosan a nettó sorokra
     lines_net = []
     for it in items:
@@ -48,7 +48,7 @@ def compute_lines(items: List[QuoteItemIn], discount_percent: Decimal) -> Tuple[
         net=money(total_net),
         vat=money(total_vat),
         gross=money(total_net + total_vat),
-        currency="HUF"
+        currency=currency
     )
     return out_items, totals
 
