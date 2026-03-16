@@ -1,15 +1,25 @@
-from fastapi import FastAPI
+import os
+from typing import List
+import tempfile
+from fastapi import FastAPI, UploadFile, File, HTTPException
+from pydantic import ValidationError
 from .llm.factory import get_llm
-from .schemas import QuoteGenerateIn, QuoteGenerateOut, QuoteOut
+from .schemas import QuoteGenerateIn, QuoteGenerateOut, QuoteOut, TenderAnalysisOut
 from .pricing import compute_lines
-from .prompt import build_prompt, PROMPT_VERSION
+from .prompt import build_prompt, PROMPT_VERSION, load_master_prompt
+from .settings import get_settings
 
+
+PROMPT_VERSION = "lakatos-json-v2"
 app = FastAPI()
 llm = get_llm()
+settings = get_settings()
+
 
 @app.get("/health")
 def health():
     return {"ok": True, "llm": llm.name}
+
 
 @app.post("/v1/quotes/generate", response_model=QuoteGenerateOut)
 async def generate_quote(payload: QuoteGenerateIn):
@@ -36,3 +46,83 @@ async def generate_quote(payload: QuoteGenerateIn):
         prompt_version=PROMPT_VERSION,
         llm_provider=llm.name
     )
+
+
+@app.post("/v1/tender/analyze", response_model=TenderAnalysisOut)
+async def analyze_tender(
+    pdfs: List[UploadFile] = File(...),
+):
+    if len(pdfs) != 3:
+        raise HTTPException(status_code=400, detail="Exactly 3 PDF files are required.")
+
+    temp_paths: List[str] = []
+
+    try:
+        for pdf in pdfs:
+            if not pdf.filename or not pdf.filename.lower().endswith(".pdf"):
+                raise HTTPException(status_code=400, detail=f"Invalid PDF file: {pdf.filename}")
+
+            with tempfile.NamedTemporaryFile(delete=False, suffix=".pdf") as tmp:
+                content = await pdf.read()
+                tmp.write(content)
+                temp_paths.append(tmp.name)
+
+        master_prompt = load_master_prompt(settings.PROMPT_FILE)
+
+        user_message = (
+            "Elemezd a csatolt 3 tender PDF-et a master prompt szerint, "
+            "és adj vissza egyetlen valid JSON objektumot. "
+            "A PDF-ek az elsődleges források. "
+            "A pozícióleírásokat a lehető legpontosabban vedd át."
+        )
+
+        raw = await llm.generate_json_from_pdfs(
+            system=master_prompt,
+            user=user_message,
+            pdf_paths=temp_paths,
+            response_schema=TenderAnalysisOut,
+        )
+
+        try:
+            result = TenderAnalysisOut.model_validate({
+                **raw,
+                "prompt_version": PROMPT_VERSION,
+                "llm_provider": llm.name,
+            })
+        except ValidationError as e:
+            raise HTTPException(status_code=500, detail=f"Invalid LLM JSON output: {e}")
+
+        return result
+
+    finally:
+        for path in temp_paths:
+            try:
+                os.remove(path)
+            except OSError:
+                pass
+
+
+@app.post("/v1/tender/analyze-local", response_model=TenderAnalysisOut)
+async def analyze_tender_local():
+    master_prompt = load_master_prompt(settings.PROMPT_FILE)
+
+    pdf_paths = [
+        "prompts/Leistungsverzeichnis_komplett_1.pdf",
+        "prompts/Leistungsverzeichnis_komplett_2.pdf",
+        "prompts/Leistungsverzeichnis_komplett_3.pdf",
+    ]
+
+    raw = await llm.generate_json_from_pdfs(
+        system=master_prompt,
+        user="Analyze the attached 3 tender PDFs and return only valid JSON.",
+        pdf_paths=pdf_paths,
+        response_schema=TenderAnalysisOut,
+    )
+
+    return TenderAnalysisOut.model_validate({
+        **raw,
+        "prompt_version": PROMPT_VERSION,
+        "llm_provider": llm.name,
+    })
+
+

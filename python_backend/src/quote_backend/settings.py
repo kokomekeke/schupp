@@ -15,8 +15,14 @@ class Settings:
 
     DEBUG: bool = os.getenv("DEBUG", "false").lower() == "true"
 
+    PROMPT_FILE: str = os.getenv(
+        "PROMPT_FILE",
+        "prompts/lakatos_acelszerkezet_master_prompt_json_v2.txt"
+    )
+
 
 @lru_cache
 def get_settings() -> Settings:
     return Settings()
+
 

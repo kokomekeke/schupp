@@ -1,6 +1,7 @@
 import json
 from typing import Dict, Any
 from .schemas import QuoteGenerateIn, QuoteItemOut, TotalsOut
+from pathlib import Path
 
 PROMPT_VERSION = "2026-03-04-v1"
 
@@ -26,6 +27,7 @@ Hangvétel: a request.tone alapján (formal/neutral/friendly).
 PROMPT_VERSION: {PROMPT_VERSION}
 """.strip()
 
+
 def build_prompt(payload: QuoteGenerateIn, computed_items: list[QuoteItemOut], totals: TotalsOut) -> Dict[str, Any]:
     data: Dict[str, Any] = {
         "prompt_version": PROMPT_VERSION,
@@ -46,3 +48,15 @@ def build_prompt(payload: QuoteGenerateIn, computed_items: list[QuoteItemOut], t
         "user": json.dumps(data, ensure_ascii=False),
         "prompt_version": PROMPT_VERSION,
     }
+
+
+def load_master_prompt(prompt_file: str) -> str:
+    path = Path(prompt_file)
+    if not path.exists():
+        raise FileNotFoundError(f"Prompt file not found: {path}")
+    return path.read_text(encoding="utf-8")
+
+
+
+
+
