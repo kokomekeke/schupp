@@ -8,7 +8,7 @@ from .schemas import QuoteGenerateIn, QuoteGenerateOut, QuoteOut, TenderAnalysis
 from .pricing import compute_lines
 from .prompt import build_prompt, PROMPT_VERSION, load_master_prompt
 from .settings import get_settings
-
+MAX_PDFS = 10
 
 PROMPT_VERSION = "lakatos-json-v2"
 app = FastAPI()
@@ -52,12 +52,24 @@ async def generate_quote(payload: QuoteGenerateIn):
 async def analyze_tender(
     pdfs: List[UploadFile] = File(...),
 ):
-    if len(pdfs) != 3:
-        raise HTTPException(status_code=400, detail="Exactly 3 PDF files are required.")
+    if len(pdfs) < 1:
+        raise HTTPException(
+            status_code=400,
+            detail="At least one PDF file is required."
+        )
+
+    if len(pdfs) > MAX_PDFS:
+        raise HTTPException(
+            status_code=400,
+            detail=f"Too many PDF files. Maximum allowed: {MAX_PDFS}"
+        )
 
     temp_paths: List[str] = []
 
     try:
+        # ===========================
+        # 1. PDF-ek mentése
+        # ===========================
         for pdf in pdfs:
             if not pdf.filename or not pdf.filename.lower().endswith(".pdf"):
                 raise HTTPException(status_code=400, detail=f"Invalid PDF file: {pdf.filename}")
@@ -67,6 +79,9 @@ async def analyze_tender(
                 tmp.write(content)
                 temp_paths.append(tmp.name)
 
+        # ===========================
+        # 2. Prompt betöltése
+        # ===========================
         master_prompt = load_master_prompt(settings.PROMPT_FILE)
 
         user_message = (
@@ -76,21 +91,41 @@ async def analyze_tender(
             "A pozícióleírásokat a lehető legpontosabban vedd át."
         )
 
-        raw = await llm.generate_json_from_pdfs(
-            system=master_prompt,
-            user=user_message,
-            pdf_paths=temp_paths,
-            response_schema=TenderAnalysisOut,
-        )
+        # ===========================
+        # 3. Kritikus LLM rész
+        # ===========================
 
         try:
+            raw = await llm.generate_json_from_pdfs(
+                system=master_prompt,
+                user=user_message,
+                pdf_paths=temp_paths,
+                response_schema=TenderAnalysisOut,
+            )
+
             result = TenderAnalysisOut.model_validate({
                 **raw,
                 "prompt_version": PROMPT_VERSION,
                 "llm_provider": llm.name,
             })
-        except ValidationError as e:
-            raise HTTPException(status_code=500, detail=f"Invalid LLM JSON output: {e}")
+
+        except ValueError as e:
+            raise HTTPException(
+                status_code=500,
+                detail=f"LLM returned invalid data: {str(e)}"
+            )
+
+        except RuntimeError as e:
+            raise HTTPException(
+                status_code=502,
+                detail=f"LLM backend error: {str(e)}"
+            )
+
+        except Exception as e:
+            raise HTTPException(
+                status_code=500,
+                detail=f"Unexpected pipeline error: {str(e)}"
+            )
 
         return result
 
@@ -102,7 +137,7 @@ async def analyze_tender(
                 pass
 
 
-@app.post("/v1/tender/analyze-local", response_model=TenderAnalysisOut)
+@app.post("/v1/tender/analyze-local-test", response_model=TenderAnalysisOut)
 async def analyze_tender_local():
     master_prompt = load_master_prompt(settings.PROMPT_FILE)
 
