@@ -195,3 +195,115 @@ class QuoteGenerateOut(BaseModel):
     missing_fields: List[str] = []
     prompt_version: str
     llm_provider: str
+
+
+class ExtractionProjectSummary(BaseModel):
+    project_name: str = ""
+    site_location: str = ""
+    project_type: str = ""
+    main_work_items: List[str] = Field(default_factory=list)
+    surface_treatment: List[str] = Field(default_factory=list)
+    special_requirements: List[str] = Field(default_factory=list)
+
+
+class ExtractedPosition(BaseModel):
+    position_no: str
+    source_description_verbatim: str
+    quantity: Decimal
+    unit: str
+    material_spec: str = ""
+    special_requirements: List[str] = Field(default_factory=list)
+
+
+class ExtractionResult(BaseModel):
+    project_summary: ExtractionProjectSummary
+    positions: List[ExtractedPosition]
+    missing_information: List[str] = Field(default_factory=list)
+    warnings: List[str] = Field(default_factory=list)
+
+
+class NormalizedProjectSummary(BaseModel):
+    project_name: str = ""
+    site_location: str = ""
+    project_type: str = ""
+
+
+class NormalizedPosition(BaseModel):
+    position_no: str
+    source_description_verbatim: str
+    quantity: Decimal
+    unit: str
+    material_spec: str = ""
+    work_category: Literal["material", "workshop", "installation", "other"]
+    material_category: Literal["standard_steel", "s355", "stainless_v2a", "stainless_v4a", "aluminium", "other"]
+    surface_treatment: Literal["none", "painted", "powder_coated", "galvanized", "fire_protection", "mixed"]
+    fabrication_complexity: Literal["low", "medium", "high"]
+    installation_complexity: Literal["low", "medium", "high"]
+    requires_engineering: bool
+    requires_documentation: bool
+    requires_transport: bool
+    assumptions: List[str] = Field(default_factory=list)
+    risk_flags: List[str] = Field(default_factory=list)
+
+
+class NormalizationResult(BaseModel):
+    project_summary: NormalizedProjectSummary
+    normalized_positions: List[NormalizedPosition]
+    missing_information: List[str] = Field(default_factory=list)
+    warnings: List[str] = Field(default_factory=list)
+
+
+class UnitCosts(BaseModel):
+    material_eur_per_unit: Decimal = Decimal("0")
+    workshop_eur_per_unit: Decimal = Decimal("0")
+    installation_eur_per_unit: Decimal = Decimal("0")
+    other_eur_per_unit: Decimal = Decimal("0")
+
+
+class CalculationBasis(BaseModel):
+    estimated_weight_kg: Decimal = Decimal("0")
+    estimated_surface_m2: Decimal = Decimal("0")
+    estimated_weld_length_m: Decimal = Decimal("0")
+    estimated_installation_hours: Decimal = Decimal("0")
+    material_price_reference: str = ""
+    labour_price_reference: str = ""
+
+
+class LineTotals(BaseModel):
+    material_total_eur: Decimal = Decimal("0")
+    workshop_total_eur: Decimal = Decimal("0")
+    installation_total_eur: Decimal = Decimal("0")
+    other_total_eur: Decimal = Decimal("0")
+    line_total_eur: Decimal = Decimal("0")
+
+
+class PricedPosition(BaseModel):
+    position_no: str
+    unit_costs: UnitCosts
+    line_totals: LineTotals
+    calculation_basis: CalculationBasis
+    assumptions: List[str] = Field(default_factory=list)
+    risk_flags: List[str] = Field(default_factory=list)
+
+
+class PricingTotals(BaseModel):
+    material_total_eur: Decimal = Decimal("0")
+    workshop_total_eur: Decimal = Decimal("0")
+    installation_total_eur: Decimal = Decimal("0")
+    other_total_eur: Decimal = Decimal("0")
+    net_total_eur: Decimal = Decimal("0")
+    vat_percent: Decimal = Decimal("19")
+    vat_eur: Decimal = Decimal("0")
+    gross_total_eur: Decimal = Decimal("0")
+
+
+class PricingResult(BaseModel):
+    positions: List[PricedPosition]
+    totals: PricingTotals
+    warnings: List[str] = Field(default_factory=list)
+
+
+class TenderPipelineResult(BaseModel):
+    extracted: ExtractionResult
+    normalized: NormalizationResult
+    priced: PricingResult

@@ -1,19 +1,30 @@
+import json
 import os
-from typing import List
 import tempfile
+import uuid
+from pathlib import Path
+from typing import List
+
 from fastapi import FastAPI, UploadFile, File, HTTPException
-from pydantic import ValidationError
+from fastapi.responses import FileResponse
+
 from .llm.factory import get_llm
-from .schemas import QuoteGenerateIn, QuoteGenerateOut, QuoteOut, TenderAnalysisOut
+from .prompt_loader import load_prompt
+from .schemas import QuoteGenerateIn, QuoteGenerateOut, QuoteOut, TenderAnalysisOut, TenderPipelineResult
+from .services.tender_pipeline import TenderPipeline
 from .pricing import compute_lines
 from .prompt import build_prompt, PROMPT_VERSION, load_master_prompt
 from .settings import get_settings
+
 MAX_PDFS = 10
 
 PROMPT_VERSION = "lakatos-json-v2"
 app = FastAPI()
 llm = get_llm()
 settings = get_settings()
+
+RESULT_DIR = Path("generated_results")
+RESULT_DIR.mkdir(exist_ok=True)
 
 
 @app.get("/health")
@@ -82,32 +93,22 @@ async def analyze_tender(
         # ===========================
         # 2. Prompt betöltése
         # ===========================
-        master_prompt = load_master_prompt(settings.PROMPT_FILE)
+        extraction_prompt = load_prompt(settings.EXTRACTION_PROMPT_FILE)
+        normalization_prompt = load_prompt(settings.NORMALIZATION_PROMPT_FILE)
+        pricing_prompt = load_prompt(settings.PRICING_PROMPT_FILE)
 
-        user_message = (
-            "Elemezd a csatolt 3 tender PDF-et a master prompt szerint, "
-            "és adj vissza egyetlen valid JSON objektumot. "
-            "A PDF-ek az elsődleges források. "
-            "A pozícióleírásokat a lehető legpontosabban vedd át."
+        pipeline = TenderPipeline(
+            llm=llm,
+            extraction_prompt=extraction_prompt,
+            normalization_prompt=normalization_prompt,
+            pricing_prompt=pricing_prompt,
         )
 
         # ===========================
         # 3. Kritikus LLM rész
         # ===========================
-
         try:
-            raw = await llm.generate_json_from_pdfs(
-                system=master_prompt,
-                user=user_message,
-                pdf_paths=temp_paths,
-                response_schema=TenderAnalysisOut,
-            )
-
-            result = TenderAnalysisOut.model_validate({
-                **raw,
-                "prompt_version": PROMPT_VERSION,
-                "llm_provider": llm.name,
-            })
+            result: TenderPipelineResult = await pipeline.run(temp_paths)
 
         except ValueError as e:
             raise HTTPException(
@@ -126,8 +127,33 @@ async def analyze_tender(
                 status_code=500,
                 detail=f"Unexpected pipeline error: {str(e)}"
             )
+        job_id = str(uuid.uuid4())
 
-        return result
+        extracted_path = RESULT_DIR / f"{job_id}_extracted.json"
+        normalized_path = RESULT_DIR / f"{job_id}_normalized.json"
+        priced_path = RESULT_DIR / f"{job_id}_priced.json"
+
+        extracted_path.write_text(
+            json.dumps(result.extracted.model_dump(), ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
+        normalized_path.write_text(
+            json.dumps(result.normalized.model_dump(), ensure_ascii=False, indent=2),
+            encodings="utf-8",
+        )
+        priced_path.write_text(
+            json.dumps(result.priced.model_dump(), ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
+
+        return {
+            "job_id": job_id,
+            "downloads": {
+                "extracted": f"/v1/tender/download/{job_id}_extracted.json",
+                "normalized": f"/v1/tender/download/{job_id}_normalized.json",
+                "priced": f"/v1/tender/download/{job_id}_priced.json",
+            }
+        }
 
     finally:
         for path in temp_paths:
@@ -135,6 +161,19 @@ async def analyze_tender(
                 os.remove(path)
             except OSError:
                 pass
+
+
+@app.get("/v1/tender/download/{filename}")
+async def download_tender_result(filename: str):
+    file_path = RESULT_DIR / filename
+    if not file_path.exists():
+        raise HTTPException(status_code=404, detail="Result file not found.")
+
+    return FileResponse(
+        path=file_path,
+        media_type="application/json",
+        filename=filename,
+    )
 
 
 @app.post("/v1/tender/analyze-local-test", response_model=TenderAnalysisOut)

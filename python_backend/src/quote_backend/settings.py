@@ -18,15 +18,15 @@ class Settings:
 
     EXTRACTION_PROMPT_FILE: str = os.getenv(
         "NORMALIZATION_PROMPT_FILE",
-        "src/quote_backend/prompts/extraction_prompt.txt"
+        "prompts/extraction_prompt.txt"
     )
     NORMALIZATION_PROMPT_FILE: str = os.getenv(
         "NORMALIZATION_PROMPT_FILE",
-        "src/quote_backend/prompts/normalization_prompt.txt",
+        "prompts/normalization_prompt.txt",
     )
     PRICING_PROMPT_FILE: str = os.getenv(
         "PRICING_PROMPT_FILE",
-        "src/quote_backend/prompts/pricing_prompt.txt",
+        "prompts/pricing_prompt.txt",
     )
 
     DEBUG: bool = os.getenv("DEBUG", "false").lower() == "true"

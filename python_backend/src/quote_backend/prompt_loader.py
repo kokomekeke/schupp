@@ -2,5 +2,8 @@ from pathlib import Path
 
 
 def load_prompt(path: str) -> str:
-    return Path(path).read_text(encoding="utf-8")
+    p = Path(path)
+    if not p.exists():
+        raise FileNotFoundError(f"Prompt file not found: {p}")
+    return p.read_text(encoding="utf-8")
 

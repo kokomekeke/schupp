@@ -154,7 +154,7 @@ class GeminiClient(LLMClient, ABC):
         ) from last_error
 
 
-def _parse_response(self, response: Any, request_id: std, mode:str) -> Dict[str, Any]:
+def _parse_response(self, response: Any, request_id: str, mode:str) -> Dict[str, Any]:
     if hasattr(response, "parsed") and response.parsed is not None:
         parsed = response.parsed
         if isinstance(parsed, dict):
