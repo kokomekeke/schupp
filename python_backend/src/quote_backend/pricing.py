@@ -1,7 +1,8 @@
 # app/pricing.py
 from decimal import Decimal, ROUND_HALF_UP
 from typing import List, Tuple
-from src.quote_backend.schemas import QuoteItemIn, QuoteItemOut, TotalsOut
+from .schemas import QuoteItemIn, QuoteItemOut, TotalsOut
+# from src.quote_backend.schemas import QuoteItemIn, QuoteItemOut, TotalsOut
 
 Q = Decimal("0.01")
 

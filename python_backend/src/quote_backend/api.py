@@ -17,7 +17,12 @@ async def generate_quote(payload: QuoteGenerateIn):
 
     prompt = build_prompt(payload, computed_items, totals)
     llm_result = await llm.generate_json(system=prompt["system"], user=prompt["user"])
-
+    # llm_result = {
+    #     "payment_terms": "30 nap",
+    #     "delivery_time": "2 hét",
+    #     "cover_letter_markdown": "",
+    #     "missing_fields": []
+    # }
     quote = QuoteOut(
         language=payload.language,
         customer=payload.customer,
