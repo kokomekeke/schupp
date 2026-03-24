@@ -1,3 +1,4 @@
+import flask
 from flask import Blueprint, request, jsonify
 from flask_login import login_user, logout_user, login_required, current_user
 from flask_mail import Message
@@ -86,6 +87,13 @@ def login():
         return jsonify({'error': 'Hibás email cím vagy jelszó'}), 401
 
     login_user(user, remember=remember)
+
+    flask.flash("Logged in successfully.")
+
+    next = flask.request.args.get('next')
+
+
+
     return jsonify({'message': 'Sikeres bejelentkezés', 'user': user.to_dict()}), 200
 
 
