@@ -64,7 +64,6 @@ def send_welcome_email(user):
         </body>
         </html>
         """
-        mail.send(msg)
     except Exception as e:
         # Email küldési hiba nem blokkolja a regisztrációt
         print(f"[MAIL ERROR] Nem sikerült emailt küldeni: {e}")

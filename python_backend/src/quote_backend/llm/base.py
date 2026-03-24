@@ -1,6 +1,6 @@
 # app/llm/base.py
 from abc import ABC, abstractmethod
-from typing import Dict, Any
+from typing import Dict, Any, List
 
 
 class LLMClient(ABC):
@@ -13,4 +13,16 @@ class LLMClient(ABC):
     @abstractmethod
     async def generate_json(self, system: str, user: str):
         pass
+
+
+    @abstractmethod
+    async def generate_json_from_pdfs(
+        self,
+        system: str,
+        user: str,
+        pdf_paths: List[str],
+        response_schema: Any | None = None,
+    ) -> Dict[str, Any]:
+        ...
+
 

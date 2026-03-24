@@ -2,6 +2,7 @@ import json
 from typing import Dict, Any
 from decimal import Decimal
 from .schemas import QuoteGenerateIn, QuoteItemOut, TotalsOut
+from pathlib import Path
 
 PROMPT_VERSION = "2026-03-04-v1"
 
@@ -47,10 +48,21 @@ def build_prompt(payload: QuoteGenerateIn, computed_items: list[QuoteItemOut], t
             "missing_fields": ["string"],
         },
     }
-
     return {
         "system": SYSTEM_PROMPT_HU if payload.language == "hu" else SYSTEM_PROMPT_HU,
         # ide adjuk át a decimal_default-ot
         "user": json.dumps(data, ensure_ascii=False, default=decimal_default),
         "prompt_version": PROMPT_VERSION,
     }
+
+
+def load_master_prompt(prompt_file: str) -> str:
+    path = Path(prompt_file)
+    if not path.exists():
+        raise FileNotFoundError(f"Prompt file not found: {path}")
+    return path.read_text(encoding="utf-8")
+
+
+
+
+

@@ -1,9 +1,13 @@
 ## Build
-> python -m pip install -U build  
-> python -m build
+~~~bash
+python -m pip install -U build  
+python -m build
+~~~
 
 ## Futtatás
-> uvicorn quote_backend.api:app  
+~~~bash
+uvicorn quote_backend.api:app
+~~~
 
 ## elérés
 > http://127.0.0.1:8000/docs

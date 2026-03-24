@@ -1,4 +1,5 @@
 from ..settings import get_settings
+from .base import LLMClient
 
 
 def get_llm():
@@ -10,7 +11,10 @@ def get_llm():
         from .gemini_client import GeminiClient
         return GeminiClient(
             api_key=settings.GEMINI_API_KEY,
-            model=settings.GEMINI_MODEL
+            model=settings.GEMINI_MODEL,
+            max_retries=settings.GEMINI_MAX_RETRIES,
+            retry_base_delay=settings.GEMINI_RETRY_BASE_DELAY,
+            debug_dir=settings.LLM_DEBUG_DIR,
         )
 
     elif provider == "openai":

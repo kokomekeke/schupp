@@ -18,9 +18,8 @@ def create_app():
     app.config['SQLALCHEMY_DATABASE_URI']        = 'sqlite:///users.db'
     app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
     app.config['SESSION_COOKIE_SAMESITE']        = 'Lax'
-    app.config['SESSION_COOKIE_SECURE']          = False  # True HTTPS esetén
+    app.config['SESSION_COOKIE_SECURE']          = False
 
-    # ── Flask-Mail (Gmail SMTP) ────────────────────────────────────────────────
     app.config['MAIL_SERVER']         = 'smtp.gmail.com'
     app.config['MAIL_PORT']           = 587
     app.config['MAIL_USE_TLS']        = True
