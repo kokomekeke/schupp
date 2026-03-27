@@ -3,7 +3,7 @@ from functools import lru_cache
 from dotenv import load_dotenv
 
 load_dotenv()
-
+print("adawdad test hely: ",os.getcwd())
 
 class Settings:
     LLM_PROVIDER: str = os.getenv("LLM_PROVIDER", "gemini")

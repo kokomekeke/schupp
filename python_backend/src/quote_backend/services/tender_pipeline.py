@@ -4,7 +4,9 @@ from pathlib import Path
 from ..schemas import (
     ExtractionResult,
     NormalizationResult,
+    NormalizedProjectSummary,
     PricingResult,
+    PricingTotals,
     TenderPipelineResult,
 )
 
@@ -25,22 +27,33 @@ class TenderPipeline:
         )
         extracted = ExtractionResult.model_validate(extracted_raw)
 
-        normalized_raw = await self.llm.generate_json(
-            system=self.normalization_prompt,
-            user=json.dumps(extracted.model_dump(), ensure_ascii=False),
+        # ideiglenes dummy normalization
+        print("Start: Normalization step (dummy)")
+        normalized = NormalizationResult(
+            project_summary=NormalizedProjectSummary(
+                project_name=extracted.project_summary.project_name,
+                site_location=extracted.project_summary.site_location,
+                project_type=extracted.project_summary.project_type,
+            ),
+            normalized_positions=[],
+            missing_information=[],
+            warnings=["Normalization step is temporarily disabled."],
         )
-        normalized = NormalizationResult.model_validate(normalized_raw)
 
-        priced_raw = await self.llm.generate_json(
-            system=self.pricing_prompt,
-            user=json.dumps(normalized.model_dump(), ensure_ascii=False),
+        # ideiglenes dummy pricing
+        print("Start: Pricing step (dummy)")
+        priced = PricingResult(
+            positions=[],
+            totals=PricingTotals(),
+            warnings=["Pricing step is temporarily disabled."],
         )
-        priced = PricingResult.model_validate(priced_raw)
-
+        print("End: run")
         return TenderPipelineResult(
             extracted=extracted,
             normalized=normalized,
             priced=priced,
         )
+    
+    
 
 

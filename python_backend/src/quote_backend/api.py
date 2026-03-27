@@ -3,7 +3,7 @@ import os
 import tempfile
 import uuid
 from pathlib import Path
-from typing import List
+from typing import Annotated, List
 
 from fastapi import FastAPI, UploadFile, File, HTTPException
 from fastapi.responses import FileResponse
@@ -19,7 +19,7 @@ from .settings import get_settings
 MAX_PDFS = 10
 
 PROMPT_VERSION = "lakatos-json-v2"
-app = FastAPI()
+app = FastAPI(openapi_version="3.0.3")
 llm = get_llm()
 settings = get_settings()
 
@@ -32,37 +32,13 @@ def health():
     return {"ok": True, "llm": llm.name}
 
 
-@app.post("/v1/quotes/generate", response_model=QuoteGenerateOut)
-async def generate_quote(payload: QuoteGenerateIn):
-    computed_items, totals = compute_lines(payload.items, payload.discount_percent, payload.currency)
-
-    prompt = build_prompt(payload, computed_items, totals)
-    llm_result = await llm.generate_json(system=prompt["system"], user=prompt["user"])
-
-    quote = QuoteOut(
-        language=payload.language,
-        customer=payload.customer,
-        items=computed_items,
-        totals=totals,
-        payment_terms=llm_result.get("payment_terms", "") or "",
-        delivery_time=llm_result.get("delivery_time", "") or "",
-        valid_until=payload.valid_until,
-        notes=payload.notes or ""
-    )
-
-    return QuoteGenerateOut(
-        quote=quote,
-        cover_letter_markdown=llm_result.get("cover_letter_markdown", "") or "",
-        missing_fields=llm_result.get("missing_fields", []) or [],
-        prompt_version=PROMPT_VERSION,
-        llm_provider=llm.name
-    )
 
 
 @app.post("/v1/tender/analyze", response_model=TenderAnalysisOut)
 async def analyze_tender(
-    pdfs: List[UploadFile] = File(...),
+    pdfs: Annotated[list[UploadFile], File(...)],
 ):
+
     if len(pdfs) < 1:
         raise HTTPException(
             status_code=400,
@@ -137,14 +113,14 @@ async def analyze_tender(
             json.dumps(result.extracted.model_dump(), ensure_ascii=False, indent=2),
             encoding="utf-8",
         )
-        normalized_path.write_text(
-            json.dumps(result.normalized.model_dump(), ensure_ascii=False, indent=2),
-            encodings="utf-8",
-        )
-        priced_path.write_text(
-            json.dumps(result.priced.model_dump(), ensure_ascii=False, indent=2),
-            encoding="utf-8",
-        )
+        # normalized_path.write_text(
+        #     json.dumps(result.normalized.model_dump(), ensure_ascii=False, indent=2),
+        #     encodings="utf-8",
+        # )
+        # priced_path.write_text(
+        #     json.dumps(result.priced.model_dump(), ensure_ascii=False, indent=2),
+        #     encoding="utf-8",
+        # )
 
         return {
             "job_id": job_id,
@@ -176,27 +152,5 @@ async def download_tender_result(filename: str):
     )
 
 
-@app.post("/v1/tender/analyze-local-test", response_model=TenderAnalysisOut)
-async def analyze_tender_local():
-    master_prompt = load_master_prompt(settings.PROMPT_FILE)
-
-    pdf_paths = [
-        "prompts/Leistungsverzeichnis_komplett_1.pdf",
-        "prompts/Leistungsverzeichnis_komplett_2.pdf",
-        "prompts/Leistungsverzeichnis_komplett_3.pdf",
-    ]
-
-    raw = await llm.generate_json_from_pdfs(
-        system=master_prompt,
-        user="Analyze the attached 3 tender PDFs and return only valid JSON.",
-        pdf_paths=pdf_paths,
-        response_schema=TenderAnalysisOut,
-    )
-
-    return TenderAnalysisOut.model_validate({
-        **raw,
-        "prompt_version": PROMPT_VERSION,
-        "llm_provider": llm.name,
-    })
 
 

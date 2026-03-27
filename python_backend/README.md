@@ -4,9 +4,20 @@ python -m pip install -U build
 python -m build
 ~~~
 
+## függőségek telepítése
+python_backend mappában
+pip install -e .
+
+## Érdemes linxon venv-ből indítani (Windowson a pycharm ezt megoldja linuxon vscode-ot használok)
+source .venv/bin/activate
+
 ## Futtatás
 ~~~bash
 uvicorn quote_backend.api:app
+~~~
+Debug mode:
+~~~bash
+PYTHONPATH=src uvicorn quote_backend.api:app --reload --log-level debug
 ~~~
 
 ## elérés

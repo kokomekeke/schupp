@@ -81,6 +81,7 @@ class GeminiClient(LLMClient, ABC):
                 config_kwargs["response_schema"] = response_schema
 
             config = self.types.GenerateContentConfig(**config_kwargs)
+            print("End: generate_json_from_pdfs")
 
             return self._call_with_retry(
                 mode="pdf_input",
@@ -107,6 +108,7 @@ class GeminiClient(LLMClient, ABC):
             user: str,
             request_fn,
     ) -> Dict[str, Any]:
+        print(f"[GeminiClient] Starting request. mode={mode}") 
         last_error: Optional[Exception] = None
         request_id = str[uuid.uuid4()]
 
