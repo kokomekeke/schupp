@@ -10,11 +10,12 @@ from fastapi.responses import FileResponse
 
 from .llm.factory import get_llm
 from .prompt_loader import load_prompt
-from .schemas import QuoteGenerateIn, QuoteGenerateOut, QuoteOut, TenderAnalysisOut, TenderPipelineResult
+from .schemas import QuoteGenerateIn, QuoteGenerateOut, QuoteOut, TenderAnalysisOut, TenderPipelineResult, TenderAnalyzeResponse
 from .services.tender_pipeline import TenderPipeline
 from .pricing import compute_lines
 from .prompt import build_prompt, PROMPT_VERSION, load_master_prompt
 from .settings import get_settings
+import traceback
 
 MAX_PDFS = 10
 
@@ -34,7 +35,7 @@ def health():
 
 
 
-@app.post("/v1/tender/analyze", response_model=TenderAnalysisOut)
+@app.post("/v1/tender/analyze", response_model=TenderAnalyzeResponse)
 async def analyze_tender(
     pdfs: Annotated[list[UploadFile], File(...)],
 ):
@@ -86,23 +87,21 @@ async def analyze_tender(
         try:
             result: TenderPipelineResult = await pipeline.run(temp_paths)
 
-        except ValueError as e:
-            raise HTTPException(
-                status_code=500,
-                detail=f"LLM returned invalid data: {str(e)}"
-            )
-
         except RuntimeError as e:
             raise HTTPException(
                 status_code=502,
                 detail=f"LLM backend error: {str(e)}"
             )
-
+        
         except Exception as e:
+            print("Unexpected pipeline error:")
+            print(type(e).__name__, str(e))
+            traceback.print_exc()
             raise HTTPException(
                 status_code=500,
                 detail=f"Unexpected pipeline error: {str(e)}"
             )
+
         job_id = str(uuid.uuid4())
 
         extracted_path = RESULT_DIR / f"{job_id}_extracted.json"

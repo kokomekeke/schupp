@@ -12,8 +12,8 @@ def get_llm():
         return GeminiClient(
             api_key=settings.GEMINI_API_KEY,
             model=settings.GEMINI_MODEL,
-            max_retries=settings.GEMINI_MAX_RETRIES,
-            retry_base_delay=settings.GEMINI_RETRY_BASE_DELAY,
+            max_retries=settings.LLM_MAX_RETRIES,
+            retry_base_delay=settings.LLM_RETRY_BASE_DELAY,
             debug_dir=settings.LLM_DEBUG_DIR,
         )
 
@@ -24,8 +24,14 @@ def get_llm():
         )
 
     elif provider == "claude":
-        from .anthropoc_claude import ClaudeClient
-        return ClaudeClient()
+        from .anthropic_claude import ClaudeClient
+        return ClaudeClient(
+            api_key=settings.ANTHROPIC_API_KEY,
+            model=settings.CLAUDE_MODEL,
+            max_retries=settings.LLM_MAX_RETRIES,
+            retry_base_delay=settings.LLM_RETRY_BASE_DELAY,
+            debug_dir=settings.LLM_DEBUG_DIR,
+        )
 
     elif provider == "fake":
         from .fake_client import FakeLLMClient

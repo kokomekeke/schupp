@@ -7,6 +7,7 @@ from ..schemas import (
     NormalizedProjectSummary,
     PricingResult,
     PricingTotals,
+    TenderAnalysisOut,
     TenderPipelineResult,
 )
 
@@ -23,8 +24,9 @@ class TenderPipeline:
             system=self.extraction_prompt,
             user="Analyze the attached tender PDFs and extract all LV positions.",
             pdf_paths=pdf_paths,
-            response_schema=None,
+            response_schema=ExtractionResult.model_json_schema(),
         )
+
         extracted = ExtractionResult.model_validate(extracted_raw)
 
         # ideiglenes dummy normalization

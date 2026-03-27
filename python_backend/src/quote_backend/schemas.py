@@ -129,6 +129,14 @@ class TenderAnalysisOut(BaseModel):
     prompt_version: str
     llm_provider: str
 
+class TenderDownloadLinks(BaseModel):
+    extracted: str
+    normalized: str
+    priced: str
+
+class TenderAnalyzeResponse(BaseModel):
+    job_id: str
+    downloads: TenderDownloadLinks
 
 class QuoteItemIn(BaseModel):
     sku: Optional[str] = None
@@ -307,3 +315,4 @@ class TenderPipelineResult(BaseModel):
     extracted: ExtractionResult
     normalized: NormalizationResult
     priced: PricingResult
+
