@@ -1,0 +1,1058 @@
+{
+  "project_summary": {
+    "project_name": "NAK_SCHULE HAMMELBURG",
+    "site_location": "Not explicitly specified in the provided documents.",
+    "project_type": "STAHLBAUARBEITEN _ FLUCHTBALKONE",
+    "main_work_items": [
+      "ALLGEMEIN",
+      "FLUCHTBALKONE_STAHLBAU",
+      "FLUCHTBALKONE_GELÄNDER",
+      "FLUCHBALKONE_GITTERROSTE",
+      "FLUCHBALKONE_BLECHBEKLKEIDUNG",
+      "TREPPEN_STAHLBAU",
+      "VERBINDUNGSMITTEL",
+      "SONSTIGES",
+      "STUNDENLOHNARBEITEN"
+    ],
+    "surface_treatment": [
+      "verzinkt",
+      "tauchgebeizt",
+      "geschliffen Korn 240",
+      "feuerverzinkt"
+    ],
+    "special_requirements": [
+      "Einholen von eventuell erforderlichen Fahrgenehmigungen ist in die Einheitspreise mit einzukalkulieren.",
+      "Sollte der AN Krane aufstellen, ist deren Fundamentierung inkl. technischer Bearbeitung bestehend aus einer prüffähiger Statik, Schal- und Bewehrungsplänen, Lasteinleitung in den Baugrund und Abstimmung mit dem Bodengutachter in die Einheitspreise mit einzukalkulieren.",
+      "Die möglichen Aufstellflächen für einen Schwerlastkran zum Einheben der Stahlbauteile und alle zur Verfügung stehenden befestigten Verkehrsflächen, sind im beiliegenden Baustelleneinrichtungsplan HAB_A_A_BE_01 grün schraffiert. Die Belastbarkeit dieser Flächen beträgt nach den durchgeführten Lastplattenversuchen des Erdbaus mindestens 120 MN/m². Vom AN ist eigenverantwortlich zu prüfen ob die Belastbarkeit des Untergrunds mit diesen Werten für das Aufstellen des Mobilkrans ausreicht. Sollten Maßnahmen zur Verbesserung der Tragfähigkeit des Untergrunds oder Lastverteilungsmaßnahmen erforderlich sein, oder andere Standorte für den Kran notwendig sein, ist der Aufwand für die erforderlichen Maßnahmen in die Einheitspreise mit einzukalkulieren.",
+      "Sämtliche Transport- und Hebewerkzeuge wie z. B. ein Mobilkran und alle sonstigen Hilfsmittel auch für den Quertransport der Stahlbauteile sind in die Einheitspreise mit einzukalkulieren.",
+      "Die gesamte Stahlkonstruktion ist in verzinkter Ausführung zu liefern.",
+      "Alle im Leistungsverzeichnis aufgeführten Massen enthalten lediglich die unverzinkten Stahlbauteile. Abgerechnet werden darf ebenfalls nur die Masse der unverzinkten Stahlbauteile. Die Verzinkung ist in die entsprechenden Einheitspreise mit einzukalkulieren.",
+      "Wird für ein in diesem Abschnitt ausgeschriebenes Verbindungsmittel ein alternatives Produkt angeboten, das nicht der Produktvorgabe entspricht, ist vom AN sofort nach Auftragserteilung ein Nachweis zur statischen Gleichwertigkeit zu erbringen. Dieser ist über den Tragwerksplaner an den Prüfingenieur zu übermitteln und von diesem freizugeben. Der freigegebene Nachweis ist spätestens 4 Wochen vor Einbau der Bauteile dem Auftraggeber und der Bauleitung zu übergeben. Sämtliche in Verbindung mit diesen Nachweisen anfallende Kosten inkl. der Prüfgebühren sind in die Einheitspreise mit einzukalkulieren.",
+      "Stundenlohnarbeiten sind nach schriftlicher Anordnung des Auftraggebers zu beginnen. Der Umfang der im Einzelfall zu erbringenden Leistungen wird bei der Anordnung festgelegt. Die Stundenlohnzettel sind wöchentlich einzureichen. Für evtl. erforderliche Arbeiten, die nicht im Leistungsverzeichnis erfasst sind und gegen Nachweis zur Ausführung kommen, werden berechnet."
+    ]
+  },
+  "positions": [
+    {
+      "position_no": "1..1",
+      "source_description_verbatim": "*** Pauschalposition 1..1 Bauzeitenplan Der AN hat innerhalb von vier Wochen nach Auftragserteilung einen detaillierten Bauzeitenplan für die von ihm zu erbringenden Leistungen digital an den AG und die Bauleitung zu übergeben. Der vorzulegende Bauzeitenplan ist unter Beachtung der vertraglichen Fristen und außerdem unter Berücksichtigung der Abhängigkeiten zu anderen Gewerken zu erstellen. Der Terminplan hat sowohl die Planungs- als auch die Ausführungs-phase zu umfassen. Insbesondere sind auch die Fristen für Planung und Prüfung von Freigabezeichnungen, Material-bestellungund Vorfertigung aufzunehmen. Der AN hat diesen Feinterminplan koordinierend mit der Bauleitung abzustimmen, der Bauleitung zur Genehmigung vorzulegen und verbindlich einzuhalten. Der Plan dient als Nachweis und zur Kontrolle der Einhaltung der Vertragfristen und ist vom Zeitpunkt der ersten Erstellung bis zum Abschluss der Arbeiten auf dem aktuellen Stand zu halten und bei Änderungen anzupassen. Auf Verlangen sind der Bauleitung die aktualisierten Versionen innerhalb von einer Woche zu übergeben. Parallel zu den in diesem Leistungsverzeichnis enthaltenen Arbeiten werden die Freianlagen hergestellt. Durch die gleichzeitige Ausführung kann es zu gegenseitigen Beeinträchtigungen und Einschränkungen im Bauablauf kommen. Die Abstimmung zwischen den Auftragnehmern hat gemeinsam mit der Bauleitung frühzeitig zu erfolgen und ist in den Bauzeitenplan mit aufzunehmen.",
+      "quantity": 1,
+      "unit": "psch",
+      "material_spec": "",
+      "special_requirements": [
+        "Digitaler Bauzeitenplan innerhalb von vier Wochen nach Auftragserteilung an AG und Bauleitung zu übergeben.",
+        "Terminplan umfasst Planungs- und Ausführungsphase, Fristen für Planung und Prüfung von Freigabezeichnungen, Materialbestellung und Vorfertigung aufzunehmen.",
+        "Feinterminplan mit Bauleitung abstimmen, zur Genehmigung vorlegen und verbindlich einhalten.",
+        "Plan dient als Nachweis und Kontrolle der Einhaltung der Vertragfristen, auf aktuellem Stand halten und bei Änderungen anpassen.",
+        "Aktualisierte Versionen innerhalb einer Woche an Bauleitung übergeben.",
+        "Abstimmung zwischen Auftragnehmern und Bauleitung wegen gleichzeitiger Ausführung von Freianlagen und möglicher Beeinträchtigungen."
+      ]
+    },
+    {
+      "position_no": "1..2",
+      "source_description_verbatim": "*** Pauschalposition 1..2 Baustelleneinrichtungsplan Der AN hat innerhalb von 15 Tagen nach Auftragserteilung einen Plan vorzulegen, der seine Baustelleinrichtung darstellt. Dieser ist unter Berücksichtigung der bereits bestehenden Bautelleneinrichtung anderer Unternehmer und auf Basis der zur Verfügung gestellten digitalen Unterlage in PDF-Format zu erstellen. Der AN hat diesen Plan koordinierend mit der Bauleitung abzustimmen. Der Baustelleneinrichtungsplan muss insbesondere folgende Angaben enthalten: - Anzahl und Lage Tagesunterkünfte, Magazine, Lagerplätze. - Standorte von Kränen und temporären Mobilkränen inkl. der von dazugehörigen Anlagen, dem Schwenkbereich und Angabe der Standzeit. - Standorte von sonstigen stationären Baumaschinen und Anlagen. - Anzahl und Lage der eigenen Ver- und Entsorungseinrichtungen (Strom, Wasser, Abwasser) Im Baustelleneinrichtungsplan sind die verschiedenen Bauabschnitte zu berücksichtigen und bei Änderungen ist dieser ohne besondere Aufforderung fortzuschreiben.",
+      "quantity": 1,
+      "unit": "psch",
+      "material_spec": "",
+      "special_requirements": [
+        "Baustelleneinrichtungsplan innerhalb von 15 Tagen nach Auftragserteilung vorlegen.",
+        "Plan unter Berücksichtigung bestehender Baustelleneinrichtungen anderer Unternehmer und auf Basis digitaler Unterlage im PDF-Format erstellen.",
+        "Plan mit Bauleitung abstimmen.",
+        "Plan muss folgende Angaben enthalten: Anzahl und Lage Tagesunterkünfte, Magazine, Lagerplätze; Standorte von Kränen und temporären Mobilkränen inkl. Anlagen, Schwenkbereich und Standzeit; Standorte sonstiger stationärer Baumaschinen und Anlagen; Anzahl und Lage eigener Ver- und Entsorgungseinrichtungen (Strom, Wasser, Abwasser).",
+        "Bauabschnitte berücksichtigen und bei Änderungen ohne besondere Aufforderung fortschreiben."
+      ]
+    },
+    {
+      "position_no": "1..3",
+      "source_description_verbatim": "*** Pauschalposition 1..3 Aufenthalts- und Lagerräume Aufenthalts- und Lager-räumeaußerhalb der Bauwerke einrichten und vorhalten. Es dürfen keine Räume des Gebäudes oder Gebäudeteile genutzt und verschlossen werden.",
+      "quantity": 1,
+      "unit": "psch",
+      "material_spec": "",
+      "special_requirements": [
+        "Aufenthalts- und Lagerräume außerhalb der Bauwerke einrichten und vorhalten.",
+        "Räume des Gebäudes oder Gebäudeteile dürfen nicht genutzt und verschlossen werden."
+      ]
+    },
+    {
+      "position_no": "1..4",
+      "source_description_verbatim": "*** Pauschalposition 1..4 Technische Bearbeitung Stahlbau Erstellen und Übergeben von Ausführungs-, Werkstatt- und Montageplanung und vollständige technische Bearbeitung der in diesem Leistungsverzeichnis beschriebenen Arbeiten, mit produktspezifischen Detailnachweisen auf Grundlage der Werk- und Detailpläne des Architekten sowie der statischen Berechnung, den Konstruktionsplänen bzw. der Detailskizzen in der Statischen Berechnung des Tragwerkplaners bestehend aus: - Anfertigung entsprechender Ausführungs-, Werkstatt- und Montagepläne einschließlich Aufmaßergebnis und Toleranzausgleich - Angabe der Transport- und Montagevorkehrungen (Montagehilfen) - Erstellung des Nachweises der Bau- und Montagezustände inkl. Montagekonzept - Lagesicherung der Bauteile im Bauzustand durch AN zu planen - Erstellung und Übergabe der Protokolle zur zerstörungs-freien Prüfung für Schweißarbeiten an der Stahlkonstruktion - Übergabe der eigenen Planung im Format DWG und PDF an den Architekten, Prüfingenieur und Tragwerksplaner zur Prüfung mit mindestens 4 Wochen Vorlauf vor Fertigung und zusätzlich 2-fach in Papierform beim Prüfingenieur. - Dokumentation und Gleichstellung mit dem Prüfexemplar und Einarbeitung eventueller Korrekturen.",
+      "quantity": 1,
+      "unit": "psch",
+      "material_spec": "",
+      "special_requirements": [
+        "Erstellung und Übergabe von Ausführungs-, Werkstatt- und Montageplanung.",
+        "Vollständige technische Bearbeitung der im Leistungsverzeichnis beschriebenen Arbeiten mit produktspezifischen Detailnachweisen auf Grundlage der Werk- und Detailpläne des Architekten sowie der statischen Berechnung, Konstruktionspläne und Detailskizzen des Tragwerkplaners.",
+        "Leistungen umfassen: Anfertigung von Ausführungs-, Werkstatt- und Montageplänen inkl. Aufmaßergebnis und Toleranzausgleich; Angabe von Transport- und Montagevorkehrungen (Montagehilfen); Erstellung des Nachweises der Bau- und Montagezustände inkl. Montagekonzept; Lagesicherung der Bauteile im Bauzustand durch AN zu planen; Erstellung und Übergabe der Protokolle zur zerstörungsfreien Prüfung für Schweißarbeiten an der Stahlkonstruktion; Übergabe der eigenen Planung im Format DWG und PDF an Architekten, Prüfingenieur und Tragwerksplaner zur Prüfung mit mindestens 4 Wochen Vorlauf vor Fertigung und zusätzlich 2-fach in Papierform beim Prüfingenieur; Dokumentation und Gleichstellung mit dem Prüfexemplar und Einarbeitung eventueller Korrekturen."
+      ]
+    },
+    {
+      "position_no": "1..5",
+      "source_description_verbatim": "*** Pauschalposition 1..5 Statische Berechnung _ Stahlbau Vollständige statische Berechnung, mit sämtlichen Anschluss- und Detailnachweisen, des gesamten Stahlbaus, inkl. Geländer und Gitterrosten, auf Basis der beiliegenden geprüften Statischen Berechnung. Außerdem sind alle Detail- und Anschlusspunkte an den Rohbau aus Stahlbeton statisch nachzuweisen. Sowie erforderlich, ist auch die statische Berechnung von Montage-zuständen und Traggerüsten auf Grundlage des beschriebenen oder gegebenenfalls des eigenen Montageab- laufs vorzulegen. Statische Berechnung bestehend aus: - Erstellung einer statischen Berechnung mit sämtlichen Anschluss- und Detailnachweisen inkl. des Anschlusses der Wände an das Tragwerk aus Beton, Dimensionierung aller Bauteile und Verbindungsmittel und produkt-spezifische Nachweise der Tragfähigkeit und Gebrauchstauglichkeit - Digitale Vorlage der Unterlagen mindestens 6 Wochen vor Ausführung zur Prüfung und Freigabe beim Architekten, dem Tragwerksplaner und zusätzlich 2-fach in Papierform beim Prüfingenieur - Dokumentation und Gleichstellung mit dem Prüfexemplar und Einarbeitung eventueller Korrekturen.",
+      "quantity": 1,
+      "unit": "psch",
+      "material_spec": "",
+      "special_requirements": [
+        "Vollständige statische Berechnung mit sämtlichen Anschluss- und Detailnachweisen des gesamten Stahlbaus, inkl. Geländer und Gitterrosten, auf Basis der beiliegenden geprüften statischen Berechnung.",
+        "Alle Detail- und Anschlusspunkte an den Rohbau aus Stahlbeton statisch nachzuweisen.",
+        "Statische Berechnung von Montagezuständen und Traggerüsten auf Grundlage des beschriebenen oder gegebenenfalls des eigenen Montageablaufs vorzulegen.",
+        "Leistungen umfassen: Erstellung einer statischen Berechnung mit sämtlichen Anschluss- und Detailnachweisen inkl. Anschluss der Wände an Tragwerk aus Beton, Dimensionierung aller Bauteile und Verbindungsmittel und produktspezifische Nachweise der Tragfähigkeit und Gebrauchstauglichkeit; Digitale Vorlage der Unterlagen mindestens 6 Wochen vor Ausführung zur Prüfung und Freigabe beim Architekten, dem Tragwerksplaner und zusätzlich 2-fach in Papierform beim Prüfingenieur; Dokumentation und Gleichstellung mit dem Prüfexemplar und Einarbeitung eventueller Korrekturen."
+      ]
+    },
+    {
+      "position_no": "1..6",
+      "source_description_verbatim": "*** Pauschalposition 1..6 Gerüste Montagehilfsmittel Herstellen Vorhalten und wieder abbauen aller für die eigenen Arbeiten notwendigen Gerüste und Montagehilfsmittel wie z. B. Hubbühnen. Das Gebäude ist zum Montagezeitpunkt nicht eingerüstet und frei zugänglich. Außerdem besteht ein befestigter, befahrbarer, 5 Meter breiter Streifen um das Gebäude.",
+      "quantity": 1,
+      "unit": "psch",
+      "material_spec": "",
+      "special_requirements": [
+        "Herstellen, Vorhalten und Wiederabbauen aller für die eigenen Arbeiten notwendigen Gerüste und Montagehilfsmittel (z.B. Hubbühnen).",
+        "Gebäude zum Montagezeitpunkt nicht eingerüstet und frei zugänglich.",
+        "Befestigter, befahrbarer, 5 Meter breiter Streifen um das Gebäude vorhanden."
+      ]
+    },
+    {
+      "position_no": "1..7",
+      "source_description_verbatim": "1..7 Hubbühne Fremdgewerk Gebrauchsüberlassung einer Hubbühne für das Fremdgewerk Zimmererarbeiten. Nach der vorgezogenen Montage der Stahlträger, Anschlusstyp 06, im 1. und 2. OG, muss hier die Holzfassade vom Zimmerer an die Stahlträger angearbeitet werden.",
+      "quantity": 1,
+      "unit": "StWo",
+      "material_spec": "Hubbühne",
+      "special_requirements": [
+        "Gebrauchsüberlassung einer Hubbühne für das Fremdgewerk Zimmererarbeiten.",
+        "Nach vorgezogener Montage der Stahlträger (Anschlusstyp 06, im 1. und 2. OG) muss die Holzfassade vom Zimmerer an die Stahlträger angearbeitet werden."
+      ]
+    },
+    {
+      "position_no": "2..1",
+      "source_description_verbatim": "2.. 1 Kragträger HEB 340 - S 235_ Anschlusstyp 1 Kragträger HEB 340, Anschluss an den Rohbau Typ 1, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und am Rohbau montieren. Anschlusstypen nach Plan HAB_A_A_GYM_DE_S-FB_A10 Statik Anschlussdetail an Rohbau nach Detail S. 406 ff Statik Anschlussdetail Randträger D02 + D09 bzw. D08 Anzahl: 24 Stück Materialgüte: S 235 Oberfläche: verzinkt Kragträger aus Stahl bestehend aus: 1. 1 Stück Kragträger, HEB 340, Länge ca. 2.150 mm, an einer Stirnseite bis auf eine Resthöhe von 200 mm 45° abgeschrägt und mit nachfolgenden Platten verschweißt. 2. 1 Stück Stirnplatte, 1.000/350/25 mm, gebohrt für die Verschraubung an der Kopfplatte des Rohbaus und an Stirnseite des Kragträger geschweißt. 3. 4 Stück Flanschverstärkungen, horizontal, dreiecks-förmig, 140/350/21,5 mm, seitlich an die Flansche des Kragträgers geschweißt. 4. 1 Stück Kopfplatte, 300/200/10 mm, gebohrt für die Verschraubung der Stützenanschlüsse und an Stirnseite des Kragträger geschweißt. 5. Je 2 Stück Steifen, 144/178,5/10 mm und 144/80/10 mm, in den Kragträger einschweißt. 6. 2 Stück RRO 200/100/10 mm, Länge jeweils ca. 600 mm gebohrt für den Anschluss des Einschieblings und an Kragträger und den Steifen stirnseitig angeschweißt. Kragträger am Anschluss zum Rohbau, im Rahmen der üblichen Bautoleranzen, nach Wahl des AN, unterlegt.",
+      "quantity": 9500,
+      "unit": "kg",
+      "material_spec": "Kragträger HEB 340, S 235, Stirnplatte 1000/350/25mm, Flanschverstärkungen 140/350/21.5mm, Kopfplatte 300/200/10mm, Steifen 144/178.5/10mm & 144/80/10mm, RRO 200/100/10mm",
+      "special_requirements": [
+        "Anschluss an den Rohbau Typ 1.",
+        "Nach statischen Unterlagen, technischen Vorbemerkungen und beigefügten Plänen liefern und montieren.",
+        "Anschlusstypen nach Plan HAB_A_A_GYM_DE_S-FB_A10.",
+        "Statik Anschlussdetail an Rohbau nach Detail S. 406 ff.",
+        "Statik Anschlussdetail Randträger D02 + D09 bzw. D08.",
+        "Anzahl: 24 Stück.",
+        "Kragträger (ca. 2.150 mm Länge) an einer Stirnseite bis auf eine Resthöhe von 200 mm 45° abgeschrägt und mit nachfolgenden Platten verschweißt.",
+        "Stirnplatte gebohrt für Verschraubung an Kopfplatte des Rohbaus und an Kragträger stirnseitig geschweißt.",
+        "Flanschverstärkungen horizontal, dreiecksförmig seitlich an Flansche des Kragträgers geschweißt.",
+        "Kopfplatte gebohrt für Verschraubung der Stützenanschlüsse und an Kragträger stirnseitig geschweißt.",
+        "Steifen in den Kragträger einschweißen.",
+        "RRO gebohrt für Anschluss des Einschieblings und an Kragträger und Steifen stirnseitig angeschweißt.",
+        "Kragträger am Anschluss zum Rohbau, im Rahmen der üblichen Bautoleranzen, nach Wahl des AN, unterlegt."
+      ]
+    },
+    {
+      "position_no": "2..2",
+      "source_description_verbatim": "2..2 Kragträger HEB 340 - S 235_ Anschlusstyp 2 Kragträger HEB 340, Anschluss an den Rohbau Typ 2, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und am Rohbau montieren. Anschlusstypen nach Plan HAB_A_A_GYM_DE_S-FB_A10 Statik Anschlussdetail an Rohbau nach Detail S. 417 ff Statik Anschlussdetail Randträger D02 + D09 bzw. D08 Anzahl: 20 Stück Materialgüte: S 235 Oberfläche: verzinkt Kragträger aus Stahl bestehend aus: 1. 1 Stück Kragträger, HEB 340, Länge ca. 2.150 mm, an einer Stirnseite bis auf eine Resthöhe von 200 mm 45° abgeschrägt und mit nachfolgenden Platten verschweißt. 2. 1 Stück Stirnplatte, 700/600/30 mm, gebohrt für die Verschraubung an der Kopfplatte des Rohbaus und an Stirnseite des Kragträger geschweißt. 3. 2 Stück Flanschverstärkungen, horizontal, dreiecks-förmig, 140/200/21,5 mm, seitlich an die Flansche des Kragträgers geschweißt. 4. 1 Stück Flanschverstärkung, vertikal, dreiecks-förmig, 140/255/20 mm, unten an den Kragträgers geschweißt. 5. 1 Stück Kopfplatte, 300/200/10 mm, gebohrt für die Verschraubung der Stützenanschlüsse und an Stirnseite des Kragträger geschweißt. 6. Je 2 Stück Steifen, 144/178,5/10 mm und 144/80/10 mm, in den Kragträger einschweißt. 7. 2 Stück RRO 200/100/10 mm, Länge jeweils ca. 600 mm gebohrt für den Anschluss des Einschieblings und an Kragträger und den Steifen stirnseitig angeschweißt. Kragträger am Anschluss zum Rohbau, im Rahmen der üblichen Bautoleranzen, nach Wahl des AN, unterlegt.",
+      "quantity": 8050,
+      "unit": "kg",
+      "material_spec": "Kragträger HEB 340, S 235, Stirnplatte 700/600/30mm, Flanschverstärkungen horizontal 140/200/21.5mm, Flanschverstärkung vertikal 140/255/20mm, Kopfplatte 300/200/10mm, Steifen 144/178.5/10mm & 144/80/10mm, RRO 200/100/10mm",
+      "special_requirements": [
+        "Anschluss an den Rohbau Typ 2.",
+        "Nach statischen Unterlagen, technischen Vorbemerkungen und beigefügten Plänen liefern und montieren.",
+        "Anschlusstypen nach Plan HAB_A_A_GYM_DE_S-FB_A10.",
+        "Statik Anschlussdetail an Rohbau nach Detail S. 417 ff.",
+        "Statik Anschlussdetail Randträger D02 + D09 bzw. D08.",
+        "Anzahl: 20 Stück.",
+        "Kragträger (ca. 2.150 mm Länge) an einer Stirnseite bis auf eine Resthöhe von 200 mm 45° abgeschrägt und mit nachfolgenden Platten verschweißt.",
+        "Stirnplatte gebohrt für Verschraubung an Kopfplatte des Rohbaus und an Kragträger stirnseitig geschweißt.",
+        "Flanschverstärkungen horizontal, dreiecksförmig seitlich an Flansche des Kragträgers geschweißt.",
+        "Flanschverstärkung vertikal, dreiecksförmig unten an den Kragträgers geschweißt.",
+        "Kopfplatte gebohrt für Verschraubung der Stützenanschlüsse und an Kragträger stirnseitig geschweißt.",
+        "Steifen in den Kragträger einschweißen.",
+        "RRO gebohrt für Anschluss des Einschieblings und an Kragträger und Steifen stirnseitig angeschweißt.",
+        "Kragträger am Anschluss zum Rohbau, im Rahmen der üblichen Bautoleranzen, nach Wahl des AN, unterlegt."
+      ]
+    },
+    {
+      "position_no": "2..3",
+      "source_description_verbatim": "2..3 Kragträger HEB 340 - S 235_ Anschlusstyp 3 Kragträger HEB 340, Anschluss an den Rohbau Typ 3, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und am Rohbau montieren. Anschlusstypen nach Plan HAB_A_A_GYM_DE_S-FB_A10 Statik Anschlussdetail an Rohbau nach Detail S. 428 ff Statik Anschlussdetail Randträger D02 + D09 bzw. D08 Anzahl: 6 Stück Materialgüte: S 235 Oberfläche: verzinkt Kragträger aus Stahl bestehend aus: 1. 1 Stück Kragträger, HEB 340, Länge ca. 2.150 mm, an einer Stirnseite bis auf eine Resthöhe von 200 mm 45° abgeschrägt und mit nachfolgenden Platten verschweißt. 2. 1 Stück Stirnplatte, 300/350/20 mm, gebohrt für die Verschraubung an der Kopfplatte des Rohbaus und an Stirnseite des Kragträger geschweißt. 3. 1 Stück Kopfplatte, 300/200/10 mm, gebohrt für die Verschraubung der Stützenanschlüsse und an Stirnseite des Kragträger geschweißt. 4. Je 2 Stück Steifen, 144/178,5/10 mm und 144/80/10 mm, in den Kragträger einschweißt. 5. 2 Stück RRO 200/100/10 mm, Länge jeweils ca. 600 mm gebohrt für den Anschluss des Einschieblings und an Kragträger und den Steifen stirnseitig angeschweißt. Kragträger am Anschluss zum Rohbau, im Rahmen der üblichen Bautoleranzen, nach Wahl des AN, unterlegt.",
+      "quantity": 2150,
+      "unit": "kg",
+      "material_spec": "Kragträger HEB 340, S 235, Stirnplatte 300/350/20mm, Kopfplatte 300/200/10mm, Steifen 144/178.5/10mm & 144/80/10mm, RRO 200/100/10mm",
+      "special_requirements": [
+        "Anschluss an den Rohbau Typ 3.",
+        "Nach statischen Unterlagen, technischen Vorbemerkungen und beigefügten Plänen liefern und montieren.",
+        "Anschlusstypen nach Plan HAB_A_A_GYM_DE_S-FB_A10.",
+        "Statik Anschlussdetail an Rohbau nach Detail S. 428 ff.",
+        "Statik Anschlussdetail Randträger D02 + D09 bzw. D08.",
+        "Anzahl: 6 Stück.",
+        "Kragträger (ca. 2.150 mm Länge) an einer Stirnseite bis auf eine Resthöhe von 200 mm 45° abgeschrägt und mit nachfolgenden Platten verschweißt.",
+        "Stirnplatte gebohrt für Verschraubung an Kopfplatte des Rohbaus und an Kragträger stirnseitig geschweißt.",
+        "Kopfplatte gebohrt für Verschraubung der Stützenanschlüsse und an Kragträger stirnseitig geschweißt.",
+        "Steifen in den Kragträger einschweißen.",
+        "RRO gebohrt für Anschluss des Einschieblings und an Kragträger und Steifen stirnseitig angeschweißt.",
+        "Kragträger am Anschluss zum Rohbau, im Rahmen der üblichen Bautoleranzen, nach Wahl des AN, unterlegt."
+      ]
+    },
+    {
+      "position_no": "2..4",
+      "source_description_verbatim": "2..4 Kragträger HEB 340 - S 355_ Anschlusstyp 3 Kragträger HEB 340, Anschluss an den Rohbau Typ 3, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und am Rohbau montieren. Anschlusstypen nach Plan HAB_A_A_GYM_DE_S-FB_A10 Statik Anschlussdetail an Rohbau nach Detail S. 428 ff Statik Anschlussdetail Randträger D02 + D09 bzw. D08 Anzahl: 4 Stück Materialgüte: S 355 Oberfläche: verzinkt Kragträger aus Stahl bestehend aus: 1. 1 Stück Kragträger, HEB 340, Länge ca. 3.570 mm, an einer Stirnseite bis auf eine Resthöhe von 200 mm 45° abgeschrägt und mit nachfolgenden Platten verschweißt. 2. 1 Stück Stirnplatte, 300/350/20 mm, gebohrt für die Verschraubung an der Kopfplatte des Rohbaus und an Stirnseite des Kragträger geschweißt. 3. 1 Stück Kopfplatte, 300/200/10 mm, gebohrt für die Verschraubung der Stützenanschlüsse und an Stirnseite des Kragträger geschweißt. 4. Je 2 Stück Steifen, 144/178,5/10 mm und 144/80/10 mm, in den Kragträger einschweißt. 5. 2 Stück RRO 200/100/10 mm, Länge jeweils ca. 600 mm gebohrt für den Anschluss des Einschieblings und an Kragträger und den Steifen stirnseitig angeschweißt. 6. 1 Stück Anschlussplatte 290/340/20 mm, gebohrt für die Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an den Kragträger geschweißt. Kragträger am Anschluss zum Rohbau, im Rahmen der üblichen Bautoleranzen, nach Wahl des AN, unterlegt.",
+      "quantity": 2240,
+      "unit": "kg",
+      "material_spec": "Kragträger HEB 340, S 355, Stirnplatte 300/350/20mm, Kopfplatte 300/200/10mm, Steifen 144/178.5/10mm & 144/80/10mm, RRO 200/100/10mm, Anschlussplatte 290/340/20mm",
+      "special_requirements": [
+        "Anschluss an den Rohbau Typ 3.",
+        "Nach statischen Unterlagen, technischen Vorbemerkungen und beigefügten Plänen liefern und montieren.",
+        "Anschlusstypen nach Plan HAB_A_A_GYM_DE_S-FB_A10.",
+        "Statik Anschlussdetail an Rohbau nach Detail S. 428 ff.",
+        "Statik Anschlussdetail Randträger D02 + D09 bzw. D08.",
+        "Anzahl: 4 Stück.",
+        "Kragträger (ca. 3.570 mm Länge) an einer Stirnseite bis auf eine Resthöhe von 200 mm 45° abgeschrägt und mit nachfolgenden Platten verschweißt.",
+        "Stirnplatte gebohrt für Verschraubung an Kopfplatte des Rohbaus und an Kragträger stirnseitig geschweißt.",
+        "Kopfplatte gebohrt für Verschraubung der Stützenanschlüsse und an Kragträger stirnseitig geschweißt.",
+        "Steifen in den Kragträger einschweißen.",
+        "RRO gebohrt für Anschluss des Einschieblings und an Kragträger und Steifen stirnseitig angeschweißt.",
+        "Anschlussplatte gebohrt für Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an den Kragträger geschweißt.",
+        "Kragträger am Anschluss zum Rohbau, im Rahmen der üblichen Bautoleranzen, nach Wahl des AN, unterlegt."
+      ]
+    },
+    {
+      "position_no": "2..5",
+      "source_description_verbatim": "*** gemäß Position 2.. 4 2..5 2250 kg Stunden/ME 0,00 Stunden 0,00 Kragträger HEB 340 - S 355_ Anschlusstyp 3 6. 1 Stück Anschlussplatte 390/340/20 mm, gebohrt für die Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an den Kragträger geschweißt.",
+      "quantity": 2250,
+      "unit": "kg",
+      "material_spec": "Kragträger HEB 340, S 355, Anschlussplatte 390/340/20 mm",
+      "special_requirements": [
+        "Siehe Position 2..4 für weitere Details.",
+        "Anschlussplatte 390/340/20 mm, gebohrt für die Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an den Kragträger geschweißt."
+      ]
+    },
+    {
+      "position_no": "2..6",
+      "source_description_verbatim": "2..6 Kragträger HEB 340 - S 355_ Anschlusstyp 6 Kragträger HEB 340, Anschluss an den Rohbau Typ 6, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und am Rohbau montieren. Anschlusstypen nach Plan HAB_A_A_GYM_DE_S-FB_A10 Statik Anschlussdetail an Rohbau nach Detail S. 455 ff Statik Anschlussdetail Randträger D02 + D09 bzw. D08 Anzahl: 8 Stück Materialgüte: S 355 Oberfläche: verzinkt Kragträger aus Stahl bestehend aus: 1. 1 Stück Kragträger, HEB 340, Länge ca. 3.570 mm, an einer Stirnseite bis auf eine Resthöhe von 200 mm 45° abgeschrägt und mit nachfolgenden Platten verschweißt. 2. 1 Stück Stirnplatte, 300/350/20 mm, gebohrt für die Verschraubung an der Kopfplatte des Rohbaus und an Stirnseite des Kragträger geschweißt. 3. 1 Stück Kopfplatte, 300/200/10 mm, gebohrt für die Verschraubung der Stützenanschlüsse und an Stirnseite des Kragträger geschweißt. 4. Je 2 Stück Steifen, 144/178,5/10 mm und 144/80/10 mm, in den Kragträger einschweißt. 5. 2 Stück RRO 200/100/10 mm, Länge jeweils ca. 600 mm gebohrt für den Anschluss des Einschieblings und an Kragträger und den Steifen stirnseitig angeschweißt. 6. 1 Stück Anschlussplatte 290/340/20 mm, gebohrt für die Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an den Kragträger geschweißt. 7. 2 Stück Anschlussplatte 60/340/10 mm, gebohrt für die Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an den Kragträger geschweißt. 8. 4 Stück Anschlussplatte 75/340/10 mm, gebohrt für die Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an den Kragträger geschweißt. Kragträger am Anschluss zum Rohbau, im Rahmen der üblichen Bautoleranzen, nach Wahl des AN, unterlegt.",
+      "quantity": 4350,
+      "unit": "kg",
+      "material_spec": "Kragträger HEB 340, S 355, Stirnplatte 300/350/20mm, Kopfplatte 300/200/10mm, Steifen 144/178.5/10mm & 144/80/10mm, RRO 200/100/10mm, Anschlussplatte 290/340/20mm, Anschlussplatte 60/340/10mm, Anschlussplatte 75/340/10mm",
+      "special_requirements": [
+        "Anschluss an den Rohbau Typ 6.",
+        "Nach statischen Unterlagen, technischen Vorbemerkungen und beigefügten Plänen liefern und montieren.",
+        "Anschlusstypen nach Plan HAB_A_A_GYM_DE_S-FB_A10.",
+        "Statik Anschlussdetail an Rohbau nach Detail S. 455 ff.",
+        "Statik Anschlussdetail Randträger D02 + D09 bzw. D08.",
+        "Anzahl: 8 Stück.",
+        "Kragträger (ca. 3.570 mm Länge) an einer Stirnseite bis auf eine Resthöhe von 200 mm 45° abgeschrägt und mit nachfolgenden Platten verschweißt.",
+        "Stirnplatte gebohrt für Verschraubung an Kopfplatte des Rohbaus und an Kragträger stirnseitig geschweißt.",
+        "Kopfplatte gebohrt für Verschraubung der Stützenanschlüsse und an Kragträger stirnseitig geschweißt.",
+        "Steifen in den Kragträger einschweißen.",
+        "RRO gebohrt für Anschluss des Einschieblings und an Kragträger und Steifen stirnseitig angeschweißt.",
+        "Anschlussplatte 290/340/20 mm gebohrt für Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an Kragträger geschweißt.",
+        "2 Stück Anschlussplatte 60/340/10 mm gebohrt für Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an Kragträger geschweißt.",
+        "4 Stück Anschlussplatte 75/340/10 mm gebohrt für Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an Kragträger geschweißt.",
+        "Kragträger am Anschluss zum Rohbau, im Rahmen der üblichen Bautoleranzen, nach Wahl des AN, unterlegt."
+      ]
+    },
+    {
+      "position_no": "2..7",
+      "source_description_verbatim": "*** gemäß Position 2.. 6 2..7 4650 kg Stunden/ME 0,00 Stunden 0,00 Kragträger HEB 340 - S 355_ Anschlusstyp 6 6. 1 Stück Anschlussplatte 490/340/20 mm, gebohrt für die Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an den Kragträger geschweißt. 7. 1 Stück Anschlussplatte 360/340/15 mm, gebohrt für die Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an den Kragträger geschweißt. 8. 1 Stück Anschlussplatte 60/340/10 mm, gebohrt für die Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an den Kragträger geschweißt. 9. 2 Stück Anschlussplatte 75/340/10 mm, gebohrt für die Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an den Kragträger geschweißt.",
+      "quantity": 4650,
+      "unit": "kg",
+      "material_spec": "Kragträger HEB 340, S 355, Anschlussplatte 490/340/20mm, Anschlussplatte 360/340/15mm, Anschlussplatte 60/340/10mm, Anschlussplatte 75/340/10mm",
+      "special_requirements": [
+        "Siehe Position 2..6 für weitere Details.",
+        "Anschlussplatte 490/340/20 mm, gebohrt für die Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an den Kragträger geschweißt.",
+        "Anschlussplatte 360/340/15 mm, gebohrt für die Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an den Kragträger geschweißt.",
+        "Anschlussplatte 60/340/10 mm, gebohrt für die Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an den Kragträger geschweißt.",
+        "2 Stück Anschlussplatte 75/340/10 mm, gebohrt für die Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an den Kragträger geschweißt."
+      ]
+    },
+    {
+      "position_no": "2..8",
+      "source_description_verbatim": "2..8 Kragträger HEB 340 - S 235_ Anschlusstyp 7 Kragträger HEB 340, Anschluss an den Rohbau Typ 7, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und am Rohbau montieren. Anschlusstypen nach Plan HAB_A_A_GYM_DE_S-FB_A10 Statik Anschlussdetail an Rohbau nach Detail S. 464 ff Statik Anschlussdetail Randträger D02 + D09 bzw. D08 Anzahl: 6 Stück Materialgüte: S 235 Oberfläche: verzinkt Kragträger aus Stahl bestehend aus: 1. 1 Stück Kragträger, HEB 340, Länge ca. 2.150 mm, an einer Stirnseite bis auf eine Resthöhe von 200 mm 45° abgeschrägt und mit nachfolgenden Platten verschweißt. 2. 1 Stück Stirnplatte, 1.000/350/30 mm, gebohrt für die Verschraubung an der Kopfplatte des Rohbaus und an Stirnseite des Kragträger geschweißt. 3. 4 Stück Flanschverstärkungen, horizontal, dreiecks-förmig, 220/350/21,5 mm, seitlich an die Flansche des Kragträgers geschweißt. 4. 1 Stück Kopfplatte, 300/200/10 mm, gebohrt für die Verschraubung der Stützenanschlüsse und an Stirnseite des Kragträger geschweißt. 5. Je 2 Stück Steifen, 144/178,5/10 mm und 144/80/10 mm, in den Kragträger einschweißt. 6. 2 Stück RRO 200/100/10 mm, Länge jeweils ca. 600 mm gebohrt für den Anschluss des Einschieblings und an Kragträger und den Steifen stirnseitig angeschweißt. Kragträger am Anschluss zum Rohbau, im Rahmen der üblichen Bautoleranzen, nach Wahl des AN, unterlegt.",
+      "quantity": 2490,
+      "unit": "kg",
+      "material_spec": "Kragträger HEB 340, S 235, Stirnplatte 1000/350/30mm, Flanschverstärkungen horizontal 220/350/21.5mm, Kopfplatte 300/200/10mm, Steifen 144/178.5/10mm & 144/80/10mm, RRO 200/100/10mm",
+      "special_requirements": [
+        "Anschluss an den Rohbau Typ 7.",
+        "Nach statischen Unterlagen, technischen Vorbemerkungen und beigefügten Plänen liefern und montieren.",
+        "Anschlusstypen nach Plan HAB_A_A_GYM_DE_S-FB_A10.",
+        "Statik Anschlussdetail an Rohbau nach Detail S. 464 ff.",
+        "Statik Anschlussdetail Randträger D02 + D09 bzw. D08.",
+        "Anzahl: 6 Stück.",
+        "Kragträger (ca. 2.150 mm Länge) an einer Stirnseite bis auf eine Resthöhe von 200 mm 45° abgeschrägt und mit nachfolgenden Platten verschweißt.",
+        "Stirnplatte gebohrt für Verschraubung an Kopfplatte des Rohbaus und an Kragträger stirnseitig geschweißt.",
+        "Flanschverstärkungen horizontal, dreiecksförmig seitlich an Flansche des Kragträgers geschweißt.",
+        "Kopfplatte gebohrt für Verschraubung der Stützenanschlüsse und an Kragträger stirnseitig geschweißt.",
+        "Steifen in den Kragträger einschweißen.",
+        "RRO gebohrt für Anschluss des Einschieblings und an Kragträger und Steifen stirnseitig angeschweißt.",
+        "Kragträger am Anschluss zum Rohbau, im Rahmen der üblichen Bautoleranzen, nach Wahl des AN, unterlegt."
+      ]
+    },
+    {
+      "position_no": "2..9",
+      "source_description_verbatim": "2..9 Kragträger HEB 340 - S 235_ Anschlusstyp 8 Kragträger HEB 340, Anschluss an den Rohbau Typ 8, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und am Rohbau montieren. Anschlusstypen nach Plan HAB_A_A_GYM_DE_S-FB_A10 Statik Anschlussdetail an Rohbau nach Detail S. 475 ff Statik Anschlussdetail Randträger D02 + D09 bzw. D08 Anzahl: 24 Stück Materialgüte: S 235 Oberfläche: verzinkt Kragträger aus Stahl bestehend aus: 1. 1 Stück Kragträger, HEB 340, Länge ca. 2.150 mm, an einer Stirnseite bis auf eine Resthöhe von 200 mm 45° abgeschrägt und mit nachfolgenden Platten verschweißt. 2. 1 Stück Stirnplatte, 550/350/25 mm, gebohrt für die Verschraubung an der Kopfplatte des Rohbaus und an Stirnseite des Kragträger geschweißt. 3. 4 Stück Flanschverstärkungen, horizontal, dreiecks-förmig, 125/120/21,5 mm, seitlich an die Flansche des Kragträgers geschweißt. 4. 1 Stück Kopfplatte, 300/200/10 mm, gebohrt für die Verschraubung der Stützenanschlüsse und an Stirnseite des Kragträger geschweißt. 5. Je 2 Stück Steifen, 144/178,5/10 mm und 144/80/10 mm, in den Kragträger einschweißt. 6. 2 Stück RRO 200/100/10 mm, Länge jeweils ca. 600 mm gebohrt für den Anschluss des Einschieblings und an Kragträger und den Steifen stirnseitig angeschweißt. Kragträger am Anschluss zum Rohbau, im Rahmen der üblichen Bautoleranzen, nach Wahl des AN, unterlegt.",
+      "quantity": 8860,
+      "unit": "kg",
+      "material_spec": "Kragträger HEB 340, S 235, Stirnplatte 550/350/25mm, Flanschverstärkungen horizontal 125/120/21.5mm, Kopfplatte 300/200/10mm, Steifen 144/178.5/10mm & 144/80/10mm, RRO 200/100/10mm",
+      "special_requirements": [
+        "Anschluss an den Rohbau Typ 8.",
+        "Nach statischen Unterlagen, technischen Vorbemerkungen und beigefügten Plänen liefern und montieren.",
+        "Anschlusstypen nach Plan HAB_A_A_GYM_DE_S-FB_A10.",
+        "Statik Anschlussdetail an Rohbau nach Detail S. 475 ff.",
+        "Statik Anschlussdetail Randträger D02 + D09 bzw. D08.",
+        "Anzahl: 24 Stück.",
+        "Kragträger (ca. 2.150 mm Länge) an einer Stirnseite bis auf eine Resthöhe von 200 mm 45° abgeschrägt und mit nachfolgenden Platten verschweißt.",
+        "Stirnplatte gebohrt für Verschraubung an Kopfplatte des Rohbaus und an Kragträger stirnseitig geschweißt.",
+        "Flanschverstärkungen horizontal, dreiecksförmig seitlich an Flansche des Kragträgers geschweißt.",
+        "Kopfplatte gebohrt für Verschraubung der Stützenanschlüsse und an Kragträger stirnseitig geschweißt.",
+        "Steifen in den Kragträger einschweißen.",
+        "RRO gebohrt für Anschluss des Einschieblings und an Kragträger und Steifen stirnseitig angeschweißt.",
+        "Kragträger am Anschluss zum Rohbau, im Rahmen der üblichen Bautoleranzen, nach Wahl des AN, unterlegt."
+      ]
+    },
+    {
+      "position_no": "2..10",
+      "source_description_verbatim": "2..10 Kragträger HEB 340 - S 235 Kragträger HEB 340, Anschluss an HEB 340, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und am Rohbau montieren. Statik Anschlussdetails Träger D02 + D10 Anzahl: 4 Stück Materialgüte: S 235 Oberfläche: verzinkt Kragträger aus Stahl bestehend aus: 1. 1 Stück Kragträger, HEB 340, Länge ca. 2.150 mm, an einer Stirnseite bis auf eine Resthöhe von 200 mm 45° abgeschrägt und mit nachfolgenden Platten verschweißt. 2. 1 Stück Stirnplatte, 360/340/20 mm, gebohrt für die Verschraubung a der Anschlussplatte des HEB 340 und an Stirnseite des Kragträger geschweißt. 3. 1 Stück Kopfplatte, 300/200/10 mm, gebohrt für die Verschraubung der Stützenanschlüsse und an Stirnseite des Kragträger geschweißt. 4. Je 2 Stück Steifen, 144/178,5/10 mm und 144/80/10 mm, in den Kragträger einschweißt. 5. 2 Stück RRO 200/100/10 mm, Länge jeweils ca. 600 mm gebohrt für den Anschluss des Einschieblings und an Kragträger und den Steifen stirnseitig angeschweißt. Gesamte Konstruktion verzinkt.",
+      "quantity": 1430,
+      "unit": "kg",
+      "material_spec": "Kragträger HEB 340, S 235, Stirnplatte 360/340/20mm, Kopfplatte 300/200/10mm, Steifen 144/178.5/10mm & 144/80/10mm, RRO 200/100/10mm",
+      "special_requirements": [
+        "Anschluss an HEB 340.",
+        "Nach statischen Unterlagen, technischen Vorbemerkungen und beigefügten Plänen liefern und montieren.",
+        "Statik Anschlussdetails Träger D02 + D10.",
+        "Anzahl: 4 Stück.",
+        "Kragträger (ca. 2.150 mm Länge) an einer Stirnseite bis auf eine Resthöhe von 200 mm 45° abgeschrägt und mit nachfolgenden Platten verschweißt.",
+        "Stirnplatte gebohrt für Verschraubung der Anschlussplatte des HEB 340 und an Kragträger stirnseitig geschweißt.",
+        "Kopfplatte gebohrt für Verschraubung der Stützenanschlüsse und an Kragträger stirnseitig geschweißt.",
+        "Steifen in den Kragträger einschweißen.",
+        "RRO gebohrt für Anschluss des Einschieblings und an Kragträger und Steifen stirnseitig angeschweißt.",
+        "Gesamte Konstruktion verzinkt."
+      ]
+    },
+    {
+      "position_no": "2..11",
+      "source_description_verbatim": "*** gemäß Position 2.. 10 2..11 2990 kg Stunden/ME 0,00 Stunden 0,00 Kragträger HEB 340 - S 235 Anzahl: 8 Stück 6. 1 Stück Anschlussplatte 60/340/10 mm, gebohrt für die Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an den Kragträger geschweißt. 7. 1 Stück Anschlussplatte 75/340/10 mm, gebohrt für die Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an den Kragträger geschweißt.",
+      "quantity": 2990,
+      "unit": "kg",
+      "material_spec": "Kragträger HEB 340, S 235, Anschlussplatte 60/340/10 mm, Anschlussplatte 75/340/10 mm",
+      "special_requirements": [
+        "Siehe Position 2..10 für weitere Details.",
+        "Anzahl: 8 Stück.",
+        "Anschlussplatte 60/340/10 mm, gebohrt für die Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an den Kragträger geschweißt.",
+        "Anschlussplatte 75/340/10 mm, gebohrt für die Verschraubung der Kopfplatte eines anschließenden Trägers und seitlich an den Kragträger geschweißt."
+      ]
+    },
+    {
+      "position_no": "2..12",
+      "source_description_verbatim": "2..12 Kragträger IPE 200 - S 235 _ Anschlusstyp 4 Kragträger IPE 200, Anschluss an den Rohbau Typ 4, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und am Rohbau montieren. Anschlusstypen nach Plan HAB_A_A_GYM_DE_S-FB_A10 Statik Anschlussdetail an Rohbau nach Detail S. 438 ff Statik Anschlussdetail Randträger D01 Anzahl: 131 Stück Materialgüte: S 235 Oberfläche: verzinkt Kragträger aus Stahl bestehend aus: 1. 1 Stück Kragträger, IPE 200, Länge ca. 1.860 mm, mit nachfolgenden Platten verschweißt. 2. 1 Stück Stirnplatte, 120/200/15 mm, gebohrt für die Verschraubung an der Kopfplatte des Rohbaus und an Stirnseite des Kragträger geschweißt. 3. 1 Stück Kopfplatte, 200/100/10 mm, gebohrt für die Verschraubung der Stützenanschlüsse und an Stirnseite des Kragträger geschweißt. 4. 2 Stück Steifen, 44/183/10 mm in den Kragträger einschweißt. 6. 2 Stück RRO 200/100/10 mm, Länge jeweils ca. 560-700 mm gebohrt für den Anschluss des Einschieblings und an Kragträger und den Steifen stirnseitig angeschweißt. Kragträger am Anschluss zum Rohbau, im Rahmen der üblichen Bautoleranzen, nach Wahl des AN, unterlegt.",
+      "quantity": 13400,
+      "unit": "kg",
+      "material_spec": "Kragträger IPE 200, S 235, Stirnplatte 120/200/15mm, Kopfplatte 200/100/10mm, Steifen 44/183/10mm, RRO 200/100/10mm",
+      "special_requirements": [
+        "Anschluss an den Rohbau Typ 4.",
+        "Nach statischen Unterlagen, technischen Vorbemerkungen und beigefügten Plänen liefern und montieren.",
+        "Anschlusstypen nach Plan HAB_A_A_GYM_DE_S-FB_A10.",
+        "Statik Anschlussdetail an Rohbau nach Detail S. 438 ff.",
+        "Statik Anschlussdetail Randträger D01.",
+        "Anzahl: 131 Stück.",
+        "Kragträger (ca. 1.860 mm Länge) mit nachfolgenden Platten verschweißt.",
+        "Stirnplatte gebohrt für Verschraubung an Kopfplatte des Rohbaus und an Kragträger stirnseitig geschweißt.",
+        "Kopfplatte gebohrt für Verschraubung der Stützenanschlüsse und an Kragträger stirnseitig geschweißt.",
+        "2 Stück Steifen in den Kragträger einschweißen.",
+        "RRO gebohrt für Anschluss des Einschieblings und an Kragträger und Steifen stirnseitig angeschweißt.",
+        "Kragträger am Anschluss zum Rohbau, im Rahmen der üblichen Bautoleranzen, nach Wahl des AN, unterlegt."
+      ]
+    },
+    {
+      "position_no": "2..13",
+      "source_description_verbatim": "2..13 Kragträger IPE 200 - S 235 _ Anschlusstyp 5 / 5.1 Kragträger IPE 200, Anschluss an den Rohbau Typ 5 / 5.1, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und am Rohbau montieren. Anschlusstypen nach Plan HAB_A_A_GYM_DE_S-FB_A10 Statik Anschlussdetail an Rohbau nach Detail S. 448 Statik Anschlussdetail an Rohbau nach Detail S. 454.1 ff Statik Anschlussdetail Randträger D01 Anzahl: 29 Stück Materialgüte: S 235 Oberfläche: verzinkt Kragträger aus Stahl bestehend aus: 1. 1 Stück Kragträger, IPE 200, Länge ca. 1.860 mm, mit nachfolgenden Platten verschweißt. 2. 1 Stück Stirnplatte, 120/200/15 mm, gebohrt für die Verschraubung an der Kopfplatte des Rohbaus und an Stirnseite des Kragträger geschweißt. 3. 1 Stück Kopfplatte, 200/100/10 mm, gebohrt für die Verschraubung der Stützenanschlüsse und an Stirnseite des Kragträger geschweißt. 4. 2 Stück Steifen, 44/183/10 mm in den Kragträger einschweißt. 6. 2 Stück RRO 200/100/10 mm, Länge jeweils ca. 560-700 mm gebohrt für den Anschluss des Einschieblings und an Kragträger und den Steifen stirnseitig angeschweißt. Kragträger am Anschluss zum Rohbau, im Rahmen der üblichen Bautoleranzen, nach Wahl des AN, unterlegt.",
+      "quantity": 2970,
+      "unit": "kg",
+      "material_spec": "Kragträger IPE 200, S 235, Stirnplatte 120/200/15mm, Kopfplatte 200/100/10mm, Steifen 44/183/10mm, RRO 200/100/10mm",
+      "special_requirements": [
+        "Anschluss an den Rohbau Typ 5 / 5.1.",
+        "Nach statischen Unterlagen, technischen Vorbemerkungen und beigefügten Plänen liefern und montieren.",
+        "Anschlusstypen nach Plan HAB_A_A_GYM_DE_S-FB_A10.",
+        "Statik Anschlussdetail an Rohbau nach Detail S. 448.",
+        "Statik Anschlussdetail an Rohbau nach Detail S. 454.1 ff.",
+        "Statik Anschlussdetail Randträger D01.",
+        "Anzahl: 29 Stück.",
+        "Kragträger (ca. 1.860 mm Länge) mit nachfolgenden Platten verschweißt.",
+        "Stirnplatte gebohrt für Verschraubung an Kopfplatte des Rohbaus und an Kragträger stirnseitig geschweißt.",
+        "Kopfplatte gebohrt für Verschraubung der Stützenanschlüsse und an Kragträger stirnseitig geschweißt.",
+        "2 Stück Steifen in den Kragträger einschweißen.",
+        "RRO gebohrt für Anschluss des Einschieblings und an Kragträger und Steifen stirnseitig angeschweißt.",
+        "Kragträger am Anschluss zum Rohbau, im Rahmen der üblichen Bautoleranzen, nach Wahl des AN, unterlegt."
+      ]
+    },
+    {
+      "position_no": "2..14",
+      "source_description_verbatim": "2..14 Kragträger IPE 200 - S 235 Kragträger IPE 200, Anschluss an Schweißprofil, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und am Rohbau montieren. Statik Anschlussdetails D01 + D07 Anzahl: 24 Stück Materialgüte: S 235 Oberfläche: verzinkt Kragträger aus Stahl bestehend aus: 1. 1 Stück Kragträger, IPE 200, Länge ca. 1.430 mm, mit nachfolgenden Platten verschweißt. 2. 1 Stück Stirnplatte, 100/200/12 mm, gebohrt für die Verschraubung am Schweißprofil und an Stirnseite des Kragträger geschweißt. 3. 1 Stück Kopfplatte, 200/100/10 mm, gebohrt für die Verschraubung der Stützenanschlüsse und an Stirnseite des Kragträger geschweißt. 4. 2 Stück Steifen, 44/183/10 mm in den Kragträger einschweißt. 6. 2 Stück RRO 200/100/10 mm, Länge jeweils ca. 560-700 mm gebohrt für den Anschluss des Einschieblings und an Kragträger und den Steifen stirnseitig angeschweißt.",
+      "quantity": 2190,
+      "unit": "kg",
+      "material_spec": "Kragträger IPE 200, S 235, Stirnplatte 100/200/12mm, Kopfplatte 200/100/10mm, Steifen 44/183/10mm, RRO 200/100/10mm",
+      "special_requirements": [
+        "Anschluss an Schweißprofil.",
+        "Nach statischen Unterlagen, technischen Vorbemerkungen und beigefügten Plänen liefern und montieren.",
+        "Statik Anschlussdetails D01 + D07.",
+        "Anzahl: 24 Stück.",
+        "Kragträger (ca. 1.430 mm Länge) mit nachfolgenden Platten verschweißt.",
+        "Stirnplatte gebohrt für Verschraubung am Schweißprofil und an Kragträger stirnseitig geschweißt.",
+        "Kopfplatte gebohrt für Verschraubung der Stützenanschlüsse und an Kragträger stirnseitig geschweißt.",
+        "2 Stück Steifen in den Kragträger einschweißen.",
+        "RRO gebohrt für Anschluss des Einschieblings und an Kragträger und Steifen stirnseitig angeschweißt."
+      ]
+    },
+    {
+      "position_no": "2..15",
+      "source_description_verbatim": "2..15 Dämmung ausschneiden Stahlträger _ HEB 340 Bei den zu montierenden Kragträgern an Stahlbetonwände, Anschlusstyp 6, wird die gesamte Holzfassde inkl. Dämmung fertiggestellt sein. Für die Montage der Kragträger ist in diesem Bereich die Dämmug in einer Höhe von 400 550 mm sauber wieder auszubauen, zu lagern und nach Montage der Kragträger wieder einzubauen, inkl. des Anarbeitens an den Stahlträger. Trägerprofil: HEB 340 Außerdem ist der Mehraufwand für die beengte Montage- situation mit in diese Position einzukalkulieren. Siehe hierzu Fassadenschnitt HAB_A_A_GYM_DE_FA-A02",
+      "quantity": 32,
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": [
+        "Ausschneiden und Anarbeiten von Dämmung bei Stahlträgern.",
+        "Trägerprofil: HEB 340.",
+        "Kragträger an Stahlbetonwände, Anschlusstyp 6.",
+        "Holzfassade inkl. Dämmung wird fertiggestellt sein.",
+        "Dämmung in Höhe von 400-550 mm sauber ausbauen, lagern und nach Montage der Kragträger wieder einbauen.",
+        "Mehraufwand für beengte Montage-Situation einzukalkulieren.",
+        "Siehe Fassadenschnitt HAB_A_A_GYM_DE_FA-A02."
+      ]
+    },
+    {
+      "position_no": "2..16",
+      "source_description_verbatim": "*** gemäß Position 2.. 15 2..16 12 St Stunden/ME 0,00 Stunden 0,00 Dämmung ausschneiden Stahlträger _ IPE 140 Trägerprofil: IPE 140",
+      "quantity": 12,
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": [
+        "Siehe Position 2..15 für weitere Details.",
+        "Trägerprofil: IPE 140."
+      ]
+    },
+    {
+      "position_no": "2..17",
+      "source_description_verbatim": "*** gemäß Position 2.. 15 2..17 12 St Stunden/ME 0,00 Stunden 0,00 Dämmung ausschneiden Stahlträger _ UPE 140 Trägerprofil: UPE 140",
+      "quantity": 12,
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": [
+        "Siehe Position 2..15 für weitere details.",
+        "Trägerprofil: UPE 140."
+      ]
+    },
+    {
+      "position_no": "2..18",
+      "source_description_verbatim": "2..18 Randträger RRO 200/100/10 mm Randträger_RRO 200/100/10 mm, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und zwischen den Kragträgern mittels Einschieblingen montieren. Randträger inkl. der erforderlichen Bohrungen zur Verschraubung mit dem Einschiebling. Anzahl: 288 Stück Längen: 650 1.170 mm Materialgüte: S 235 Oberfläche: verzinkt Siehe hierzu Statik Detail D01 + D02 + D08 + D09",
+      "quantity": 13100,
+      "unit": "kg",
+      "material_spec": "Randträger RRO 200/100/10 mm, S 235",
+      "special_requirements": [
+        "Nach statischen Unterlagen, technischen Vorbemerkungen und beigefügten Plänen liefern.",
+        "Zwischen den Kragträgern mittels Einschieblingen montieren.",
+        "Inkl. der erforderlichen Bohrungen zur Verschraubung mit dem Einschiebling.",
+        "Anzahl: 288 Stück.",
+        "Längen: 650-1.170 mm.",
+        "Siehe Statik Detail D01 + D02 + D08 + D09."
+      ]
+    },
+    {
+      "position_no": "2..19",
+      "source_description_verbatim": "2..19 Zulage RRO 200/100 mm _ Dehnfuge Zulage zum Randträger RRO 200/100/10 mm für die Herstellung einer Dehnungsfuge nach dem beiliegendem Detail D 16 aus den statischen Unterlagen inkl. der Herstellung von 8 Stück Langlöchern in den Randträgern.",
+      "quantity": 54,
+      "unit": "St",
+      "material_spec": "Randträger RRO 200/100/10 mm",
+      "special_requirements": [
+        "Zulage für die Herstellung einer Dehnungsfuge.",
+        "Nach beiliegendem Detail D 16 aus den statischen Unterlagen.",
+        "Inkl. der Herstellung von 8 Stück Langlöchern in den Randträgern."
+      ]
+    },
+    {
+      "position_no": "2..20",
+      "source_description_verbatim": "2..20 Zulage RRO 200/100 mm Eckausbildung Zulage zum Randträger RRO 200/100/10 mm für die Ausbildung einer Außenecke. Die beiden aufeinandertreffenden Träger sind stumpf miteinander zu verschweißen. Anzahl: 12 Stück Materialgüte: S 235 Oberfläche: verzinkt Eckausbildung bestehend aus: 1. 1 Stück RRO 200/100/10 mm, Länge ca. 700 mm mit einer aufgeschweißten Kopfplatte aus Stahlblech 200/100/10 mm. 2. 1 Stück RRO 200/100/10 mm, Länge ca. 800 mm, stumpf dem anderen Stück RRO verschweißt. 3. 2 Stück Laschen, Stahlblech 120/200/15 mm, seitlich an Stahlrohr angeschweißt und gebohrt zur Befestigung der Eckstützen. Siehe hierzu Statik Detail D03",
+      "quantity": 810,
+      "unit": "kg",
+      "material_spec": "Randträger RRO 200/100/10 mm, S 235, Kopfplatte Stahlblech 200/100/10 mm, Laschen Stahlblech 120/200/15 mm",
+      "special_requirements": [
+        "Zulage für die Ausbildung einer Außenecke.",
+        "Die aufeinandertreffenden Träger sind stumpf miteinander zu verschweißen.",
+        "Anzahl: 12 Stück.",
+        "Eckausbildung bestehend aus: 1 Stück RRO 200/100/10 mm (Länge ca. 700 mm) mit aufgeschweißter Kopfplatte aus Stahlblech 200/100/10 mm; 1 Stück RRO 200/100/10 mm (Länge ca. 800 mm) stumpf dem anderen Stück RRO verschweißt; 2 Stück Laschen (Stahlblech 120/200/15 mm) seitlich an Stahlrohr angeschweißt und gebohrt zur Befestigung der Eckstützen.",
+        "Siehe Statik Detail D03."
+      ]
+    },
+    {
+      "position_no": "2..21",
+      "source_description_verbatim": "2..21 Einschiebling _ 176/76/10,5 mm, L= 400 mm Einschiebling zur Verbindung der Randträger RRO 200/100 mm als Schweißprofil oder abgeschliffenem RRO, in die Randträger einschieben und verschrauben. Profil inkl. der erforderlichen Bohrungen in Einschiebling und Randträger. Anzahl: 572 Stück Querschnitt: RRO 176/76/10,5 mm Länge: ca. 400 mm Materialgüte: S 235 Oberfläche: verzinkt",
+      "quantity": 8700,
+      "unit": "kg",
+      "material_spec": "Einschiebling RRO 176/76/10,5 mm, S 235",
+      "special_requirements": [
+        "Einschiebling zur Verbindung der Randträger RRO 200/100 mm als Schweißprofil oder abgeschliffenem RRO.",
+        "In die Randträger einschieben und verschrauben.",
+        "Profil inkl. der erforderlichen Bohrungen in Einschiebling und Randträger.",
+        "Anzahl: 572 Stück.",
+        "Länge: ca. 400 mm."
+      ]
+    },
+    {
+      "position_no": "2..22",
+      "source_description_verbatim": "*** gemäß Position 2.. 21 2..22 470 kg Stunden/ME 0,00 Stunden 0,00 Einschiebling _ 176/76/14 mm, L= 400 mm Anzahl: 24 Stück Querschnitt: RRO 176/76/14 mm",
+      "quantity": 470,
+      "unit": "kg",
+      "material_spec": "Einschiebling RRO 176/76/14 mm",
+      "special_requirements": [
+        "Siehe Position 2..21 für weitere Details.",
+        "Anzahl: 24 Stück.",
+        "Länge: 400 mm (implied from description title)."
+      ]
+    },
+    {
+      "position_no": "2..23",
+      "source_description_verbatim": "*** gemäß Position 2.. 21 2..23 1030 kg Stunden/ME 0,00 Stunden 0,00 Einschiebling _ 176/76/10,5 mm, L= 500 mm Anzahl: 54 Stück Länge: ca. 500 mm",
+      "quantity": 1030,
+      "unit": "kg",
+      "material_spec": "Einschiebling RRO 176/76/10,5 mm",
+      "special_requirements": [
+        "Siehe Position 2..21 für weitere Details.",
+        "Anzahl: 54 Stück.",
+        "Länge: ca. 500 mm."
+      ]
+    },
+    {
+      "position_no": "2..24",
+      "source_description_verbatim": "2..24 Randträger UPE 140 _ 2.000 - 3.600 mm Randträger UPE 140, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und zwischen den Kragträgern mittels Kopfplattenstoß montieren. Anzahl: 84 Stück Einzellängen: ca. 2.000 3.600 mm Gesamtlänge: ca. 236 m Materialgüte: S 235 Oberfläche: verzinkt Siehe hierzu Statik Detail D02",
+      "quantity": 3800,
+      "unit": "kg",
+      "material_spec": "Randträger UPE 140, S 235",
+      "special_requirements": [
+        "Nach statischen Unterlagen, technischen Vorbemerkungen und beigefügten Plänen liefern.",
+        "Zwischen den Kragträgern mittels Kopfplattenstoß montieren.",
+        "Anzahl: 84 Stück.",
+        "Einzellängen: ca. 2.000-3.600 mm.",
+        "Gesamtlänge: ca. 236 m.",
+        "Siehe Statik Detail D02."
+      ]
+    },
+    {
+      "position_no": "2..25",
+      "source_description_verbatim": "*** gemäß Position 2.. 24 2..25 1100 kg Stunden/ME 0,00 Stunden 0,00 Randträger UPE 140 _ L= 7.600 mm Anzahl: 8 Stück Einzellänge: ca. 7.600 mm Gesamtlänge: ca. 61 m",
+      "quantity": 1100,
+      "unit": "kg",
+      "material_spec": "Randträger UPE 140",
+      "special_requirements": [
+        "Siehe Position 2..24 für weitere Details.",
+        "Anzahl: 8 Stück.",
+        "Einzellänge: ca. 7.600 mm.",
+        "Gesamtlänge: ca. 61 m."
+      ]
+    },
+    {
+      "position_no": "2..26",
+      "source_description_verbatim": "2..26 Träger UPE 140_ freie Längen Träger UPE 140, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und auf den Kragträgern montieren. Träger mit Bohrungen zur Verschraubung, inkl. der erfrorderlichen Bohrungen in den Kragträgern. Unterteilung und Anzahl nach Wahl AN, Teilung mindestens im Bereich der erforderlichen Dehnfugen. Gesamtlänge: ca. 745 m Materialgüte: S 235 Oberfläche: verzinkt Siehe hierzu Statik Detail D15",
+      "quantity": 11050,
+      "unit": "kg",
+      "material_spec": "Träger UPE 140, S 235",
+      "special_requirements": [
+        "Nach statischen Unterlagen, technischen Vorbemerkungen und beigefügten Plänen liefern und auf den Kragträgern montieren.",
+        "Träger mit Bohrungen zur Verschraubung, inkl. der erforderlichen Bohrungen in den Kragträgern.",
+        "Unterteilung und Anzahl nach Wahl AN, Teilung mindestens im Bereich der erforderlichen Dehnfugen.",
+        "Gesamtlänge: ca. 745 m.",
+        "Siehe Statik Detail D15."
+      ]
+    },
+    {
+      "position_no": "2..27",
+      "source_description_verbatim": "*** gemäß Position 2.. 26 2..27 8400 kg Stunden/ME 0,00 Stunden 0,00 Träger UPE 140 _ L= 7.900 - 14.350 mm Anzahl: 44 Stück Einzellängen: ca. 7.900- 14.350 mm Gesamtlänge: ca. 522 m",
+      "quantity": 8400,
+      "unit": "kg",
+      "material_spec": "Träger UPE 140",
+      "special_requirements": [
+        "Siehe Position 2..26 für weitere Details.",
+        "Anzahl: 44 Stück.",
+        "Einzellängen: ca. 7.900-14.350 mm.",
+        "Gesamtlänge: ca. 522 m."
+      ]
+    },
+    {
+      "position_no": "2..28",
+      "source_description_verbatim": "2..28 Zulage UPE 140 _ Kopfplatten Zulage zu den Randträgern UPE 140 für auf die Stirnseiten geschweißte, und für die Verbindung untereinander, gebohrte Kopfplatten. Abmessung: 60 x 140 x 10 mm Materialgüte: S 235 Oberfläche: verzinkt",
+      "quantity": 136,
+      "unit": "kg",
+      "material_spec": "Kopfplatten 60 x 140 x 10 mm, S 235",
+      "special_requirements": [
+        "Zulage zu den Randträgern UPE 140.",
+        "Auf die Stirnseiten geschweißte und für die Verbindung untereinander gebohrte Kopfplatten."
+      ]
+    },
+    {
+      "position_no": "2..29",
+      "source_description_verbatim": "2..29 Zulage UPE 140_ Dehnfuge Zulage zum Träger UPE 140 für die Herstellung einer Dehnungsfuge nach dem beiliegendem Detail D18 aus den statischen Unterlagen. Anschluss bestehend aus Bohrungen im Träger zur Befestigung des seitlichen Blechs und 1 Stück Stahlblech, 500/80/12 mm, einseitig gebohrt und auf der anderen Seite mit 2 Stück Langlöchern.",
+      "quantity": 54,
+      "unit": "St",
+      "material_spec": "Stahlblech 500/80/12 mm",
+      "special_requirements": [
+        "Zulage zum Träger UPE 140 für die Herstellung einer Dehnungsfuge.",
+        "Nach beiliegendem Detail D18 aus den statischen Unterlagen.",
+        "Anschluss bestehend aus Bohrungen im Träger zur Befestigung des seitlichen Blechs.",
+        "1 Stück Stahlblech, 500/80/12 mm, einseitig gebohrt und auf der anderen Seite mit 2 Stück Langlöchern."
+      ]
+    },
+    {
+      "position_no": "2..30",
+      "source_description_verbatim": "2..30 Zulage Randträger UPE 140 _ Eckausbildung Zulage zu den Randträger UPE 140 für die Ausbildung einer Außenecke, auf Gehrung, verschweißt und sauber verschliffen.",
+      "quantity": 12,
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": [
+        "Zulage zu den Randträgern UPE 140 für die Ausbildung einer Außenecke.",
+        "Auf Gehrung, verschweißt und sauber verschliffen."
+      ]
+    },
+    {
+      "position_no": "2..31",
+      "source_description_verbatim": "2..31 Träger IPE 140_ freie Längen Randträger IPE 140, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und auf den Kragträgern montieren. Träger mit Bohrungen zur Verschraubung, inkl. der erfrorderlichen Bohrungen in den Kragträgern. Unterteilung und Anzahl nach Wahl AN, Teilung mindestens im Bereich der erforderlichen Dehnfugen. Gesamtlänge: ca. 682 m Materialgüte: S 235 Oberfläche: verzinkt Siehe hierzu Statik Detail D14",
+      "quantity": 8800,
+      "unit": "kg",
+      "material_spec": "Randträger IPE 140, S 235",
+      "special_requirements": [
+        "Nach statischen Unterlagen, technischen Vorbemerkungen und beigefügten Plänen liefern und auf den Kragträgern montieren.",
+        "Träger mit Bohrungen zur Verschraubung, inkl. der erforderlichen Bohrungen in den Kragträgern.",
+        "Unterteilung und Anzahl nach Wahl AN, Teilung mindestens im Bereich der erforderlichen Dehnfugen.",
+        "Gesamtlänge: ca. 682 m.",
+        "Siehe Statik Detail D14."
+      ]
+    },
+    {
+      "position_no": "2..32",
+      "source_description_verbatim": "*** gemäß Position 2.. 31 2..32 1980 kg Stunden/ME 0,00 Stunden 0,00 Träger IPE 140 _ L= 2.100 - 7.700 mm jedoch zum Teil mit seitlichem Anschluss an andere Stahlträger oder dem Rohbau. Anzahl: 40 Stück Einzellängen: ca. 2.100- 7.700 mm Gesamtlänge: ca. 138 m",
+      "quantity": 1980,
+      "unit": "kg",
+      "material_spec": "Träger IPE 140",
+      "special_requirements": [
+        "Siehe Position 2..31 für weitere Details.",
+        "Zum Teil mit seitlichem Anschluss an andere Stahlträger oder dem Rohbau.",
+        "Anzahl: 40 Stück.",
+        "Einzellängen: ca. 2.100-7.700 mm.",
+        "Gesamtlänge: ca. 138 m."
+      ]
+    },
+    {
+      "position_no": "2..33",
+      "source_description_verbatim": "2..33 Zulage IPE 140_ Dehnfuge Zulage zum Träger IPE 140 für die Herstellung einer Dehnungsfuge nach dem beiliegendem Detail D 19 aus den statischen Unterlagen. Anschluss bestehend aus Bohrungen im Träger zur Befestigung der seitlichen Bleche und 2 Stück Stahlbleche, 500/80/10 mm, einseitig gebohrt und auf der anderen Seite mit insgesamt 4 Stück Langlöchern.",
+      "quantity": 54,
+      "unit": "St",
+      "material_spec": "Stahlbleche 500/80/10 mm",
+      "special_requirements": [
+        "Zulage zum Träger IPE 140 für die Herstellung einer Dehnungsfuge.",
+        "Nach beiliegendem Detail D 19 aus den statischen Unterlagen.",
+        "Anschluss bestehend aus Bohrungen im Träger zur Befestigung der seitlichen Bleche.",
+        "2 Stück Stahlbleche, 500/80/10 mm, einseitig gebohrt und auf der anderen Seite mit insgesamt 4 Stück Langlöchern."
+      ]
+    },
+    {
+      "position_no": "2..34",
+      "source_description_verbatim": "2..34 Zulage IPE 140_ Kopfplatten 60/140/10 mm Zulage zu den Trägern IPE 140 für auf die Stirnseiten geschweißte, und für die Verschraubung an andere Träger gebohrte Kopfplatten. Abmessung: 60 x 140 x 10 mm Materialgüte: S 235 Oberfläche: verzinkt",
+      "quantity": 40,
+      "unit": "kg",
+      "material_spec": "Kopfplatten 60 x 140 x 10 mm, S 235",
+      "special_requirements": [
+        "Zulage zu den Trägern IPE 140.",
+        "Auf die Stirnseiten geschweißte und für die Verschraubung an andere Träger gebohrte Kopfplatten."
+      ]
+    },
+    {
+      "position_no": "2..35",
+      "source_description_verbatim": "2..35 Zulage IPE 140 Kopfplatten 200/280/10 mm Zulage zu den Trägern IPE 140 und UPE 140 für auf die Stirnseiten geschweißte, und für die Verdübelung am Rohbau gebohrte Kopfplatten. Abmessung: 200 x 280 x 15 mm Materialgüte: S 235 Oberfläche: verzinkt Siehe hierzu analog Statik Detail D13",
+      "quantity": 160,
+      "unit": "kg",
+      "material_spec": "Kopfplatten 200 x 280 x 15 mm, S 235",
+      "special_requirements": [
+        "Zulage zu den Trägern IPE 140 und UPE 140.",
+        "Auf die Stirnseiten geschweißte und für die Verdübelung am Rohbau gebohrte Kopfplatten.",
+        "Siehe analog Statik Detail D13."
+      ]
+    },
+    {
+      "position_no": "2..36",
+      "source_description_verbatim": "2..36 Randwinkel _ L 340/120/10 mm Randwinkel L 340/120/10 mm, nach den technischen Vorbemerkungen und den beigefügten Plänen liefern und an den Randträgern mit Senkkpofschrauben, Anzahl und Ausführung nach Wahl des AN und den Erfordernissen der zur erstellenden Statik, montieren. Anzahl: 306 Stück Längen: 1.2902.670 mm Materialgüte: S 235 Oberfläche: verzinkt",
+      "quantity": 26700,
+      "unit": "kg",
+      "material_spec": "Randwinkel L 340/120/10 mm, S 235",
+      "special_requirements": [
+        "Nach technischen Vorbemerkungen und beigefügten Plänen liefern.",
+        "An den Randträgern mit Senkkopfschrauben, Anzahl und Ausführung nach Wahl des AN und den Erfordernissen der zur erstellenden Statik, montieren.",
+        "Anzahl: 306 Stück.",
+        "Längen: 1.290-2.670 mm."
+      ]
+    },
+    {
+      "position_no": "2..37",
+      "source_description_verbatim": "2..37 Zulage L 340/120 _ Ausklinkung Zulage zum Randwinkel L 340/120/10 mm für die Herstellung von Ausklinkungenam langen Schenkel für die Aufnahme der Stützenbefestigungen. Abmessung: ca. 70 x 200 mm",
+      "quantity": 530,
+      "unit": "St",
+      "material_spec": "Randwinkel L 340/120/10 mm",
+      "special_requirements": [
+        "Zulage zum Randwinkel L 340/120/10 mm für die Herstellung von Ausklinkungen am langen Schenkel.",
+        "Für die Aufnahme der Stützenbefestigungen.",
+        "Abmessung: ca. 70 x 200 mm."
+      ]
+    },
+    {
+      "position_no": "2..38",
+      "source_description_verbatim": "2..38 Zulage L 340/120_ Eckausbildung Zulage zu den Randwinkel L 340/120 für die Ausbildung einer Außenecke, auf Gehrung, verschweißt und sauber verschliffen.",
+      "quantity": 12,
+      "unit": "St",
+      "material_spec": "Randwinkel L 340/120/10 mm",
+      "special_requirements": [
+        "Zulage zu den Randwinkeln L 340/120.",
+        "Für die Ausbildung einer Außenecke.",
+        "Auf Gehrung, verschweißt und sauber verschliffen."
+      ]
+    },
+    {
+      "position_no": "2..39",
+      "source_description_verbatim": "2..39 Winkelprofil _ L 120/120/10 mm Winkelprofil L 120/120/10 mm, nach den technischen Vorbemerkungen und den beigefügten Plänen liefern und inkl. der erforderlichen Bohrungen in Winkel und Stützen an diesen montieren. Unterteilung und Anzahl nach Wahl AN, Teilung mindestens im Bereich der erforderlichen Dehnfugen. Gesamtlänge: ca. 1.310 m Materialgüte: S 235 Oberfläche: verzinkt Siehe hierzu Statik Detail D06",
+      "quantity": 24000,
+      "unit": "kg",
+      "material_spec": "Winkelprofil L 120/120/10 mm, S 235",
+      "special_requirements": [
+        "Nach technischen Vorbemerkungen und beigefügten Plänen liefern.",
+        "Inkl. der erforderlichen Bohrungen in Winkel und Stützen an diesen montieren.",
+        "Unterteilung und Anzahl nach Wahl AN, Teilung mindestens im Bereich der erforderlichen Dehnfugen.",
+        "Gesamtlänge: ca. 1.310 m.",
+        "Siehe Statik Detail D06."
+      ]
+    },
+    {
+      "position_no": "2..40",
+      "source_description_verbatim": "2..40 Zulage L 120/120 mm _ Dehnfuge Zulage zu den Winkelprofilen L 120/120/10 mm für die Herstellung einer Dehnungsfuge nach dem beiliegendem Detail D 17 aus den statischen Unterlagen, mittels Herstellung von 4 Stück Langlöchern in den Winkelprofilen.",
+      "quantity": 54,
+      "unit": "St",
+      "material_spec": "Winkelprofil L 120/120/10 mm",
+      "special_requirements": [
+        "Zulage zu den Winkelprofilen L 120/120/10 mm für die Herstellung einer Dehnungsfuge.",
+        "Nach beiliegendem Detail D 17 aus den statischen Unterlagen.",
+        "Mittels Herstellung von 4 Stück Langlöchern in den Winkelprofilen."
+      ]
+    },
+    {
+      "position_no": "2..41",
+      "source_description_verbatim": "2..41 Zulage L 120/120 mm _ Eckausbildung Zulage zu den Winkelprofilen L 120/120 für die Ausbildung einer Außenecke, auf Gehrung, verschweißt und sauber verschliffen.",
+      "quantity": 20,
+      "unit": "St",
+      "material_spec": "Winkelprofil L 120/120/10 mm",
+      "special_requirements": [
+        "Zulage zu den Winkelprofilen L 120/120 für die Ausbildung einer Außenecke.",
+        "Auf Gehrung, verschweißt und sauber verschliffen."
+      ]
+    },
+    {
+      "position_no": "2..42",
+      "source_description_verbatim": "2..42 Schweißträger 340/150/15 mm Aus Stahlplatten verschweißter Träger 340/150/15 mm, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und an den Kragträgern HEB 340 montieren. Länge: ca. 7.580 mm Anzahl: 12 Stück Materialgüte: S 235 Oberfläche: verzinkt Träger aus Stahl bestehend aus: 1. Verschweißtes, rechteckiges Hohlprofil, bestehend aus jeweils 2 x Stahlblech 7.850/150/15 mm und 7.850/310/15 mm, gebohrt zur Aufnahme der Stützen und der seitlichen Kragträger. 2. 1 Stück Stirnplatte, 490/340/25 mm, gebohrt für die Verschraubung an der Anschlussplatte des anschließenden Trägers und an Stirnseite des Hohlprofils geschweißt. 3. 1 Stück Stirnplatte, 290/340/15 mm, gebohrt für die Verschraubung an der Anschlussplatte des anschließenden Trägers und an Stirnseite des Hohlprofils geschweißt. Siehe hierzu Statik Details D07 + D10 + D11",
+      "quantity": 10200,
+      "unit": "kg",
+      "material_spec": "Schweißträger 340/150/15 mm (Stahlplatten), S 235, Hohlprofil (Stahlblech 7.850/150/15mm & 7.850/310/15mm), Stirnplatte 490/340/25mm, Stirnplatte 290/340/15mm",
+      "special_requirements": [
+        "Aus Stahlplatten verschweißter Träger.",
+        "Nach statischen Unterlagen, technischen Vorbemerkungen und beigefügten Plänen liefern und an den Kragträgern HEB 340 montieren.",
+        "Länge: ca. 7.580 mm.",
+        "Anzahl: 12 Stück.",
+        "Bestehend aus: verschweißtes, rechteckiges Hohlprofil (gebohrt zur Aufnahme der Stützen und seitlichen Kragträger); Stirnplatte 490/340/25 mm (gebohrt für Verschraubung an Anschlussplatte des anschließenden Trägers und an Hohlprofil stirnseitig geschweißt); Stirnplatte 290/340/15 mm (gebohrt für Verschraubung an Anschlussplatte des anschließenden Trägers und an Hohlprofil stirnseitig geschweißt).",
+        "Siehe Statik Details D07 + D10 + D11."
+      ]
+    },
+    {
+      "position_no": "2..43",
+      "source_description_verbatim": "2..43 Stützen RRO 120/80/8 mm _ L=9.320 mm Stahlstütze RRO 120/80/8 mm, 3-teilig, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und vor den Randträgern montieren. Gesamtlänge: ca. 9.320 mm Anzahl: 36 Stück Materialgüte: S 235 Oberfläche: verzinkt Stützen aus Stahl bestehend aus: 1. Teilstütze I 1.1 1 Stück Stütze, RRO 120/80/8 mm, Länge ca. 1.900 mm, an beiden Stirnseiten mittels Kopfplatten 120/80/8 mm verschlossen, und zur Entwässerung unterseitig gebohrt. Stahlrohr außerdem zur Befestigung der Winkelprofile L 120/120 gebohrt. 1.2 2 Stück Laschen, Stahlblech 70/200/15 mm, seitlich an Stahlrohr angeschweißt und gebohrt zur Befestigung am Randträger. 1.3 1 Stück UPE 140, Länge ca. 280 mm, an beiden Seiten mittels Kopfplatten 120/60/8 mm abgeschlossen und zur Befestigung der Randträger UPE 140 gebohrt, an Stahlstütze verschweißt. 1.4 1 Stück Einschiebling, RRO 100/60/8 mm, Länge са. 300 mm, auf Kopfplatte aufgeschweißt und zur Verbindung von Teilstütze II gebohrt. 2. Teilstütze II 2.1 1 Stück Stütze, RRO 120/80/8 mm, Länge ca. 4.000 mm, an einer Stirnseiten mittels Kopfplatte 120/80/8 mm verschlossen, und zur Entwässerung seitlich gebohrt. Stahlrohr außerdem zur Befestigung der Winkelprofile L 120/120 und der Teilstütze I gebohrt. 2.2 2 Stück Laschen, Stahlblech 70/200/15 mm, seitlich an Stahlrohr angeschweißt und gebohrt zur Befestigung am Randträger. 2.3 1 Stück Einschiebling, RRO 100/60/8 mm, Länge са. 300 mm, auf Kopfplatte aufgeschweißt und zur Verbindung von Teilstütze III gebohrt. 3. Teilstütze III 3.1 1 Stück Stütze, RRO 120/80/8 mm, Länge ca. 3.420 mm, an einer Stirnseiten mittels Kopfplatte 120/80/8 mm verschlossen, und zur Entwässerung seitlich gebohrt. Stahlrohr außerdem zur Befestigung der Winkelprofile L 120/120 und der Teilstütze II gebohrt. 3.2 2 Stück Laschen, Stahlblech 70/200/15 mm, seitlich an Stahlrohr angeschweißt und gebohrt zur Befestigung am Randträger. Ausführung nach Statik Details D04 + D06 + D08 + D09",
+      "quantity": 8020,
+      "unit": "kg",
+      "material_spec": "Stahlstütze RRO 120/80/8 mm, S 235, Kopfplatten 120/80/8mm & 120/60/8mm, Stahlrohr, Laschen Stahlblech 70/200/15mm, UPE 140, Einschiebling RRO 100/60/8mm",
+      "special_requirements": [
+        "3-teilige Stahlstütze RRO 120/80/8 mm.",
+        "Nach statischen Unterlagen, technischen Vorbemerkungen und beigefügten Plänen liefern und vor den Randträgern montieren.",
+        "Gesamtlänge: ca. 9.320 mm.",
+        "Anzahl: 36 Stück.",
+        "Teilstütze I (ca. 1.900 mm Länge): an beiden Stirnseiten mittels Kopfplatten 120/80/8 mm verschlossen, unterseitig gebohrt zur Entwässerung; Stahlrohr gebohrt zur Befestigung der Winkelprofile L 120/120; 2 Stück Laschen seitlich an Stahlrohr angeschweißt und gebohrt zur Befestigung am Randträger; 1 Stück UPE 140 (Länge ca. 280 mm) an beiden Seiten mittels Kopfplatten 120/60/8 mm abgeschlossen und zur Befestigung der Randträger UPE 140 gebohrt, an Stahlstütze verschweißt; 1 Stück Einschiebling (RRO 100/60/8 mm, Länge ca. 300 mm) auf Kopfplatte aufgeschweißt und zur Verbindung von Teilstütze II gebohrt.",
+        "Teilstütze II (ca. 4.000 mm Länge): an einer Stirnseite mittels Kopfplatte 120/80/8 mm verschlossen, seitlich gebohrt zur Entwässerung; Stahlrohr gebohrt zur Befestigung der Winkelprofile L 120/120 und der Teilstütze I; 2 Stück Laschen seitlich an Stahlrohr angeschweißt und gebohrt zur Befestigung am Randträger; 1 Stück Einschiebling (RRO 100/60/8 mm, Länge ca. 300 mm) auf Kopfplatte aufgeschweißt und zur Verbindung von Teilstütze III gebohrt.",
+        "Teilstütze III (ca. 3.420 mm Länge): an einer Stirnseite mittels Kopfplatte 120/80/8 mm verschlossen, seitlich gebohrt zur Entwässerung; Stahlrohr gebohrt zur Befestigung der Winkelprofile L 120/120 und der Teilstütze II; 2 Stück Laschen seitlich an Stahlrohr angeschweißt und gebohrt zur Befestigung am Randträger.",
+        "Ausführung nach Statik Details D04 + D06 + D08 + D09."
+      ]
+    },
+    {
+      "position_no": "2..44",
+      "source_description_verbatim": "*** gemäß Position 2.. 43 2..44 4070 kg Stunden/ME 0,00 Stunden 0,00 Stützen RRO 120/80/8 mm L=9.320 mm Anzahl: 18 Stück Zusätzlich folgende Bauteile: 4. 10 Stück, Laschen, Stahlblech 50/120/8 mm, seitlich an die Stahlrohre angeschweißt und gebohrt zur Befestigung der Winkelprofile 120/120 mm",
+      "quantity": 4070,
+      "unit": "kg",
+      "material_spec": "Stützen RRO 120/80/8 mm, Laschen Stahlblech 50/120/8 mm",
+      "special_requirements": [
+        "Siehe Position 2..43 für weitere Details.",
+        "Anzahl: 18 Stück.",
+        "Zusätzlich: 10 Stück Laschen (Stahlblech 50/120/8 mm), seitlich an die Stahlrohre angeschweißt und gebohrt zur Befestigung der Winkelprofile 120/120 mm."
+      ]
+    },
+    {
+      "position_no": "2..45",
+      "source_description_verbatim": "*** gemäß Position 2.. 43 2..45 950 kg Stunden/ME 0,00 Stunden 0,00 Stützen RRO 120/80/8 mm L=9.320 mm Anzahl: 4 Stück Zusätzlich folgende Bauteile: 4. 2 Stück UPE 140, Länge ca. 280 mm, an beiden Seiten mittels Kopfplatten 120/60/8 mm abgeschlossen und zur Befestigung der Randträger UPE 140 gebohrt, jeweils an Stahlstütze II und III verschweißt.",
+      "quantity": 950,
+      "unit": "kg",
+      "material_spec": "Stützen RRO 120/80/8 mm, UPE 140, Kopfplatten 120/60/8 mm",
+      "special_requirements": [
+        "Siehe Position 2..43 für weitere Details.",
+        "Anzahl: 4 Stück.",
+        "Zusätzlich: 2 Stück UPE 140 (Länge ca. 280 mm), an beiden Seiten mittels Kopfplatten 120/60/8 mm abgeschlossen und zur Befestigung der Randträger UPE 140 gebohrt, jeweils an Stahlstütze II und III verschweißt."
+      ]
+    },
+    {
+      "position_no": "2..46",
+      "source_description_verbatim": "*** gemäß Position 2.. 43 2..46 2630 kg Stunden/ME 0,00 Stunden 0,00 Stützen RRO 120/80/8 mm L=9.320 mm Anzahl: 12 Stück Ohne folgendes Bauteil: 1.3 1 Stück UPE 140, Länge ca. 280 mm, an beiden Seiten mittels Kopfplatten 120/60/8 mm abgeschlossen und zur Befestigung der Randträger UPE 140 gebohrt, an Stahlstütze verschweißt.",
+      "quantity": 2630,
+      "unit": "kg",
+      "material_spec": "Stützen RRO 120/80/8 mm",
+      "special_requirements": [
+        "Siehe Position 2..43 für weitere Details.",
+        "Anzahl: 12 Stück.",
+        "Ohne Bauteil 1.3: 1 Stück UPE 140 (Länge ca. 280 mm), an beiden Seiten mittels Kopfplatten 120/60/8 mm abgeschlossen und zur Befestigung der Randträger UPE 140 gebohrt, an Stahlstütze verschweißt."
+      ]
+    },
+    {
+      "position_no": "2..47",
+      "source_description_verbatim": "2..47 Stützen RRO 120/80/8 mm _ L=2.460 mm Stahlstütze RRO 120/80/8 mm, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und vor den Randträgern montieren. Länge: ca. 2.460 mm Anzahl: 26 Stück Materialgüte: S 235 Oberfläche: verzinkt Stützen aus Stahl bestehend aus: 1. 1 Stück Stütze, RRO 120/80/8 mm, Länge ca. 2.460 mm, an beiden Stirnseiten mittels Kopfplatten 120/80/8 mm verschlossen, und zur Entwässerung unterseitig gebohrt. Stahlrohr außerdem zur Befestigung der Winkelprofile L 120/120 gebohrt. 2. 2 Stück Laschen, Stahlblech 70/200/15 mm, seitlich an Stahlrohr angeschweißt und gebohrt zur Befestigung am Randträger. Ausführung nach Statik Details D06 + D08 + D09",
+      "quantity": 1650,
+      "unit": "kg",
+      "material_spec": "Stahlstütze RRO 120/80/8 mm, S 235, Kopfplatten 120/80/8 mm, Stahlrohr, Laschen Stahlblech 70/200/15 mm",
+      "special_requirements": [
+        "Stahlstütze RRO 120/80/8 mm.",
+        "Nach statischen Unterlagen, technischen Vorbemerkungen und beigefügten Plänen liefern und vor den Randträgern montieren.",
+        "Länge: ca. 2.460 mm.",
+        "Anzahl: 26 Stück.",
+        "Bestehend aus: 1 Stück Stütze (ca. 2.460 mm Länge) an beiden Stirnseiten mittels Kopfplatten 120/80/8 mm verschlossen, unterseitig gebohrt zur Entwässerung; Stahlrohr gebohrt zur Befestigung der Winkelprofile L 120/120; 2 Stück Laschen (Stahlblech 70/200/15 mm) seitlich an Stahlrohr angeschweißt und gebohrt zur Befestigung am Randträger.",
+        "Ausführung nach Statik Details D06 + D08 + D09."
+      ]
+    },
+    {
+      "position_no": "2..48",
+      "source_description_verbatim": "*** gemäß Position 2..47 2..48 1340 kg Stunden/ME 0,00 Stunden 0,00 Stützen RRO 120/80/8 mm L=2.460 mm Anzahl: 26 Stück Zusätzlich folgende Bauteile: 3. 1 Stück UPE 140, Länge ca. 280 mm, an beiden Seiten mittels Kopfplatten 120/60/8 mm abgeschlossen und zur Befestigung der Randträger UPE 140 gebohrt, an Stahlstütze verschweißt.",
+      "quantity": 1340,
+      "unit": "kg",
+      "material_spec": "Stützen RRO 120/80/8 mm, UPE 140, Kopfplatten 120/60/8 mm",
+      "special_requirements": [
+        "Siehe Position 2..47 für weitere Details.",
+        "Anzahl: 26 Stück.",
+        "Zusätzlich: 1 Stück UPE 140 (Länge ca. 280 mm), an beiden Seiten mittels Kopfplatten 120/60/8 mm abgeschlossen und zur Befestigung der Randträger UPE 140 gebohrt, an Stahlstütze verschweißt."
+      ]
+    },
+    {
+      "position_no": "2..49",
+      "source_description_verbatim": "2..49 Stützen RRO 120/120/8 mm _ L=9.320 mm Stahlstütze RRO 120/120/8 mm, 3-teilig, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und vor den Randträgern montieren. Gesamtlänge: ca. 9.320 mm Anzahl: 4 Stück Materialgüte: S 235 Oberfläche: verzinkt Stützen aus Stahl bestehend aus: 1. Teilstütze I 1.1 1 Stück RRO 120/120/8 mm, Länge ca. 1.900 mm, an beiden Stirnseiten mittels Kopfplatten 120/120/8 mm verschlossen, und zur Entwässerung unterseitig gebohrt. Stahlrohr außerdem zur Befestigung der Winkelprofile L 120/120 und der Eckbefestigung gebohrt. 1.2 1 Stück Einschiebling, RRO 100/60/8 mm, Länge са. 200 mm, auf Kopfplatte aufgeschweißt und zur Verbindung von Teilstütze II gebohrt. 2. Teilstütze Il 2.1 1 Stück RRO 120/120/8 mm, Länge ca. 4.000 mm, an einer Stirnseiten mittels Kopfplatte 120/120/8 mm verschlossen, und zur Entwässerung seitlich gebohrt. Stahlrohr außerdem zur Befestigung der Winkelprofile L 120/120, der Teilstütze I und der Eckbefestigung gebohrt. 2.2 1 Stück Einschiebling, RRO 100/60/8 mm, Länge са. 200 mm, auf Kopfplatte aufgeschweißt und zur Verbindung von Teilstütze II gebohrt. 3. Teilstütze III 3.1 1 Stück RRO 120/120/8 mm, Länge ca. 3.420 mm, an einer Stirnseiten mittels Kopfplatte 120/80/8 mm verschlossen, und zur Entwässerung seitlich gebohrt. Stahlrohr außerdem zur Befestigung der Winkelprofile L 120/120, der Teilstütze II gebohrt und der Eckbefestigung gebohrt. Ausführung nach Statik Details D03 + D05",
+      "quantity": 1030,
+      "unit": "kg",
+      "material_spec": "Stahlstütze RRO 120/120/8 mm, S 235, Kopfplatten 120/120/8mm & 120/80/8mm, Stahlrohr, Einschiebling RRO 100/60/8mm",
+      "special_requirements": [
+        "3-teilige Stahlstütze RRO 120/120/8 mm.",
+        "Nach statischen Unterlagen, technischen Vorbemerkungen und beigefügten Plänen liefern und vor den Randträgern montieren.",
+        "Gesamtlänge: ca. 9.320 mm.",
+        "Anzahl: 4 Stück.",
+        "Teilstütze I (ca. 1.900 mm Länge): an beiden Stirnseiten mittels Kopfplatten 120/120/8 mm verschlossen, unterseitig gebohrt zur Entwässerung; Stahlrohr gebohrt zur Befestigung der Winkelprofile L 120/120 und der Eckbefestigung; 1 Stück Einschiebling (RRO 100/60/8 mm, Länge ca. 200 mm) auf Kopfplatte aufgeschweißt und zur Verbindung von Teilstütze II gebohrt.",
+        "Teilstütze II (ca. 4.000 mm Länge): an einer Stirnseite mittels Kopfplatte 120/120/8 mm verschlossen, seitlich gebohrt zur Entwässerung; Stahlrohr gebohrt zur Befestigung der Winkelprofile L 120/120, der Teilstütze I und der Eckbefestigung; 1 Stück Einschiebling (RRO 100/60/8 mm, Länge ca. 200 mm) auf Kopfplatte aufgeschweißt und zur Verbindung von Teilstütze II gebohrt.",
+        "Teilstütze III (ca. 3.420 mm Länge): an einer Stirnseite mittels Kopfplatte 120/80/8 mm verschlossen, seitlich gebohrt zur Entwässerung; Stahlrohr gebohrt zur Befestigung der Winkelprofile L 120/120, der Teilstütze II und der Eckbefestigung.",
+        "Ausführung nach Statik Details D03 + D05."
+      ]
+    },
+    {
+      "position_no": "2..50",
+      "source_description_verbatim": "2..50 Stützen RRO 120/120/8 mm L=3.795 mm Stahlstütze RRO 120/120/8 mm, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und vor den Randträgern montieren. Länge: ca. 3.795 mm Anzahl: 16 Stück Materialgüte: S 235 Oberfläche: verzinkt Stützen aus Stahl bestehend aus: 1. 1 Stück Stütze, RRO 120/120/8 mm, Länge ca. 3.795 mm, und zur Entwässerung seitlich gebohrt. 2. 2 Stück Kopf- bzw. Fußplatte, Stahlblech 160/260/15 mm, mit Stahlrohr verschweißt und gebohrt zur Befestigung an den anschließenden Trägern. Ausführung nach Statik Details D07 + D10",
+      "quantity": 1780,
+      "unit": "kg",
+      "material_spec": "Stahlstütze RRO 120/120/8 mm, S 235, Kopf-/Fußplatte Stahlblech 160/260/15 mm",
+      "special_requirements": [
+        "Stahlstütze RRO 120/120/8 mm.",
+        "Nach statischen Unterlagen, technischen Vorbemerkungen und beigefügten Plänen liefern und vor den Randträgern montieren.",
+        "Länge: ca. 3.795 mm.",
+        "Anzahl: 16 Stück.",
+        "Bestehend aus: 1 Stück Stütze (ca. 3.795 mm Länge) zur Entwässerung seitlich gebohrt; 2 Stück Kopf- bzw. Fußplatten (Stahlblech 160/260/15 mm) mit Stahlrohr verschweißt und gebohrt zur Befestigung an den anschließenden Trägern.",
+        "Ausführung nach Statik Details D07 + D10."
+      ]
+    },
+    {
+      "position_no": "2..51",
+      "source_description_verbatim": "*** gemäß Position 2..50 2..51 4000 kg Stunden/ME 0,00 Stunden 0,00 Stützen RRO 120/120/20 mm Stahlstütze RRO 120/120/20 mm",
+      "quantity": 4000,
+      "unit": "kg",
+      "material_spec": "Stahlstütze RRO 120/120/20 mm",
+      "special_requirements": [
+        "Siehe Position 2..50 für weitere Details."
+      ]
+    },
+    {
+      "position_no": "2..52",
+      "source_description_verbatim": "2..52 Stützen RRO 140/140/25 mm L=3.815-4.650 mm Stahlstütze RRO 140/140/25 mm, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und vor den Randträgern montieren. Länge: ca. 3.815 4.650 mm Anzahl: 16 Stück Materialgüte: S 355 Oberfläche: verzinkt Stützen aus Stahl bestehend aus: 1. 1 Stück Stütze, RRO 140/140/25 mm, Länge ca. 3.815 4.650 mm, und zur Entwässerung seitlich gebohrt. 2. 2 Stück Kopf- bzw. Fußplatte, Stahlblech 300/300/25 mm, mit Stahlrohr verschweißt und gebohrt zur Befestigung an den anschließenden Trägern und auf dem Fundament. Ausführung nach Statik Details D07 + D10 + D20",
+      "quantity": 6500,
+      "unit": "kg",
+      "material_spec": "Stahlstütze RRO 140/140/25 mm, S 355, Kopf-/Fußplatte Stahlblech 300/300/25 mm",
+      "special_requirements": [
+        "Stahlstütze RRO 140/140/25 mm.",
+        "Nach statischen Unterlagen, technischen Vorbemerkungen und beigefügten Plänen liefern und vor den Randträgern montieren.",
+        "Länge: ca. 3.815-4.650 mm.",
+        "Anzahl: 16 Stück.",
+        "Bestehend aus: 1 Stück Stütze (ca. 3.815-4.650 mm Länge) zur Entwässerung seitlich gebohrt; 2 Stück Kopf- bzw. Fußplatten (Stahlblech 300/300/25 mm) mit Stahlrohr verschweißt und gebohrt zur Befestigung an den anschließenden Trägern und auf dem Fundament.",
+        "Ausführung nach Statik Details D07 + D10 + D20."
+      ]
+    },
+    {
+      "position_no": "2..53",
+      "source_description_verbatim": "2..53 Stahlplatten_ verschiedene Größen Stahlplatten in verschiedenen Größen für Knaggen, Anschluss- bleche, Steifen, usw., soweit sie nicht in den Positionen beschreiben sind, inkl. erforderlicher Befestigungsbohrungen und an Stahlbauteile geschweißt. Blechstärke: 10-20 mm Materialgüte: S 235 Oberfläche: verzinkt",
+      "quantity": 500,
+      "unit": "kg",
+      "material_spec": "Stahlplatten, S 235, Blechstärke 10-20 mm",
+      "special_requirements": [
+        "Stahlplatten in verschiedenen Größen für Knaggen, Anschlussbleche, Steifen, usw.",
+        "Soweit nicht in den Positionen beschrieben.",
+        "Inkl. erforderlicher Befestigungsbohrungen und an Stahlbauteile geschweißt."
+      ]
+    },
+    {
+      "position_no": "2..54",
+      "source_description_verbatim": "2..54 Mehrpreis S235_S355 Mehrpreis für die Verwendung von Stahlbauteilen der Stahlqualität S355 anstatt S235, wenn dies nicht in der Position beschrieben ist.",
+      "quantity": 2000,
+      "unit": "kg",
+      "material_spec": "Stahlqualität S355 (anstatt S235)",
+      "special_requirements": [
+        "Mehrpreis für die Verwendung von Stahlbauteilen der Stahlqualität S355 anstatt S235, wenn dies nicht in der Position beschrieben ist."
+      ]
+    },
+    {
+      "position_no": "3..1",
+      "source_description_verbatim": "*** Pauschalposition 3. 1 Prüffähige statische Berechnung der Seilkonstruktion Prüffähige statische Berechnung der Seile und Netze auf Grundlage der Zulassung inkl. Nachweis der Anschlussdetails an den Stahlbau und Ermittlung der Auflagerlasten zur Übernahme in die ebenfalls zu erstellende statische Berechnung Stahlbau. Die Unterlagen sind digital, mindestens 6 Wochen vor Ausführung, zur Prüfung und Freigabe beim Architekten, dem Tragwerksplaner und zusätzlich 2-fach in Papierform beim Prüfingenieur vorzulegen.",
+      "quantity": 1,
+      "unit": "psch",
+      "material_spec": "",
+      "special_requirements": [
+        "Prüffähige statische Berechnung der Seilkonstruktion (Seile und Netze) auf Grundlage der Zulassung.",
+        "Inkl. Nachweis der Anschlussdetails an den Stahlbau und Ermittlung der Auflagerlasten zur Übernahme in die ebenfalls zu erstellende statische Berechnung Stahlbau.",
+        "Unterlagen sind digital, mindestens 6 Wochen vor Ausführung, zur Prüfung und Freigabe beim Architekten, dem Tragwerksplaner und zusätzlich 2-fach in Papierform beim Prüfingenieur vorzulegen."
+      ]
+    },
+    {
+      "position_no": "3..2",
+      "source_description_verbatim": "3..2 Edelstahl Seilnetze Geländerfüllung mit Netzen aus Edelstahlseilen und Randseil- System liefern und an den Haltelaschen und vertikalen Tragstäben der Stahlkonstruktion montieren. Anzahl + Länge: 4 Felder a 63.2 m 4 Felder a 68.5 m Höhe: 2.320 mm Seilnetzkonstruktion bestehend aus: 1. Netz: Werkstoff Seile und Klemmen: V4A 1.4401 Netzseil-Durchmesser: 2,0 mm Seilkonstruktion: 7x7 Maschengeometrie: Raute mit 60° Öffnungswinkel Maschenweite: 60 mm Maschenausrichtung: Vertikal Randausbildung: Geschlossene Maschen + Ösen 2. Rand-System mittels Randseilen: Menge: ca. 1.580 m Profile: drei horizontale Randseile Werkstoff: V4A 1.4401 Durchmesser: 8 mm Seilkonstruktion: 7x7 Seilführung-Abstände: ca. 1.320 - 2.640 mm Zu liefern ist ein Gesamtsystem aus Netz, Seilen, Seilhaltern Spannschlössern und Befestigungsmitteln usw. nach der durch den AN zu erstellenden Statik. Dem Lesitungsverzeichnis liegt als Orientierung eine Musterstatik zu diesem Projekt bei. Ausführung nach den Plänen: HAB_A_ A_GYM_DE_S-FB_A20 HAB_A_A_GYM_AN_N_V HAB_A_A_GYM_AN_O_V HAB A A GYM AN S V HAB A A GYM AN W V",
+      "quantity": 1300,
+      "unit": "m²",
+      "material_spec": "Edelstahlseile, Randseil-System, V4A 1.4401 (Seile und Klemmen), 2.0 mm Netzseil-Durchmesser, 7x7 Seilkonstruktion, Raute mit 60° Öffnungswinkel, 60 mm Maschenweite, V4A 1.4401 (Rand-System), 8 mm Durchmesser (Randseile)",
+      "special_requirements": [
+        "Geländerfüllung mit Netzen aus Edelstahlseilen und Randseil-System liefern.",
+        "Montage an Haltelaschen und vertikalen Tragstäben der Stahlkonstruktion.",
+        "Anzahl + Länge: 4 Felder à 63.2 m, 4 Felder à 68.5 m.",
+        "Höhe: 2.320 mm.",
+        "Seilnetzkonstruktion: Netzseil-Durchmesser 2,0 mm, Maschengeometrie Raute mit 60° Öffnungswinkel, Maschenweite 60 mm, Maschenausrichtung Vertikal, Randausbildung Geschlossene Maschen + Ösen.",
+        "Rand-System: ca. 1.580 m, drei horizontale Randseile, Durchmesser 8 mm, Seilführung-Abstände ca. 1.320 - 2.640 mm.",
+        "Lieferung eines Gesamtsystems aus Netz, Seilen, Seilhaltern, Spannschlössern und Befestigungsmitteln nach durch AN zu erstellender Statik.",
+        "Musterstatik liegt als Orientierung dem Leistungsverzeichnis bei.",
+        "Ausführung nach Plänen: HAB_A_A_GYM_DE_S-FB_A20, HAB_A_A_GYM_AN_N_V, HAB_A_A_GYM_AN_O_V, HAB_A_A_GYM_AN_S_V, HAB_A_A_GYM_AN_W_V."
+      ]
+    },
+    {
+      "position_no": "3..3",
+      "source_description_verbatim": "3..3 Vertikale Tragstäbe _ Netze Die seitliche Befestigung der Netze erfolgt durch vertikale zweigeteilte Rundstäbe die seitlich an den Haltelaschen der Tragseile befestigt werden. Hierfür erhalten die Rundstäbe an den Enden und am Stoß 3 Stück gebohrte Flachstahlstücke, 35/35/10 mm, die mit diesen verschweißt sind. Die Halteseile der Netzkonstruktion werden dann sowohl durch die Haltelaschen als auch durch die Flachstahlstücke der Rundstäbe geführt. Gesamtlänge: ca. 2.340 mm Durchmesser Rundstäbe: 10 mm Material: V4A Ausführung nach den Plänen: HAB_A_A_GYM_DE_S-FB_A20 HAB A A GYM AN N V HAB A A GYM AN O V HAB A A GYM AN S V HAB_A_A_GYM_AN_W_V",
+      "quantity": 16,
+      "unit": "St",
+      "material_spec": "Rundstäbe (vertikale zweigeteilte), Flachstahlstücke 35/35/10 mm, V4A",
+      "special_requirements": [
+        "Seitliche Befestigung der Netze durch vertikale zweigeteilte Rundstäbe.",
+        "Rundstäbe seitlich an Haltelaschen der Tragseile befestigt.",
+        "Rundstäbe an den Enden und am Stoß erhalten 3 Stück gebohrte Flachstahlstücke (35/35/10 mm), die mit diesen verschweißt sind.",
+        "Halteseile der Netzkonstruktion werden durch Haltelaschen und Flachstahlstücke der Rundstäbe geführt.",
+        "Gesamtlänge: ca. 2.340 mm.",
+        "Durchmesser Rundstäbe: 10 mm.",
+        "Ausführung nach Plänen: HAB_A_A_GYM_DE_S-FB_A20, HAB_A_A_GYM_AN_N_V, HAB_A_A_GYM_AN_O_V, HAB_A_A_GYM_AN_S_V, HAB_A_A_GYM_AN_W_V."
+      ]
+    },
+    {
+      "position_no": "3..4",
+      "source_description_verbatim": "3..4 Haltenlaschen Tragseile _ 50/35/10 mm Die Befestigung und Führung der Tragseile erfolgt durch Haltelaschen sowohl an den Stützen als auch an den Winkelprofilen der Stahlkonstruktion. Die Laschen werden an die Stahlprofile geschweißt, mit verzinkt und sind für die Durchführung der Seile und die Befestigung gebohrt. Abmessung: 50/35/10 mm Ausführung nach den Plänen: HAB_A A_GYM_DE_S-FB_A20 HAB_A_ A_GYM AN_N_V HAB A A GYM AN O V HAB A A GYM AN S V HAB_A_A_GYM_AN_W_V",
+      "quantity": 900,
+      "unit": "St",
+      "material_spec": "Haltelaschen 50/35/10 mm (Stahl)",
+      "special_requirements": [
+        "Befestigung und Führung der Tragseile durch Haltelaschen.",
+        "An den Stützen und an den Winkelprofilen der Stahlkonstruktion.",
+        "Laschen an Stahlprofile geschweißt, verzinkt und für die Durchführung der Seile und Befestigung gebohrt.",
+        "Ausführung nach Plänen: HAB_A_A_GYM_DE_S-FB_A20, HAB_A_A_GYM_AN_N_V, HAB_A_A_GYM_AN_O_V, HAB_A_A_GYM_AN_S_V, HAB_A_A_GYM_AN_W_V."
+      ]
+    },
+    {
+      "position_no": "3..5",
+      "source_description_verbatim": "*** gemäß Position 3.. 4 3..5 450 St Stunden/ME 0,00 Stunden 0,00 Haltenlaschen Tragseile_70/35/10 mm Abmessung: 70/35/10 mm",
+      "quantity": 450,
+      "unit": "St",
+      "material_spec": "Haltelaschen 70/35/10 mm (Stahl)",
+      "special_requirements": [
+        "Siehe Position 3..4 für weitere Details.",
+        "Abmessung: 70/35/10 mm."
+      ]
+    },
+    {
+      "position_no": "3..6",
+      "source_description_verbatim": "3..6 Edelstahlrahmen mit Seilnetzfüllung _ 2.450 x 3.550 mm Edelstahlrahmen gefüllt mit Netzen aus Edelstahlseilen als Absturzsicherung zwischen der Stahlkonstruktion. Typ 1: rechteckig Abmessung des Rahmens: 2.450 x 3.550 mm Absturzsicherung bestehend aus: 1. vierseitiger Rahmen, im Werk mit Netz bespannt: Rechteckprofil: ca. 30x30x1,5 mm Werkstoff: Edelstahl Bearbeitungsqualität: Ecken sauber auf Gehrung geschweißt Oberfläche: geschliffen Korn 240 Oberflächenbehandlung: Rahmen tauchgebeizt Befestigungsabstand: nach vom AN zu erstellenden Statik 2. Netz: Werkstoff Seile und Klemmen: V4A 1.4401 Netzseil-Durchmesser: 1,5 mm Maschengeometrie: Raute mit 60° Öffnungswinkel Maschenweite: 60 mm Maschenausrichtung: Vertikal 3. Befestigung Die Befestigung der Rahmen an der bauseitigen Stahl- konstruktion erfolgt mittel Stahllaschen und sichtbarer Verschraubung. Edelstahllasche ca. 40/30/8 mm an Rahmenprofil verschweißt, Stahllasche ca. 40/30/8 mm (seitlich + oben) bzw. ca. 80/30/8 mm (unten) an Stahlkonstruktion verschweißt und mit verzinkt, beide Laschen gebohrt inkl. der Verschraubung in Edelstahl. Anzahl der Befestigungspunkte nach der durch den AN vorzulegenden statischen Berechnung. Ausführung nach den Plänen: HAB A A GYM DE S TR-A-04-01 HAB_A_A_GYM_DE_S_TR-A-04-02 HAB A A GYM DE S TR-A-05 HAB A A GYM DE STR-A-06 HAB A A GYM DE S TR-A-07 HAB_A_A_GYM_DE_S_TR-A-08",
+      "quantity": 15,
+      "unit": "St",
+      "material_spec": "Edelstahlrahmen, Edelstahlseile, Rechteckprofil ca. 30x30x1.5 mm (Edelstahl), V4A 1.4401 (Seile und Klemmen), 1.5 mm Netzseil-Durchmesser, Raute mit 60° Öffnungswinkel, 60 mm Maschenweite, Stahllasche ca. 40/30/8 mm, Stahllasche ca. 80/30/8 mm",
+      "special_requirements": [
+        "Absturzsicherung zwischen der Stahlkonstruktion.",
+        "Typ 1: rechteckig, Abmessung des Rahmens: 2.450 x 3.550 mm.",
+        "Absturzsicherung bestehend aus: vierseitiger Rahmen, im Werk mit Netz bespannt; Ecken sauber auf Gehrung geschweißt; Oberfläche geschliffen Korn 240; Rahmen tauchgebeizt; Befestigungsabstand nach vom AN zu erstellender Statik.",
+        "Befestigung der Rahmen an der bauseitigen Stahlkonstruktion erfolgt mittels Stahllaschen und sichtbarer Verschraubung.",
+        "Edelstahllasche ca. 40/30/8 mm an Rahmenprofil verschweißt, Stahllasche ca. 40/30/8 mm (seitlich + oben) bzw. ca. 80/30/8 mm (unten) an Stahlkonstruktion verschweißt und mit verzinkt.",
+        "Beide Laschen gebohrt inkl. der Verschraubung in Edelstahl.",
+        "Anzahl der Befestigungspunkte nach der durch den AN vorzulegenden statischen Berechnung.",
+        "Ausführung nach Plänen: HAB_A_A_GYM_DE_S_TR-A-04-01 bis HAB_A_A_GYM_DE_S_TR-A-08."
+      ]
+    },
+    {
+      "position_no": "3..7",
+      "source_description_verbatim": "*** gemäß Position 3.. 6 3..7 9 St Stunden/ME 0,00 Stunden 0,00 Edelstahlrahmen mit Seilnetzfüllung _ 2.450 x 1.060 mm Typ 2: rechteckig Abmessung des Rahmens: 2.450 x 1.060 mm Zusätzlich ein Handlaufprofil als Flachstahl 30/10 mm, Länge ca. 2.520 mm, mit an der Stahlkonstruktion verschweißten Laschen 30/50/10 mm und mittels Senkkopfschrauben in Edelstahl verschraubt, inkl. der erforderlichen Senkungen und Bohrungen.",
+      "quantity": 9,
+      "unit": "St",
+      "material_spec": "Flachstahl 30/10 mm",
+      "special_requirements": [
+        "Siehe Position 3..6 für weitere Details.",
+        "Typ 2: rechteckig, Abmessung des Rahmens: 2.450 x 1.060 mm.",
+        "Zusätzlich ein Handlaufprofil als Flachstahl 30/10 mm (Länge ca. 2.520 mm), mit an der Stahlkonstruktion verschweißten Laschen 30/50/10 mm und mittels Senkkopfschrauben in Edelstahl verschraubt, inkl. der erforderlichen Senkungen und Bohrungen."
+      ]
+    },
+    {
+      "position_no": "3..8",
+      "source_description_verbatim": "*** gemäß Position 3.. 6 3..8 3 St Stunden/ME 0,00 Stunden 0,00 Edelstahlrahmen mit Seilnetzfüllung _ 1.520 x 1.060 mm Typ 10: rechteckig Abmessung des Rahmens: 1.520 x 1.060 mm Zusätzlich ein Handlaufprofil als Flachstahl 30/10 mm, Länge ca. 1.600 mm, mit an der Stahlkonstruktion und dem Geländerpfosten verschweißten Laschen 30/50/10 mm und mittels Senkkopfschrauben in Edelstahl verschraubt, inkl. der erforderlichen Senkungen und Bohrungen. Außerdem ein Geländerpfosten als Quadratrohr 50/50 mm, Länge ca. 1.150 mm, oberseitig mit aufgeschweißtem Deckel verschlossen und unten auf Stahlträger verschweißt.",
+      "quantity": 3,
+      "unit": "St",
+      "material_spec": "Flachstahl 30/10 mm, Quadratrohr 50/50 mm",
+      "special_requirements": [
+        "Siehe Position 3..6 für weitere Details.",
+        "Typ 10: rechteckig, Abmessung des Rahmens: 1.520 x 1.060 mm.",
+        "Zusätzlich ein Handlaufprofil als Flachstahl 30/10 mm (Länge ca. 1.600 mm), mit an der Stahlkonstruktion und dem Geländerpfosten verschweißten Laschen 30/50/10 mm und mittels Senkkopfschrauben in Edelstahl verschraubt, inkl. der erforderlichen Senkungen und Bohrungen.",
+        "Außerdem ein Geländerpfosten als Quadratrohr 50/50 mm (Länge ca. 1.150 mm), oberseitig mit aufgeschweißtem Deckel verschlossen und unten auf Stahlträger verschweißt."
+      ]
+    },
+    {
+      "position_no": "3..9",
+      "source_description_verbatim": "*** gemäß Position 3.. 6 3..9 4 St Stunden/ME 0,00 Stunden 0,00 Edelstahlrahmen mit Seilnetzfüllung _ 2.290 x 1.310 mm Typ 3: dreieckig Abmessung des Rahmens: 2.290 x 1.310 mm",
+      "quantity": 4,
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": [
+        "Siehe Position 3..6 für weitere Details.",
+        "Typ 3: dreieckig, Abmessung des Rahmens: 2.290 x 1.310 mm."
+      ]
+    },
+    {
+      "position_no": "3..10",
+      "source_description_verbatim": "*** gemäß Position 3.. 6 3..10 4 St Stunden/ME 0,00 Stunden 0,00 Edelstahlrahmen mit Seilnetzfüllung _ 2.450 x 1.430 / 2.220 mm Typ 4: rechteckig abgeschrägt Abmessung des Rahmens: 2.450 x 1.430 / 2.220 mm",
+      "quantity": 4,
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": [
+        "Siehe Position 3..6 für weitere Details.",
+        "Typ 4: rechteckig abgeschrägt, Abmessung des Rahmens: 2.450 x 1.430 / 2.220 mm."
+      ]
+    },
+    {
+      "position_no": "3..11",
+      "source_description_verbatim": "*** gemäß Position 3.. 6 3..11 3 St Stunden/ME 0,00 Stunden 0,00 Edelstahlrahmen mit Seilnetzfüllung _ 2.450 x 2.220 / 3.460 mm Typ 5: rechteckig abgeschrägt Abmessung des Rahmens: 2.450 x 2.220 / 3.460 mm",
+      "quantity": 3,
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": [
+        "Siehe Position 3..6 für weitere Details.",
+        "Typ 5: rechteckig abgeschrägt, Abmessung des Rahmens: 2.450 x 2.2

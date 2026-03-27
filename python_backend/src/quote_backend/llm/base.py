@@ -11,7 +11,7 @@ class LLMClient(ABC):
         pass
 
     @abstractmethod
-    async def generate_json(self, system: str, user: str):
+    async def generate_json(self, system: str, user: str) -> Dict[str, Any]:
         pass
 
 
@@ -23,6 +23,6 @@ class LLMClient(ABC):
         pdf_paths: List[str],
         response_schema: Any | None = None,
     ) -> Dict[str, Any]:
-        ...
+        pass
 
 

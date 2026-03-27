@@ -1,0 +1,12 @@
+line=1058
+column=9
+msg=Unterminated string starting at
+
+SNIPPET:
+"source_description_verbatim": "*** gemäß Position 3.. 6 3..11 3 St Stunden/ME 0,00 Stunden 0,00 Edelstahlrahmen mit Seilnetzfüllung _ 2.450 x 2.220 / 3.460 mm Typ 5: rechteckig abgeschrägt Abmessung des Rahmens: 2.450 x 2.220 / 3.460 mm",
+      "quantity": 3,
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": [
+        "Siehe Position 3..6 für weitere Details.",
+        "Typ 5: rechteckig abgeschrägt, Abmessung des Rahmens: 2.450 x 2.2

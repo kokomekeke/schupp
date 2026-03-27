@@ -44,7 +44,7 @@ class GeminiClient(LLMClient, ABC):
         )
 
         return self._call_with_retry(
-            mdoe="text_only",
+            mode="text_only",
             system=system,
             user=user,
             request_fn=lambda: self.client.models.generate_content(
@@ -67,10 +67,16 @@ class GeminiClient(LLMClient, ABC):
         print("Start: generate_json_from_pdfs")
         try:
             for pdf_path in pdf_paths:
-                uploaded = self.client.files.upload(file=pdf_path)
+                uploaded = self.client.files.upload(
+                    file=pdf_path,
+                    config={"mime_type": "application/pdf"},
+                )
                 uploaded_files.append(uploaded)
 
-            contents = [user, *uploaded_files]
+            contents = [
+                {"role": "user", "parts": [{"text": user}]},
+                *uploaded_files
+            ]
 
             config_kwargs = {
                 "system_instruction": system,
@@ -110,7 +116,7 @@ class GeminiClient(LLMClient, ABC):
     ) -> Dict[str, Any]:
         print(f"[GeminiClient] Starting request. mode={mode}") 
         last_error: Optional[Exception] = None
-        request_id = str[uuid.uuid4()]
+        request_id = str(uuid.uuid4())
 
         for attempt in range(1, self.max_retries + 1):
             try:
@@ -156,85 +162,85 @@ class GeminiClient(LLMClient, ABC):
         ) from last_error
 
 
-def _parse_response(self, response: Any, request_id: str, mode:str) -> Dict[str, Any]:
-    if hasattr(response, "parsed") and response.parsed is not None:
-        parsed = response.parsed
-        if isinstance(parsed, dict):
-            return parsed
-        if hasattr(parsed, "model_dump"):
-            return parsed.model_dump()
-        return json.loads(json.dumps(parsed, ensure_ascii=False))
+    def _parse_response(self, response: Any, request_id: str, mode:str) -> Dict[str, Any]:
+        if hasattr(response, "parsed") and response.parsed is not None:
+            parsed = response.parsed
+            if isinstance(parsed, dict):
+                return parsed
+            if hasattr(parsed, "model_dump"):
+                return parsed.model_dump()
+            return json.loads(json.dumps(parsed, ensure_ascii=False))
 
-    text = getattr(response, "text", None)
-    if not text:
-        self._write_debug_file(
-            request_id=request_id,
-            suffix="empty_response.txt",
-            content=repr(response),
-        )
-        raise ValueError("Gemini returned empty response text.")
-
-    self._write_debug_file(
-        request_id=request_id,
-        suffix=f"{mode}_raw_response.txt",
-        content=text,
-    )
-
-    cleaned = self._clean_json_text(text)
-
-    try:
-        return json.loads(cleaned)
-    except json.JSONDecodeError as e:
-        snippet_start = max(0, e.pos - 400)
-        snippet_end = min(len(cleaned), e.pos - 400)
-        snippet = cleaned[snippet_start:snippet_end]
+        text = getattr(response, "text", None)
+        if not text:
+            self._write_debug_file(
+                request_id=request_id,
+                suffix="empty_response.txt",
+                content=repr(response),
+            )
+            raise ValueError("Gemini returned empty response text.")
 
         self._write_debug_file(
             request_id=request_id,
-            suffix="json_decpde_error.txt",
-            content=(
-                f"line={e.lineno}\n"
-                f"column={e.colno}\n"
-                f"msg={e.msg}\n\n"
-                f"SNIPPET:\n{snippet}\n"
-            ),
+            suffix=f"{mode}_raw_response.txt",
+            content=text,
         )
 
-        raise ValueError(
-            f"Invalid JSON from Gemini at line {e.lineno}, column {e.colno}: {e.msg}"
-        )
+        cleaned = self._clean_json_text(text)
 
-def _clean_json_text(self, text:str) -> str:
-    cleaned = text.strip()
-    cleaned = cleaned.replace("```json", "").replace("```", "").strip()
-    return cleaned
+        try:
+            return json.loads(cleaned)
+        except json.JSONDecodeError as e:
+            snippet_start = max(0, e.pos - 400)
+            snippet_end = min(len(cleaned), e.pos + 400)
+            snippet = cleaned[snippet_start:snippet_end]
 
-def _should_retry(self, error: Exception, attempt: int) -> bool:
-    if attempt >= self.max_retries:
+            self._write_debug_file(
+                request_id=request_id,
+                suffix="json_decode_error.txt",
+                content=(
+                    f"line={e.lineno}\n"
+                    f"column={e.colno}\n"
+                    f"msg={e.msg}\n\n"
+                    f"SNIPPET:\n{snippet}\n"
+                ),
+            )
+
+            raise ValueError(
+                f"Invalid JSON from Gemini at line {e.lineno}, column {e.colno}: {e.msg}"
+            )
+
+    def _clean_json_text(self, text:str) -> str:
+        cleaned = text.strip()
+        cleaned = cleaned.replace("```json", "").replace("```", "").strip()
+        return cleaned
+
+    def _should_retry(self, error: Exception, attempt: int) -> bool:
+        if attempt >= self.max_retries:
+            return False
+
+        msg =str(error).lower()
+
+        transient_markers = [
+            "429",
+            "rate limit",
+            "resource exhausted",
+            "503",
+            "deadline",
+            "timeout",
+            "temporarily unavailable",
+            "internal error",
+            "connection reset",
+            "service unavailable",
+        ]
+        if any(marker in msg for marker in transient_markers):
+            return True
         return False
 
-    msg =str(error).lower()
 
-    transient_markers = [
-        "429",
-        "rate limit",
-        "resource exhausted",
-        "503",
-        "deadline",
-        "timeout",
-        "temporarily unavailable",
-        "internal error",
-        "connection reset",
-        "service unavailable",
-    ]
-    if any(marker in msg for marker in transient_markers):
-        return True
-    return False
-
-
-def _write_debug_file(self, request_id: str, suffix: str, content: str) -> None:
-    path = self.debug_dir / f"{request_id}_{suffix}"
-    path.write_text(content, encoding="utf-8")
+    def _write_debug_file(self, request_id: str, suffix: str, content: str) -> None:
+        path = self.debug_dir / f"{request_id}_{suffix}"
+        path.write_text(content, encoding="utf-8")
 
 
 
