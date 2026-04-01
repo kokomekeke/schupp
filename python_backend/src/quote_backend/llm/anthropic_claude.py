@@ -19,7 +19,7 @@ class ClaudeClient(LLMClient, ABC):
         max_retries: int = 3,
         retry_base_delay: float = 1.0,
         debug_dir: str = "debug_llm",
-        max_tokens: int = 8192,
+        max_tokens: int = 18384,
     ):
         if not api_key:
             raise ValueError("ANTHROPIC_API_KEY is missing.")
@@ -44,6 +44,7 @@ class ClaudeClient(LLMClient, ABC):
         return "claude"
 
     async def generate_json(self, system: str, user: str) -> Dict[str, Any]:
+        print("ClaudeClient.generate_json called")
         return self._call_with_retry(
             mode="text_only",
             system=system,
@@ -63,6 +64,12 @@ class ClaudeClient(LLMClient, ABC):
                 ],
             ),
         )
+    
+
+    async def upload_file(self, file_path: str) -> str:
+        uploaded = self.client.beta.files.upload(file=Path(file_path))
+        return uploaded.id
+
 
     async def generate_json_from_pdfs(
         self,
@@ -73,7 +80,7 @@ class ClaudeClient(LLMClient, ABC):
     ) -> Dict[str, Any]:
         uploaded_files = []
 
-        print("Start: generate_json_from_pdfs")
+        print("ClaudeClient.generate_json_from_pdfs called")
         try:
             for pdf_path in pdf_paths:
                 print(f"Uploading PDF: {pdf_path}")
@@ -165,7 +172,9 @@ class ClaudeClient(LLMClient, ABC):
                 )
 
                 response = request_fn()
-
+                print(f"[ClaudeClient] Received response for request_id={request_id} mode={mode}")
+                print(f"Response content: {getattr(response, 'content', None)}")
+                print(f"Response raw: {repr(response)}")
                 parsed = self._parse_response(
                     response=response,
                     request_id=request_id,
@@ -219,6 +228,7 @@ class ClaudeClient(LLMClient, ABC):
         request_id: str,
         mode: str,
     ) -> Dict[str, Any]:
+        print(f"[ClaudeClient] Parsing response for request_id={request_id} mode={mode}")
         content_blocks = getattr(response, "content", None) or []
 
         for block in content_blocks:

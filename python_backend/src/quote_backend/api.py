@@ -39,7 +39,6 @@ def health():
 async def analyze_tender(
     pdfs: Annotated[list[UploadFile], File(...)],
 ):
-
     if len(pdfs) < 1:
         raise HTTPException(
             status_code=400,
@@ -73,7 +72,10 @@ async def analyze_tender(
         extraction_prompt = load_prompt(settings.EXTRACTION_PROMPT_FILE)
         normalization_prompt = load_prompt(settings.NORMALIZATION_PROMPT_FILE)
         pricing_prompt = load_prompt(settings.PRICING_PROMPT_FILE)
-
+        print("Prompts loaded:")
+        print("Extraction Prompt:", extraction_prompt[:200], "...")
+        print("Normalization Prompt:", normalization_prompt[:200], "...")
+        print("Pricing Prompt:", pricing_prompt[:200], "...")
         pipeline = TenderPipeline(
             llm=llm,
             extraction_prompt=extraction_prompt,
@@ -109,15 +111,15 @@ async def analyze_tender(
         priced_path = RESULT_DIR / f"{job_id}_priced.json"
 
         extracted_path.write_text(
-            json.dumps(result.extracted.model_dump(), ensure_ascii=False, indent=2),
+            json.dumps(result.extracted.model_dump(mode="json"), ensure_ascii=False, indent=2),
             encoding="utf-8",
         )
         # normalized_path.write_text(
-        #     json.dumps(result.normalized.model_dump(), ensure_ascii=False, indent=2),
+        #     json.dumps(result.normalized.model_dump(mode="json"), ensure_ascii=False, indent=2),
         #     encodings="utf-8",
         # )
         # priced_path.write_text(
-        #     json.dumps(result.priced.model_dump(), ensure_ascii=False, indent=2),
+        #     json.dumps(result.priced.model_dump(mode="json"), ensure_ascii=False, indent=2),
         #     encoding="utf-8",
         # )
 

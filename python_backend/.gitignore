@@ -23,3 +23,6 @@ Thumbs.db
 
 # debug msges
 debug_llm/
+
+#output files
+generated_results/
