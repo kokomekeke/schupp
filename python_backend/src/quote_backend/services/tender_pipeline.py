@@ -30,6 +30,7 @@ class TenderPipeline:
         except ValueError:
             return (1, value)
 
+
     def _write_pipeline_debug_json(self, name: str, data: dict) -> None:
         debug_dir = Path("debug_pipeline")
         debug_dir.mkdir(exist_ok=True)
@@ -195,10 +196,6 @@ class TenderPipeline:
             self._write_pipeline_debug_json(
                 "normalized_result",
                 normalized.model_dump(mode="json"),
-            )
-            self._write_pipeline_debug_json(
-                "extracted_merged",
-                extracted.model_dump(mode="json"),
             )
 
             logger.debug("End: Normalization step (dummy)")

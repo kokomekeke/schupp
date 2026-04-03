@@ -16,6 +16,7 @@ from .pricing import compute_lines
 from .prompt import build_prompt, PROMPT_VERSION, load_master_prompt
 from .settings import get_settings
 from .services.logging_service import setup_logging, get_logger
+import logging
 import traceback
 
 MAX_PDFS = 10
@@ -34,10 +35,21 @@ RESULT_DIR.mkdir(exist_ok=True)
 
 @app.get("/health")
 def health():
-    return {"ok": True, "llm": llm.name}
+    return {"ok": True, "llm": llm.name, "log_level": settings.LOG_LEVEL}
 
-
-
+@app.get("/help/logging")
+def logging_help():
+    return {
+        "available_log_levels": [
+            "CRITICAL",
+            "ERROR",
+            "WARNING",
+            "INFO",
+            "DEBUG"
+        ],
+        "current_log_level_env": os.getenv("LOG_LEVEL"),
+        "effective_log_level": logging.getLevelName(logging.getLogger().level)
+    }
 
 @app.post("/v1/tender/analyze", response_model=TenderAnalyzeResponse)
 async def analyze_tender(
@@ -101,8 +113,6 @@ async def analyze_tender(
         
         except Exception as e:
             logger.exception("Unexpected error during tender analysis:")
-            logger.exception(type(e).__name__, str(e))
-            logger.exception(traceback.format_exc())
             raise HTTPException(
                 status_code=500,
                 detail=f"Unexpected pipeline error: {str(e)}"
@@ -118,10 +128,10 @@ async def analyze_tender(
             json.dumps(result.extracted.model_dump(mode="json"), ensure_ascii=False, indent=2),
             encoding="utf-8",
         )
-        # normalized_path.write_text(
-        #     json.dumps(result.normalized.model_dump(mode="json"), ensure_ascii=False, indent=2),
-        #     encodings="utf-8",
-        # )
+        normalized_path.write_text(
+            json.dumps(result.normalized.model_dump(mode="json"), ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
         # priced_path.write_text(
         #     json.dumps(result.priced.model_dump(mode="json"), ensure_ascii=False, indent=2),
         #     encoding="utf-8",

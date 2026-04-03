@@ -18,7 +18,7 @@ def setup_logging(
     """
 
     level = getattr(logging, log_level.upper(), logging.INFO)
-
+    print(f"Setting up logging: level={log_level}, dir={log_dir}, filename={log_filename}")
     log_path = Path(log_dir)
     log_path.mkdir(parents=True, exist_ok=True)
 
@@ -62,4 +62,3 @@ def setup_logging(
 def get_logger(name: str) -> logging.Logger:
     return logging.getLogger(name)
 
-    
