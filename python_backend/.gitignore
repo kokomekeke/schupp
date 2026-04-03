@@ -23,6 +23,8 @@ Thumbs.db
 
 # debug msges
 debug_llm/
+debug_pipeline/
+logs/
 
 #output files
 generated_results/

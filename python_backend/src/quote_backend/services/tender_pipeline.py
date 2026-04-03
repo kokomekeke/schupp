@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 from ..services.logging_service import get_logger
+from .normalization import PositionNormalizer
 
 from ..schemas import (
     ExtractionResult,
@@ -187,17 +188,19 @@ class TenderPipeline:
             logger.info(f"Extraction completed. Total positions: {len(extracted.positions)}, "
                         f"Missing info: {len(extracted.missing_information)}, "
                         f"Warnings: {len(extracted.warnings)}")
-            logger.debug("Start: Normalization step (dummy)")
-            normalized = NormalizationResult(
-                project_summary=NormalizedProjectSummary(
-                    project_name=extracted.project_summary.project_name,
-                    site_location=extracted.project_summary.site_location,
-                    project_type=extracted.project_summary.project_type,
-                ),
-                normalized_positions=[],
-                missing_information=[],
-                warnings=["Normalization step is temporarily disabled."],
+
+            logger.debug("Start: Normalization step")
+            normalizer = PositionNormalizer()
+            normalized = normalizer.normalize(extracted)
+            self._write_pipeline_debug_json(
+                "normalized_result",
+                normalized.model_dump(mode="json"),
             )
+            self._write_pipeline_debug_json(
+                "extracted_merged",
+                extracted.model_dump(mode="json"),
+            )
+
             logger.debug("End: Normalization step (dummy)")
             logger.debug("Start: Pricing step (dummy)")
             priced = PricingResult(
