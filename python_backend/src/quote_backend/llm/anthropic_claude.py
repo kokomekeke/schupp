@@ -7,8 +7,10 @@ from typing import Dict, Any, List, Optional
 import time
 
 from .base import LLMClient
+from ..services.logging_service import get_logger
 import anthropic
 
+logger = get_logger(__name__)
 
 class ClaudeClient(LLMClient, ABC):
     FILES_BETA = "files-api-2025-04-14"
@@ -45,7 +47,8 @@ class ClaudeClient(LLMClient, ABC):
         return "claude"
 
     async def generate_json(self, system: str, user: str) -> Dict[str, Any]:
-        print("ClaudeClient.generate_json called")
+        
+        logger.debug("ClaudeClient.generate_json called")
         return self._call_with_retry(
             mode="text_only",
             system=system,
@@ -79,7 +82,7 @@ class ClaudeClient(LLMClient, ABC):
         response_schema: dict | None = None,
         step_name: str = "generic",
     ) -> Dict[str, Any]:
-        print("ClaudeClient.generate_json_from_file_id called")
+        logger.debug("ClaudeClient.generate_json_from_file_id called")
         if response_schema is None:
             raise ValueError("Claude PDF extraction requires response_schema.")
 
@@ -133,21 +136,21 @@ class ClaudeClient(LLMClient, ABC):
         user: str,
         request_fn,
     ) -> Dict[str, Any]:
-        print(f"[ClaudeClient] Starting request. mode={mode}")
         last_error: Optional[Exception] = None
         request_id = str(uuid.uuid4())
+        logger.debug(f"Starting request. mode={mode} request_id={request_id}")
 
         for attempt in range(1, self.max_retries + 1):
             try:
-                print(
+                logger.debug(
                     f"[ClaudeClient] request_id={request_id} "
                     f"mode={mode} attempt={attempt}/{self.max_retries}"
                 )
 
                 response = request_fn()
-                print(f"[ClaudeClient] Received response for request_id={request_id} mode={mode}")
-                print(f"Response content: {getattr(response, 'content', None)}")
-                print(f"Response raw: {repr(response)}")
+                logger.debug(f"Received response for request_id={request_id} mode={mode}")
+                logger.debug(f"Response content: {getattr(response, 'content', None)}")
+                logger.debug(f"Response raw: {repr(response)}")
                 parsed = self._parse_response(
                     response=response,
                     request_id=request_id,
@@ -167,7 +170,7 @@ class ClaudeClient(LLMClient, ABC):
                 last_error = e
 
                 error_text = f"{type(e).__name__}: {str(e)}"
-                print(
+                logger.error(
                     f"[ClaudeClient] ERROR request_id={request_id} "
                     f"attempt={attempt}: {error_text}"
                 )
@@ -191,7 +194,7 @@ class ClaudeClient(LLMClient, ABC):
                     break
 
                 sleep_s = self.retry_base_delay * (2 ** (attempt - 1))
-                print(f"[ClaudeClient] retrying in {sleep_s:.1f}s...")
+                logger.debug(f"[ClaudeClient] retrying in {sleep_s:.1f}s...")
                 time.sleep(sleep_s)
 
         raise RuntimeError(
@@ -205,7 +208,7 @@ class ClaudeClient(LLMClient, ABC):
         request_id: str,
         mode: str,
     ) -> Dict[str, Any]:
-        print(f"[ClaudeClient] Parsing response for request_id={request_id} mode={mode}")
+        logger.debug(f"[ClaudeClient] Parsing response for request_id={request_id} mode={mode}")
         content_blocks = getattr(response, "content", None) or []
 
         for block in content_blocks:
@@ -310,16 +313,16 @@ class ClaudeClient(LLMClient, ABC):
             status: str, # "success" || "error" || "raw"
             content: str
             ) -> None:
-        date = time.strftime("%Y%m%d%H%M%S")
+        date = time.strftime("%Y%m%d_%H%M%S")
         safe_step = "".join(c for c in step if c.isalnum() or c in ("_", "-"))
         filename = f"{date}_{request_id}_{safe_step}_attempt{attempt}_{status}.json"
         safe_filename = "".join(c for c in filename if c.isalnum() or c in ("_", "-", "."))
         path = self.debug_dir / safe_filename
         try:
             path.write_text(content, encoding="utf-8")
-            print(f"[ClaudeClient] Wrote debug file: {path}")
+            logger.debug(f"Wrote debug file: {path}")
         except Exception as e:
-            print(f"[ClaudeClient] DEBUG WRITE FAILED: {e}")
+            logger.error(f"DEBUG WRITE FAILED: {e}")
 
     def _make_strict_json_schema(self, schema: Any) -> Any:
         if isinstance(schema, dict):

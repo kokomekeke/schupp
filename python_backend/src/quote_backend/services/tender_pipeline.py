@@ -1,5 +1,6 @@
 import json
 from pathlib import Path
+from ..services.logging_service import get_logger
 
 from ..schemas import (
     ExtractionResult,
@@ -13,6 +14,7 @@ from ..schemas import (
     SectionDetectionResult,
 )
 
+logger = get_logger(__name__)
 
 class TenderPipeline:
     def __init__(self, llm, extraction_prompt: str, normalization_prompt: str, pricing_prompt: str):
@@ -39,7 +41,7 @@ class TenderPipeline:
             json.dumps(data, ensure_ascii=False, indent=2, default=str),
             encoding="utf-8",
         )
-        print(f"[TenderPipeline] Wrote debug file: {path}")
+        logger.debug(f"[TenderPipeline] Wrote debug file: {path}")
 
     async def run(self, pdf_paths: list[str]) -> TenderPipelineResult:
         file_ids = [await self.llm.upload_file(Path(pdf_path)) for pdf_path in pdf_paths]
@@ -115,7 +117,7 @@ class TenderPipeline:
                 section_prefixes = list(dict.fromkeys(section_prefixes))
                 
                 section_prefixes = sorted(section_prefixes, key=self._prefix_sort_key)
-                print(f"Detected sections for file {file_id}: {section_prefixes}")
+                logger.debug(f"Detected section prefixes for file {file_id}: {section_prefixes}")
     
                 for prefix in section_prefixes:
                     part = await self.llm.generate_json_from_file_id(
@@ -163,7 +165,7 @@ class TenderPipeline:
                 )
 
                 if key in seen:
-                    print(f"[DEDUP] Skipping duplicate: {key}")
+                    logger.debug(f"[DEDUP] Skipping duplicate position: {key}")
                     continue
 
                 seen.add(key)
@@ -182,8 +184,10 @@ class TenderPipeline:
                 "extracted_merged",
                 extracted.model_dump(mode="json"),
             )
-
-            print("Start: Normalization step (dummy)")
+            logger.info(f"Extraction completed. Total positions: {len(extracted.positions)}, "
+                        f"Missing info: {len(extracted.missing_information)}, "
+                        f"Warnings: {len(extracted.warnings)}")
+            logger.debug("Start: Normalization step (dummy)")
             normalized = NormalizationResult(
                 project_summary=NormalizedProjectSummary(
                     project_name=extracted.project_summary.project_name,
@@ -194,15 +198,15 @@ class TenderPipeline:
                 missing_information=[],
                 warnings=["Normalization step is temporarily disabled."],
             )
-
-            print("Start: Pricing step (dummy)")
+            logger.debug("End: Normalization step (dummy)")
+            logger.debug("Start: Pricing step (dummy)")
             priced = PricingResult(
                 positions=[],
                 totals=PricingTotals(),
                 warnings=["Pricing step is temporarily disabled."],
             )
 
-            print("End: run")
+            logger.debug("End: run")
             return TenderPipelineResult(
                 extracted=extracted,
                 normalized=normalized,

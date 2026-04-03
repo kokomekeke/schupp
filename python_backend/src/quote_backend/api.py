@@ -15,14 +15,18 @@ from .services.tender_pipeline import TenderPipeline
 from .pricing import compute_lines
 from .prompt import build_prompt, PROMPT_VERSION, load_master_prompt
 from .settings import get_settings
+from .services.logging_service import setup_logging, get_logger
 import traceback
 
 MAX_PDFS = 10
 
 PROMPT_VERSION = "lakatos-json-v2"
+
 app = FastAPI(openapi_version="3.0.3")
 llm = get_llm()
 settings = get_settings()
+setup_logging(log_dir=settings.LOG_DIR, log_level=settings.LOG_LEVEL, log_filename=settings.LOG_FILENAME)
+logger = get_logger(__name__)
 
 RESULT_DIR = Path("generated_results")
 RESULT_DIR.mkdir(exist_ok=True)
@@ -72,10 +76,10 @@ async def analyze_tender(
         extraction_prompt = load_prompt(settings.EXTRACTION_PROMPT_FILE)
         normalization_prompt = load_prompt(settings.NORMALIZATION_PROMPT_FILE)
         pricing_prompt = load_prompt(settings.PRICING_PROMPT_FILE)
-        print("Prompts loaded:")
-        print("Extraction Prompt:", extraction_prompt[:200], "...")
-        print("Normalization Prompt:", normalization_prompt[:200], "...")
-        print("Pricing Prompt:", pricing_prompt[:200], "...")
+        logger.info("Prompts loaded successfully.")
+        logger.debug(f"Extraction Prompt: {extraction_prompt[:200]}...")
+        logger.debug(f"Normalization Prompt: {normalization_prompt[:200]}...")
+        logger.debug(f"Pricing Prompt: {pricing_prompt[:200]}...")
         pipeline = TenderPipeline(
             llm=llm,
             extraction_prompt=extraction_prompt,
@@ -96,9 +100,9 @@ async def analyze_tender(
             )
         
         except Exception as e:
-            print("Unexpected pipeline error:")
-            print(type(e).__name__, str(e))
-            traceback.print_exc()
+            logger.exception("Unexpected error during tender analysis:")
+            logger.exception(type(e).__name__, str(e))
+            logger.exception(traceback.format_exc())
             raise HTTPException(
                 status_code=500,
                 detail=f"Unexpected pipeline error: {str(e)}"

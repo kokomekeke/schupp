@@ -37,6 +37,9 @@ class Settings:
         "PROMPT_FILE",
         "prompts/lakatos_acelszerkezet_master_prompt_json_v2.txt"
     )
+    LOG_LEVEL: str = "INFO"
+    LOG_DIR: str = "logs"
+    LOG_FILENAME: str = "app.log"
 
 
 @lru_cache
