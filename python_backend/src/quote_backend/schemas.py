@@ -224,8 +224,8 @@ class ExtractedPosition(BaseModel):
 
 
 class ExtractionResult(BaseModel):
-    project_summary: ExtractionProjectSummary
-    positions: List[ExtractedPosition]
+    project_summary: ExtractionProjectSummary = Field(default_factory=ExtractionProjectSummary)
+    positions: List[ExtractedPosition] = Field(default_factory=list)
     missing_information: List[str] = Field(default_factory=list)
     warnings: List[str] = Field(default_factory=list)
 
@@ -255,8 +255,8 @@ class NormalizedPosition(BaseModel):
 
 
 class NormalizationResult(BaseModel):
-    project_summary: NormalizedProjectSummary
-    normalized_positions: List[NormalizedPosition]
+    project_summary: NormalizedProjectSummary = Field(default_factory=NormalizedProjectSummary)
+    normalized_positions: List[NormalizedPosition] = Field(default_factory=list)
     missing_information: List[str] = Field(default_factory=list)
     warnings: List[str] = Field(default_factory=list)
 
@@ -306,8 +306,8 @@ class PricingTotals(BaseModel):
 
 
 class PricingResult(BaseModel):
-    positions: List[PricedPosition]
-    totals: PricingTotals
+    positions: List[PricedPosition] = Field(default_factory=list)
+    totals: PricingTotals = Field(default_factory=PricingTotals)
     warnings: List[str] = Field(default_factory=list)
 
 
@@ -316,3 +316,16 @@ class TenderPipelineResult(BaseModel):
     normalized: NormalizationResult
     priced: PricingResult
 
+
+class PositionsExtractionResult(BaseModel):
+    positions: List[ExtractedPosition] = Field(default_factory=list)
+
+class SummaryExtractionResult(BaseModel):
+    project_summary: ExtractionProjectSummary = Field(default_factory=ExtractionProjectSummary)
+    missing_information: List[str] = Field(default_factory=list)
+    warnings: List[str] = Field(default_factory=list)
+
+class SectionDetectionResult(BaseModel):
+    section_prefixes: List[str] = Field(default_factory=list)
+    warnings: List[str] = Field(default_factory=list)
+    

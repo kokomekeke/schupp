@@ -14,13 +14,16 @@ class LLMClient(ABC):
     async def generate_json(self, system: str, user: str) -> Dict[str, Any]:
         pass
 
+    @abstractmethod
+    async def upload_file(self, file_path: str) -> str:
+        pass
 
     @abstractmethod
-    async def generate_json_from_pdfs(
+    async def generate_json_from_file_id(
         self,
         system: str,
         user: str,
-        pdf_paths: List[str],
+        file_id: str,
         response_schema: Any | None = None,
     ) -> Dict[str, Any]:
         pass

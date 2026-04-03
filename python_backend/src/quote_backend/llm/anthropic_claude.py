@@ -4,6 +4,7 @@ import uuid
 from pathlib import Path
 from abc import ABC
 from typing import Dict, Any, List, Optional
+import time
 
 from .base import LLMClient
 import anthropic
@@ -70,88 +71,60 @@ class ClaudeClient(LLMClient, ABC):
         uploaded = self.client.beta.files.upload(file=Path(file_path))
         return uploaded.id
 
-
-    async def generate_json_from_pdfs(
+    async def generate_json_from_file_id(
         self,
         system: str,
         user: str,
-        pdf_paths: List[str],
-        response_schema: Any | None = None,
+        file_id: str,
+        response_schema: dict | None = None,
+        step_name: str = "generic",
     ) -> Dict[str, Any]:
-        uploaded_files = []
+        print("ClaudeClient.generate_json_from_file_id called")
+        if response_schema is None:
+            raise ValueError("Claude PDF extraction requires response_schema.")
 
-        print("ClaudeClient.generate_json_from_pdfs called")
-        try:
-            for pdf_path in pdf_paths:
-                print(f"Uploading PDF: {pdf_path}")
-                uploaded = self.client.beta.files.upload(file=Path(pdf_path))
-                print(f"Uploaded OK: {uploaded.id}")
-
-                uploaded_files.append(uploaded)
-
-            user_content: List[Dict[str, Any]] = [
-                {
-                    "type": "text",
-                    "text": user,
-                }
-            ]
-
-            for uploaded in uploaded_files:
-                user_content.append(
-                    {
-                        "type": "document",
-                        "source": {
-                            "type": "file",
-                            "file_id": uploaded.id,
-                        },
-                    }
-                )
-
-            print("End: generate_json_from_pdfs")
-
-            print("response_schema is None:", response_schema is None)
-            print("response_schema type:", type(response_schema))
-
-            if response_schema is None:
-                raise ValueError("Claude PDF extraction requires response_schema.")
-
-            strict_schema = self._make_strict_json_schema(response_schema)
-            return self._call_with_retry(
-                mode="pdf_input_structured",
+        strict_schema = self._make_strict_json_schema(response_schema)
+        return self._call_with_retry(
+            mode="pdf_input_structured",
+            system=system,
+            user=user,
+            request_fn=lambda: self.client.messages.create(
+                model=self.model,
+                max_tokens=self.max_tokens,
                 system=system,
-                user=user,
-                request_fn=lambda: self.client.messages.create(
-                    model=self.model,
-                    max_tokens=self.max_tokens,
-                    system=system,
-                    tools=[
-                        {
-                            "name": "return_json",
-                            "description": "Return the final structured JSON result.",
-                            "input_schema": strict_schema,
-                            "strict": True,
-                        }
-                    ],
-                    tool_choice={
-                        "type": "tool",
+                tools=[
+                    {
                         "name": "return_json",
-                    },
-                    messages=[
-                        {
-                            "role": "user",
-                            "content": user_content,
-                        }
-                    ],
-                ),
-            )
-
-        finally:
-            for uploaded in uploaded_files:
-                try:
-                    self.client.beta.files.delete(uploaded.id)
-
-                except Exception:
-                    pass
+                        "description": "Return the final structured JSON result.",
+                        "input_schema": strict_schema,
+                        "strict": True,
+                    }
+                ],
+                tool_choice={
+                    "type": "tool",
+                    "name": "return_json",
+                },
+                messages=[
+                    {
+                        "role": "user",
+                        "content": [
+                            {
+                                "type": "text",
+                                "text": user,
+                            },
+                            {
+                                "type": "document",
+                                "source": {
+                                    "type": "file",
+                                    "file_id": file_id,
+                                },
+                            },
+                        ],
+                    }
+                ],
+            ),
+        )
+    
 
     def _call_with_retry(
         self,
@@ -183,7 +156,9 @@ class ClaudeClient(LLMClient, ABC):
 
                 self._write_debug_file(
                     request_id=request_id,
-                    suffix=f"attempt_{attempt}_success.json",
+                    step=mode,
+                    attempt=attempt,
+                    status="success",
                     content=json.dumps(parsed, ensure_ascii=False, indent=2),
                 )
                 return parsed
@@ -199,7 +174,9 @@ class ClaudeClient(LLMClient, ABC):
 
                 self._write_debug_file(
                     request_id=request_id,
-                    suffix=f"attempt_{attempt}_error.txt",
+                    step=f"{mode}_error",
+                    attempt=attempt,
+                    status="error",
                     content=(
                         f"mode={mode}\n"
                         f"attempt={attempt}\n"
@@ -257,14 +234,18 @@ class ClaudeClient(LLMClient, ABC):
         if not text:
             self._write_debug_file(
                 request_id=request_id,
-                suffix="empty_response.txt",
+                step="empty_response",
+                attempt=0,
+                status="error",
                 content=repr(response),
             )
             raise ValueError("Claude returned empty response text.")
 
         self._write_debug_file(
             request_id=request_id,
-            suffix=f"{mode}_raw_response.txt",
+            step=f"{mode}_raw_response",
+            attempt=0,
+            status="raw",
             content=text,
         )
 
@@ -279,7 +260,9 @@ class ClaudeClient(LLMClient, ABC):
 
             self._write_debug_file(
                 request_id=request_id,
-                suffix="json_decode_error.txt",
+                step=f"{mode}_json_decode_error",
+                attempt=0,
+                status="error",
                 content=(
                     f"line={e.lineno}\n"
                     f"column={e.colno}\n"
@@ -319,9 +302,24 @@ class ClaudeClient(LLMClient, ABC):
         ]
         return any(marker in msg for marker in transient_markers)
 
-    def _write_debug_file(self, request_id: str, suffix: str, content: str) -> None:
-        path = self.debug_dir / f"{request_id}_{suffix}"
-        path.write_text(content, encoding="utf-8")
+    def _write_debug_file(
+            self, 
+            request_id: str,
+            step: str,
+            attempt: int,
+            status: str, # "success" || "error" || "raw"
+            content: str
+            ) -> None:
+        date = time.strftime("%Y%m%d%H%M%S")
+        safe_step = "".join(c for c in step if c.isalnum() or c in ("_", "-"))
+        filename = f"{date}_{request_id}_{safe_step}_attempt{attempt}_{status}.json"
+        safe_filename = "".join(c for c in filename if c.isalnum() or c in ("_", "-", "."))
+        path = self.debug_dir / safe_filename
+        try:
+            path.write_text(content, encoding="utf-8")
+            print(f"[ClaudeClient] Wrote debug file: {path}")
+        except Exception as e:
+            print(f"[ClaudeClient] DEBUG WRITE FAILED: {e}")
 
     def _make_strict_json_schema(self, schema: Any) -> Any:
         if isinstance(schema, dict):
