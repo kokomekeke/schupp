@@ -59,6 +59,7 @@ class PositionNormalizer:
         "other",
     }
 
+    # A schema-val kompatibilis értékek
     ALLOWED_MATERIAL_CATEGORIES = {
         "standard_steel",
         "s355",
@@ -68,15 +69,34 @@ class PositionNormalizer:
         "other",
     }
 
+    # A schema-val kompatibilis értékek
     ALLOWED_SURFACE_TREATMENTS = {
-        "galvanized",
-        "powder_coated",
-        "painted",
-        "fire_protection",
         "none",
+        "painted",
+        "powder_coated",
+        "galvanized",
+        "fire_protection",
+        "mixed",
     }
 
+    # A schema-val kompatibilis értékek
     ALLOWED_COMPLEXITY = {"low", "medium", "high"}
+
+    ALLOWED_CONFIDENCE = {"low", "medium", "high"}
+
+    ALLOWED_OPERATIONS = {
+        "cutting",
+        "drilling",
+        "welding",
+        "fabrication",
+        "galvanizing",
+        "coating",
+        "transport",
+        "lifting",
+        "installation",
+        "planning",
+        "documentation",
+    }
 
     def __init__(self, llm: LLMClient, normalization_prompt: str) -> None:
         self.llm = llm
@@ -130,7 +150,11 @@ class PositionNormalizer:
             context=context,
         )
 
-        validated = self._validate_llm_result(llm_result, clean_description, clean_material_spec)
+        validated = self._validate_llm_result(
+            llm_result,
+            clean_description,
+            clean_material_spec,
+        )
 
         assumptions.extend(validated["assumptions"])
         risk_flags.extend(validated["risk_flags"])
@@ -167,6 +191,9 @@ class PositionNormalizer:
             requires_engineering=validated["requires_engineering"],
             requires_documentation=validated["requires_documentation"],
             requires_transport=validated["requires_transport"],
+            detected_operations=validated["detected_operations"],
+            missing_information=validated["missing_information"],
+            confidence=validated["confidence"],
             assumptions=assumptions,
             risk_flags=risk_flags,
         )
@@ -214,6 +241,8 @@ class PositionNormalizer:
             "requires_engineering": False,
             "requires_documentation": False,
             "requires_transport": False,
+            "detected_operations": [],
+            "missing_information": [],
             "assumptions": [],
             "risk_flags": [reason, "Fallback normalization used."],
             "confidence": "low",
@@ -234,28 +263,46 @@ class PositionNormalizer:
             risk_flags.append("Invalid work_category from LLM; replaced with 'other'.")
 
         material_category = result.get("material_category")
-        if material_category not in self.ALLOWED_MATERIAL_CATEGORIES:
+        if material_category == "unknown" or material_category not in self.ALLOWED_MATERIAL_CATEGORIES:
             material_category = self._fallback_material_category(clean_description, clean_material_spec)
             risk_flags.append("Invalid material_category from LLM; fallback used.")
 
         surface_treatment = result.get("surface_treatment")
-        if surface_treatment not in self.ALLOWED_SURFACE_TREATMENTS:
+        if surface_treatment == "unknown" or surface_treatment not in self.ALLOWED_SURFACE_TREATMENTS:
             surface_treatment = self._fallback_surface_treatment(clean_description)
             risk_flags.append("Invalid surface_treatment from LLM; fallback used.")
 
         fabrication_complexity = result.get("fabrication_complexity")
-        if fabrication_complexity not in self.ALLOWED_COMPLEXITY:
-            fabrication_complexity = "low"
-            risk_flags.append("Invalid fabrication_complexity from LLM; replaced with 'low'.")
+        if fabrication_complexity == "unknown" or fabrication_complexity not in self.ALLOWED_COMPLEXITY:
+            fabrication_complexity = self._fallback_fabrication_complexity(clean_description)
+            risk_flags.append("Invalid fabrication_complexity from LLM; fallback used.")
 
         installation_complexity = result.get("installation_complexity")
-        if installation_complexity not in self.ALLOWED_COMPLEXITY:
-            installation_complexity = "low"
-            risk_flags.append("Invalid installation_complexity from LLM; replaced with 'low'.")
+        if installation_complexity == "unknown" or installation_complexity not in self.ALLOWED_COMPLEXITY:
+            installation_complexity = self._fallback_installation_complexity(clean_description)
+            risk_flags.append("Invalid installation_complexity from LLM; fallback used.")
 
         requires_engineering = bool(result.get("requires_engineering", False))
         requires_documentation = bool(result.get("requires_documentation", False))
         requires_transport = bool(result.get("requires_transport", False))
+
+        detected_operations = self._safe_string_list(result.get("detected_operations"))
+        detected_operations = [
+            op for op in detected_operations if op in self.ALLOWED_OPERATIONS
+        ]
+        detected_operations = self._dedup_list(detected_operations)
+
+        missing_information = self._safe_string_list(result.get("missing_information"))
+
+        confidence = result.get("confidence")
+        if confidence not in self.ALLOWED_CONFIDENCE:
+            confidence = "low"
+            risk_flags.append("Invalid confidence from LLM; replaced with 'low'.")
+
+        # Ha fizikai tétel és nincs transport flag, minimális fallback
+        if work_category in {"material", "workshop", "installation"} and not requires_transport:
+            if any(op in detected_operations for op in ["fabrication", "installation", "transport", "lifting"]):
+                requires_transport = True
 
         return {
             "work_category": work_category,
@@ -266,6 +313,9 @@ class PositionNormalizer:
             "requires_engineering": requires_engineering,
             "requires_documentation": requires_documentation,
             "requires_transport": requires_transport,
+            "detected_operations": detected_operations,
+            "missing_information": missing_information,
+            "confidence": confidence,
             "assumptions": assumptions,
             "risk_flags": risk_flags,
         }
@@ -277,7 +327,7 @@ class PositionNormalizer:
             return "s355"
         if "s235" in text or "s 235" in text:
             return "standard_steel"
-        if "v4a" in text:
+        if "v4a" in text or "1.4401" in text:
             return "stainless_v4a"
         if "v2a" in text or "edelstahl" in text or "inox" in text:
             return "stainless_v2a"
@@ -289,16 +339,89 @@ class PositionNormalizer:
     def _fallback_surface_treatment(self, desc: str) -> str:
         text = desc.lower()
 
-        if "verzinkt" in text:
+        has_galv = "verzinkt" in text
+        has_paint = "lackiert" in text or "gestrichen" in text
+        has_powder = "pulverbeschichtet" in text
+        has_fire = "brandschutz" in text or "feuerschutz" in text
+        has_pickled = "tauchgebeizt" in text or "gebeizt" in text
+        has_ground = "geschliffen" in text
+
+        true_count = sum([has_galv, has_paint, has_powder, has_fire, has_pickled, has_ground])
+
+        if true_count > 1:
+            return "mixed"
+        if has_galv:
             return "galvanized"
-        if "pulverbeschichtet" in text:
+        if has_powder:
             return "powder_coated"
-        if "lackiert" in text or "gestrichen" in text:
+        if has_paint:
             return "painted"
-        if "brandschutz" in text or "feuerschutz" in text:
+        if has_fire:
             return "fire_protection"
 
         return "none"
+
+    def _fallback_fabrication_complexity(self, desc: str) -> str:
+        text = desc.lower()
+
+        high_markers = [
+            "geschweißt",
+            "verschweißt",
+            "schweiß",
+            "steifen",
+            "anschlussplatte",
+            "kopfplatte",
+            "stirnplatte",
+            "langloch",
+            "dehnfuge",
+            "eckausbildung",
+            "3-teilig",
+            "45°",
+            "abgeschrägt",
+        ]
+        medium_markers = [
+            "bohrung",
+            "gebohrt",
+            "laschen",
+            "profil",
+            "träger",
+            "stütze",
+            "blech",
+        ]
+
+        if any(m in text for m in high_markers):
+            return "high"
+        if any(m in text for m in medium_markers):
+            return "medium"
+        return "low"
+
+    def _fallback_installation_complexity(self, desc: str) -> str:
+        text = desc.lower()
+
+        high_markers = [
+            "rohbau",
+            "unterlegt",
+            "kran",
+            "mobilkran",
+            "beengte",
+            "dämmung",
+            "wieder einzubauen",
+            "anarbeiten",
+            "bestand",
+        ]
+        medium_markers = [
+            "montieren",
+            "einbauen",
+            "anschluss",
+            "befestigung",
+            "hubbühne",
+        ]
+
+        if any(m in text for m in high_markers):
+            return "high"
+        if any(m in text for m in medium_markers):
+            return "medium"
+        return "low"
 
     def _normalize_position_no(self, value: str) -> str:
         if not value:
@@ -314,6 +437,7 @@ class PositionNormalizer:
             return ""
         text = text.replace("\n", " ")
         text = re.sub(r"\s+", " ", text)
+        text = text.replace("ff ", "ff")
         return text.strip()
 
     def _normalize_material_spec(self, value: str) -> str:

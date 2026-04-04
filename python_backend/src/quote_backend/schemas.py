@@ -242,14 +242,46 @@ class NormalizedPosition(BaseModel):
     quantity: Decimal
     unit: str
     material_spec: str = ""
-    work_category: Literal["material", "workshop", "installation", "engineering", "documentation", "logistics", "other"]
-    material_category: Literal["standard_steel", "s355", "stainless_v2a", "stainless_v4a", "aluminium", "other"]
-    surface_treatment: Literal["none", "painted", "powder_coated", "galvanized", "fire_protection", "mixed"]
+
+    work_category: Literal[
+        "material",
+        "workshop",
+        "installation",
+        "engineering",
+        "documentation",
+        "logistics",
+        "other",
+    ]
+
+    material_category: Literal[
+        "standard_steel",
+        "s355",
+        "stainless_v2a",
+        "stainless_v4a",
+        "aluminium",
+        "other",
+    ]
+
+    surface_treatment: Literal[
+        "none",
+        "painted",
+        "powder_coated",
+        "galvanized",
+        "fire_protection",
+        "mixed",
+    ]
+
     fabrication_complexity: Literal["low", "medium", "high"]
     installation_complexity: Literal["low", "medium", "high"]
+
     requires_engineering: bool
     requires_documentation: bool
     requires_transport: bool
+
+    detected_operations: List[str] = Field(default_factory=list)
+    missing_information: List[str] = Field(default_factory=list)
+    confidence: Literal["low", "medium", "high"] = "low"
+
     assumptions: List[str] = Field(default_factory=list)
     risk_flags: List[str] = Field(default_factory=list)
 
