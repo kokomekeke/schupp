@@ -1,0 +1,92 @@
+AUSSCHREIBUNG-KI – 3 DB TELEFONOS AI VOICE BEMUTATÓ SABLON
+==================================================
+
+FONTOS IRÁNYELVEK
+- Hang: tapasztalt, középkorú férfi
+- Tempó: nyugodt, magabiztos, nem túl gyors
+- Stílus: barátságos, udvarias, szakmai
+- Hossz: mindegyik kb. 60–90 másodperc
+- Cél: érdeklődés felkeltése + demó időpontfoglalás
+
+────────────────────────────────────────
+1. VERZIÓ – RÖVID, LETISZTULT, VEZETŐKNEK
+────────────────────────────────────────
+
+„Jó napot kívánok, [Név] vagyok az Ausschreibung-KI képviseletében.
+
+Azért keresem, mert németországi acélszerkezeti és lakatos cégeknek segítünk abban, hogy az ajánlatkészítés sokkal gyorsabb legyen. A legtöbb cégnél az ajánlatokat a vezető, a kalkulátor vagy a projektvezető készíti, és ez rengeteg időt visz el. Sok esetben emiatt ajánlatkérések vagy pályázati lehetőségek maradnak kihasználatlanul.
+
+A mi rendszerünkben az LV-t, terveket és egyéb dokumentumokat fel lehet tölteni, a mesterséges intelligencia pedig elkészíti az ajánlat első verzióját. Ezt utána a saját órabéreikkel, árrésükkel és céges paramétereikkel tudják finomhangolni. Tehát nem helyettesítjük a szakmai ellenőrzést, hanem jelentősen lerövidítjük az első lépést.
+
+Ha szeretné, megmutatjuk egy rövid bemutatóban, hogyan működik. A bemutató után 2 ingyenes lehetőséget is adunk kipróbálásra, így kockázat nélkül látják, hasznos-e Önöknek.
+
+Megkérdezhetem, hogy egy 20 perces bemutatóra inkább a hét eleje vagy a hét vége lenne megfelelő?”
+
+Rövid válasz, ha azt kérdezi: „Mi ebben a legnagyobb előny?”
+„Az, hogy ugyanazzal a csapattal több ajánlatot tudnak beadni, így több munkát tudnak megpályázni.”
+
+────────────────────────────────────────
+2. VERZIÓ – PROBLÉMAFÓKUSZÚ, KISEBB CÉGEKNEK
+────────────────────────────────────────
+
+„Jó napot kívánok, [Név] vagyok az Ausschreibung-KI-tól.
+
+Röviden azért keresem, mert azt látjuk, hogy sok kisebb lakatos és acélszerkezeti cégnél az ajánlatkészítés estére, hétvégére vagy közvetlenül az ügyvezetőre marad. Emiatt sok idő megy el, és néha jó munkák maradnak ki egyszerűen azért, mert nincs rá kapacitás.
+
+Mi ezen segítünk. A rendszerbe feltöltik a kiírást, terveket és kapcsolódó dokumentumokat, az AI pedig elkészíti az ajánlat első változatát. A kollégák ezután már nem nulláról indulnak, hanem egy előkészített verziót ellenőriznek és finomítanak a saját áraik szerint.
+
+Ez különösen akkor hasznos, ha szeretnének több ajánlatot beadni, vagy több öffentliche Ausschreibungon indulni anélkül, hogy új embert kellene rögtön felvenniük.
+
+Szívesen megmutatjuk ezt egy rövid demóban, és a kipróbáláshoz 2 ingyenes token is jár. Így saját példán tudják megnézni, mennyi időt spórolhatnak vele.
+
+Lenne értelme egy rövid 20 perces bemutatónak a jövő héten?”
+
+Rövid válasz, ha azt mondja: „Nem bízom az AI-ban.”
+„Teljesen érthető. Ez nem ellenőrzés nélküli automatizmus, hanem gyors első verzió. A végső kontroll teljesen Önöknél marad.”
+
+────────────────────────────────────────
+3. VERZIÓ – NÖVEKEDÉSI / SALES SZEMPONTÚ
+────────────────────────────────────────
+
+„Jó napot kívánok, [Név] vagyok az Ausschreibung-KI képviseletében.
+
+Azért keresem, mert sok acélszerkezeti és lakatos cégnél nem az a gond, hogy nincs elég lehetőség, hanem az, hogy nincs elég kapacitás minden lehetőségre ajánlatot adni. Különösen igaz ez a nyilvános kiírásokra és a több beérkező ajánlatkérésre.
+
+Az Ausschreibung-KI abban segít, hogy a cég sokkal gyorsabban tudjon első ajánlatverziót készíteni feltöltött LV-k, tervek és egyéb dokumentumok alapján. Utána a saját árképzésük szerint tudják módosítani az órabéreket, a profitot és más kulcstényezőket, így a végeredmény a saját működésükhöz igazodik.
+
+Röviden: kevesebb idő megy el ajánlat-előkészítésre, több ajánlatot tudnak beadni, és ezzel több munkára tudnak reálisan esélyt adni maguknak.
+
+A szolgáltatást személyesen is bemutatjuk, és 2 ingyenes kipróbálási lehetőséget is adunk hozzá. Így nem ígéret alapján kell dönteniük, hanem saját tapasztalatból.
+
+Szívesen egyeztetek egy rövid időpontot. Önnek inkább délelőtt vagy délután lenne kényelmesebb?”
+
+Rövid válasz, ha azt kérdezi: „Mi van, ha mégsem válik be?”
+„Az első vásárlás elején még van kérdés nélküli visszalépési lehetőség, ezért a belépési kockázat nagyon alacsony.”
+
+────────────────────────────────────────
+PLUSZ: RÖVID VÁLASZBANK AZONNALI KÉRDÉSEKHEZ
+────────────────────────────────────────
+
+Kérdés: „Mit csinál pontosan a rendszer?”
+Válasz:
+„A feltöltött dokumentumokból elkészíti az ajánlat első verzióját, amit utána a saját céges paramétereikkel tudnak pontosítani.”
+
+Kérdés: „Kiváltja az ajánlatkészítőnket?”
+Válasz:
+„Nem, a szakmai kontroll marad. A rendszer az előkészítés idejét csökkenti le jelentősen.”
+
+Kérdés: „Miért jó ez nekünk?”
+Válasz:
+„Mert ugyanazzal a kapacitással több ajánlatot tudnak beadni, és kevesebb vezetői idő megy el ajánlatírásra.”
+
+Kérdés: „Van ingyenes próba?”
+Válasz:
+„Igen, a bemutató után 2 ingyenes tokennel ki tudják próbálni.”
+
+Kérdés: „Mennyi ideig tart a bemutató?”
+Válasz:
+„Rövid, körülbelül 20 perces, és a végén egyből látják, hogy releváns-e Önöknek.”
+
+Kérdés: „Mi a következő lépés?”
+Válasz:
+„Egy rövid demó időpont egyeztetése, utána pedig kockázatmentesen kipróbálhatják.”

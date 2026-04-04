@@ -1,0 +1,92 @@
+AUSSCHREIBUNG-KI – FAQ / GYAKRAN ISMÉTELT KÉRDÉSEK
+==================================================
+
+1. Mi az az Ausschreibung-KI?
+Az Ausschreibung-KI egy AI-támogatott ajánlat-előkészítő szolgáltatás németországi acélszerkezeti és lakatos cégek számára. A cég feltölti az LV-t, terveket és egyéb dokumentumokat, a rendszer pedig elkészíti az ajánlat első változatát, amelyet a felhasználó a saját árképzésére szabhat.
+
+2. Kinek szól a szolgáltatás?
+Elsősorban olyan acélszerkezeti, fémipari és lakatos cégeknek, amelyek sok ajánlatkérést kapnak, de nincs elég idejük vagy kapacitásuk minden ajánlatot gyorsan és alaposan elkészíteni.
+
+3. Milyen problémát old meg?
+Azt, hogy az ajánlatkészítés túl sok időt vesz el. Sok cégnél a vezető, a kalkulátor vagy a projektvezető készíti az ajánlatokat, emiatt más fontos feladatokra kevesebb idő marad, sőt sok megkeresés válasz nélkül marad.
+
+4. Hogyan működik a gyakorlatban?
+A cég feltölti a dokumentumokat a platformra. A rendszer értelmezi az anyagokat, elkészíti az ajánlat első verzióját, majd a cég a saját paraméterei szerint módosíthatja az órabéreket, árréseket, profitot és más fontos tényezőket. A végösszeg és az egyes tételek automatikusan újraszámolódnak.
+
+5. Kiváltja a szolgáltatás a kalkulátort vagy a cégvezetőt?
+Nem. A szolgáltatás nem helyettesíti a szakmai kontrollt, hanem jelentősen felgyorsítja az első ajánlatverzió elkészítését. A végső ellenőrzés és a felelősség továbbra is a cégnél marad.
+
+6. Mennyivel lehet gyorsabb az ajánlatkészítés?
+A koncepció szerint az első ajánlatverzió elkészítése töredékidő alatt történhet meg a nulláról induló manuális ajánlatkészítéshez képest. A legnagyobb nyereség az időmegtakarítás és a felszabaduló kapacitás.
+
+7. Miért jó ez a cégnek üzletileg?
+Mert ugyanannyi idő alatt több ajánlatot tud elkészíteni, több tenderen indulhat, és így nagyobb eséllyel nyer el több munkát. Emellett a vezetői és kalkulációs kapacitás is tehermentesül.
+
+8. Csak meglévő ügyfélmegkeresésekhez használható?
+Nem. A szolgáltatás a nyilvános kiírásokra és öffentliche Ausschreibungokra való gyorsabb reagálásban is segít, így a cég aktívan is tud új munkákat keresni.
+
+9. Mennyire személyre szabható az ajánlat?
+Nagyon. A cég a saját órabéreit, beszerzési költségeit, profitelvárását és más árazási tényezőit is megadhatja vagy módosíthatja, és ezek alapján a rendszer automatikusan frissíti az ajánlatot.
+
+10. Minden cégnél ugyanazokkal az árakkal számol a rendszer?
+Nem. A rendszer első verziót készít, de azt mindig a cég saját paramétereihez kell igazítani. Pont ez az egyik legfontosabb funkció: nem sablonárat ad, hanem testreszabható ajánlatot.
+
+11. Mit kell feltölteni a rendszerbe?
+Mindent, amit a cég egy ajánlat elkészítéséhez egyébként is megkap: LV-t, terveket, listákat és más kapcsolódó dokumentumokat.
+
+12. Mennyire bonyolult a használata?
+A koncepció szerint a használat egyszerű és logikus. Az első lépésekben személyes segítség is kérhető, így a bevezetés nem marad a cégre.
+
+13. Van személyes bemutató?
+Igen. Igény esetén személyes bemutató is kérhető, ahol a szolgáltató megmutatja a működést és segít az indulásban.
+
+14. Van ingyenes kipróbálási lehetőség?
+Igen. A személyes bemutatóhoz kapcsolódva 2 ingyenes token jár, amelyekkel 2 ajánlat készíthető el kipróbálásként.
+
+15. Mi az a token vagy kredit?
+Egy token egy komplett ajánlat kidolgozására használható fel. A szolgáltatás várhatóan tokenes csomagokban lesz elérhető.
+
+16. Milyen csomagok várhatók?
+A koncepció alapján valószínűleg több csomagméret lesz, például 10, 20, 30 vagy 40 tokenes konstrukcióban.
+
+17. Miért havi díjas a szolgáltatás?
+Mert rendszeres használatra épül, és az ügyfél folyamatos üzleti értéket kap: több elkészített ajánlatot, több nyerhető munkát és időmegtakarítást.
+
+18. Mi van, ha a cég kipróbálja, de mégsem elégedett?
+A leírás szerint az első vásárlásnál az első 2 token felhasználásáig kérdés nélküli pénzvisszafizetési lehetőség van. Ha a harmadik token is felhasználásra kerül, onnantól a visszatérítés már nem érvényes.
+
+19. Miért erős ez a garancia?
+Mert gyakorlatilag belépési kockázat nélkül teszi kipróbálhatóvá a rendszert. A cég nem egy ígéretért fizet, hanem valós tapasztalat alapján dönthet.
+
+20. Mi van, ha a chatbot nem tud válaszolni?
+A honlapon AI chatfunkció lesz, de ha az nem tud megfelelő választ adni, e-mailen lehet kapcsolatba lépni a csapattal.
+
+21. Mire jó az AI voice telefonos megkeresés?
+Arra, hogy röviden és professzionálisan bemutassa a szolgáltatást, és időpontot foglaljon egy személyes vagy online bemutatóra.
+
+22. Milyen hangon szólal meg az AI voice?
+A koncepció alapján egy tapasztalt, középkorú férfi hangján, hogy a célcsoport számára hitelesebb és megbízhatóbb benyomást keltsen.
+
+23. Nem veszélyes AI-ra támaszkodni az ajánlatkészítésben?
+A rendszer nem végleges, ellenőrzés nélküli ajánlatot ad, hanem gyors első verziót. A szakmai ellenőrzés a cég kezében marad, így az AI itt nem helyettesít, hanem gyorsít és támogat.
+
+24. Mi a legnagyobb előny egy kisebb lakatos cégnek?
+Az, hogy nem a tulajdonosnak kell esténként és hétvégén mindent saját kezűleg nulláról összeraknia, így kevesebb ajánlat vész el időhiány miatt.
+
+25. Mi a legnagyobb előny egy növekedni akaró cégnek?
+Az, hogy skálázni tudja az ajánlatadást. Több tender, több ajánlat, több potenciális munka, nagyobb árbevétel.
+
+26. Miért éri meg akkor is, ha a cégnek már van kalkulátora?
+Mert a kalkulátor ideje így értékesebb feladatokra fordítható, és ugyanazzal a kapacitással több projektet tud átnézni vagy beadni.
+
+27. Miért nem elég egy Excel sablon?
+Mert a szolgáltatás nem csak egy táblázat, hanem dokumentumértelmezésből, AI-előkészítésből, automatikus újraszámolásból, ügyfélre szabható paraméterezésből és támogatott bevezetésből álló rendszer.
+
+28. Mi az alapüzenete a szolgáltatásnak?
+Nem az, hogy „olcsóbb szoftver”, hanem az, hogy a cég több ajánlatot tud beadni, több munkát tud megnyerni, és kevesebb vezetői időt éget el ajánlatírásra.
+
+29. Miért fontos a gyorsaság ezen a piacon?
+Mert a cégek gyakran kapacitáshiány miatt nem reagálnak minden lehetőségre, és mert Németországban sok nyilvános kiírás jelenik meg, amelyeket csak gyors és szervezett ajánlatadással lehet kihasználni.
+
+30. Miért lehet ez versenyelőny?
+Mert aki gyorsabban, többször és strukturáltabban tud ajánlatot adni, az több üzleti lehetőséget tud valóban megjátszani, mint az a versenytárs, aki kapacitáshiány miatt már a rajtvonalig sem jut el.
