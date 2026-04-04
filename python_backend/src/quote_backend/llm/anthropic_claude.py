@@ -69,6 +69,8 @@ class ClaudeClient(LLMClient, ABC):
             ),
         )
     
+    async def delete_uploaded_file(self, file_id: str) -> None:
+        await self.llm.client.beta.files.delete(file_id)
 
     async def upload_file(self, file_path: str) -> str:
         uploaded = self.client.beta.files.upload(file=Path(file_path))

@@ -5,17 +5,17 @@ from .normalization import PositionNormalizer
 
 from ..schemas import (
     ExtractionResult,
-    NormalizationResult,
-    NormalizedProjectSummary,
     PricingResult,
     PricingTotals,
     TenderPipelineResult,
     SummaryExtractionResult,
     PositionsExtractionResult,
     SectionDetectionResult,
+    NormalizationResult,
 )
 
 logger = get_logger(__name__)
+
 
 class TenderPipeline:
     def __init__(self, llm, extraction_prompt: str, normalization_prompt: str, pricing_prompt: str):
@@ -23,13 +23,13 @@ class TenderPipeline:
         self.extraction_prompt = extraction_prompt
         self.normalization_prompt = normalization_prompt
         self.pricing_prompt = pricing_prompt
+        self.normalizer = PositionNormalizer(llm, normalization_prompt)
 
-    def _prefix_sort_key(self,value: str):
+    def _prefix_sort_key(self, value: str):
         try:
             return (0, int(value))
         except ValueError:
             return (1, value)
-
 
     def _write_pipeline_debug_json(self, name: str, data: dict) -> None:
         debug_dir = Path("debug_pipeline")
@@ -45,7 +45,7 @@ class TenderPipeline:
         )
         logger.debug(f"[TenderPipeline] Wrote debug file: {path}")
 
-    async def run(self, pdf_paths: list[str]) -> TenderPipelineResult:
+    async def run_extraction(self, pdf_paths: list[str]) -> ExtractionResult:
         file_ids = [await self.llm.upload_file(Path(pdf_path)) for pdf_path in pdf_paths]
 
         try:
@@ -102,31 +102,30 @@ class TenderPipeline:
                     response_schema=SectionDetectionResult.model_json_schema(),
                     step_name="detect_sections",
                 )
-                
+
                 section_prefixes = detected_sections_raw.get("section_prefixes", []) or []
 
                 if not section_prefixes:
                     all_warnings.append(f"No LV sections detected in file {file_id}.")
 
-                # tisztítás
                 section_prefixes = [
                     str(p).strip().replace("..", ".")
                     for p in section_prefixes
                     if str(p).strip()
                 ]
-
-                # deduplikálás, numerikus rendezéssel ha lehet
                 section_prefixes = list(dict.fromkeys(section_prefixes))
-                
                 section_prefixes = sorted(section_prefixes, key=self._prefix_sort_key)
+
                 logger.debug(f"Detected section prefixes for file {file_id}: {section_prefixes}")
-    
+
                 for prefix in section_prefixes:
                     part = await self.llm.generate_json_from_file_id(
                         system=self.extraction_prompt,
-                        user=f"Extract ONLY LV positions where position number starts with '{prefix}'. "
-                        "Return an empty positions list if none exist. "
-                        "Do not return explanatory fake positions.",
+                        user=(
+                            f"Extract ONLY LV positions where position number starts with '{prefix}'. "
+                            "Return an empty positions list if none exist. "
+                            "Do not return explanatory fake positions."
+                        ),
                         file_id=file_id,
                         response_schema=PositionsExtractionResult.model_json_schema(),
                         step_name=f"extract_positions_section_{prefix}",
@@ -135,7 +134,6 @@ class TenderPipeline:
                     positions = part.get("positions", []) or []
 
                     for pos in positions:
-                        # kiszűrjük a kamu fallback találatokat
                         if (
                             pos.get("quantity", 0) == 0
                             and not pos.get("unit", "")
@@ -143,13 +141,11 @@ class TenderPipeline:
                         ):
                             continue
 
-                        # opcionális tisztítás: 1..1 -> 1.1
                         if "position_no" in pos and isinstance(pos["position_no"], str):
                             pos["position_no"] = pos["position_no"].replace("..", ".")
 
                         all_positions.append(pos)
 
-            # deduplikálás
             merged_project_summary["main_work_items"] = list(dict.fromkeys(merged_project_summary["main_work_items"]))
             merged_project_summary["surface_treatment"] = list(dict.fromkeys(merged_project_summary["surface_treatment"]))
             merged_project_summary["special_requirements"] = list(dict.fromkeys(merged_project_summary["special_requirements"]))
@@ -173,11 +169,9 @@ class TenderPipeline:
                 seen.add(key)
                 deduped_positions.append(pos)
 
-            all_positions = deduped_positions  
-
             extracted = ExtractionResult(
                 project_summary=merged_project_summary,
-                positions=all_positions,
+                positions=deduped_positions,
                 missing_information=all_missing_information,
                 warnings=all_warnings,
             )
@@ -186,40 +180,54 @@ class TenderPipeline:
                 "extracted_merged",
                 extracted.model_dump(mode="json"),
             )
-            logger.info(f"Extraction completed. Total positions: {len(extracted.positions)}, "
-                        f"Missing info: {len(extracted.missing_information)}, "
-                        f"Warnings: {len(extracted.warnings)}")
 
-            logger.debug("Start: Normalization step")
-            normalizer = PositionNormalizer()
-            normalized = normalizer.normalize(extracted)
-            self._write_pipeline_debug_json(
-                "normalized_result",
-                normalized.model_dump(mode="json"),
+            logger.info(
+                f"Extraction completed. Total positions: {len(extracted.positions)}, "
+                f"Missing info: {len(extracted.missing_information)}, "
+                f"Warnings: {len(extracted.warnings)}"
             )
 
-            logger.debug("End: Normalization step (dummy)")
-            logger.debug("Start: Pricing step (dummy)")
-            priced = PricingResult(
-                positions=[],
-                totals=PricingTotals(),
-                warnings=["Pricing step is temporarily disabled."],
-            )
-
-            logger.debug("End: run")
-            return TenderPipelineResult(
-                extracted=extracted,
-                normalized=normalized,
-                priced=priced,
-            )
+            return extracted
 
         finally:
             for fid in file_ids:
                 try:
-                    self.llm.client.beta.files.delete(fid)
+                    await self.llm.delete_uploaded_file(fid)
                 except Exception:
                     pass
-    
+
+    async def run_normalization(self, extracted: ExtractionResult) -> NormalizationResult:
+        logger.debug("Start: Normalization step")
+        normalized = await self.normalizer.normalize(extracted)
+        self._write_pipeline_debug_json(
+            "normalized_result",
+            normalized.model_dump(mode="json"),
+        )
+        logger.debug("End: Normalization step")
+        return normalized
+
+    async def run_pricing(self, normalized: NormalizationResult) -> PricingResult:
+        logger.debug("Start: Pricing step (dummy)")
+        priced = PricingResult(
+            positions=[],
+            totals=PricingTotals(),
+            warnings=["Pricing step is temporarily disabled."],
+        )
+        logger.debug("End: Pricing step")
+        return priced
+
+    async def run(self, pdf_paths: list[str]) -> TenderPipelineResult:
+        extracted = await self.run_extraction(pdf_paths)
+        normalized = await self.run_normalization(extracted)
+        priced = await self.run_pricing(normalized)
+
+        logger.debug("End: run")
+        return TenderPipelineResult(
+            extracted=extracted,
+            normalized=normalized,
+            priced=priced,
+        )
+
 
 def normalize_text(text: str) -> str:
     return (
@@ -228,6 +236,3 @@ def normalize_text(text: str) -> str:
         .replace("-", "")
         .replace(".", "")
     )
-
-
-

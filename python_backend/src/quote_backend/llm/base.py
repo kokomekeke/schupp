@@ -28,4 +28,7 @@ class LLMClient(ABC):
     ) -> Dict[str, Any]:
         pass
 
+    @abstractmethod
+    async def delete_uploaded_file(self, file_id: str) -> None:
+        pass
 
