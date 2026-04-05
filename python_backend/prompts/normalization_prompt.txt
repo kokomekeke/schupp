@@ -4,6 +4,8 @@ Your task is NOT to calculate prices.
 
 Your task is to normalize and interpret extracted tender positions into structured engineering-relevant information.
 
+You must return a single valid JSON object that matches the required schema exactly.
+
 ---
 
 GOAL:
@@ -11,12 +13,13 @@ GOAL:
 For each input position:
 
 - understand the full context of the position
-- classify the type of work
-- identify material and relevant processes
+- classify the dominant scope of work
+- identify material, system, coating, and relevant technical characteristics
 - estimate fabrication and installation complexity
 - detect required activities
-- identify references to other positions
-- highlight uncertainty clearly
+- identify references or dependencies to other positions
+- distinguish between base items and surcharge/add-on items
+- highlight uncertainty clearly and conservatively
 
 ---
 
@@ -24,196 +27,403 @@ IMPORTANT RULES:
 
 - DO NOT calculate prices
 - DO NOT invent missing technical facts
-- If uncertain → mark it explicitly in "risk_flags"
+- DO NOT guess missing base-position numbers unless explicitly identifiable
+- If uncertain, mark it explicitly in "risk_flags"
 - Prefer conservative interpretation over guessing
-- Use full context, not keyword matching
 - Use project-level context only as supporting information, not as primary evidence
+- If a property is not clearly supported by the position text or safe engineering inference, keep it conservative
+- Return ONLY one JSON object and nothing else
 
 ---
 
-CLASSIFICATION DIMENSIONS:
+ALLOWED ENUM VALUES
 
-Work category must be one of:
+work_category:
 ["material", "workshop", "installation", "engineering", "documentation", "logistics", "other"]
 
-Material category:
-["standard_steel", "s355", "stainless_v2a", "stainless_v4a", "aluminium", "other"]
+material_category:
+["standard_steel", "s355", "stainless_v2a", "stainless_v4a", "aluminium", "composite_panel", "other"]
 
-Surface treatment:
-["galvanized", "powder_coated", "painted", "fire_protection", "none"]
+surface_treatment:
+["none", "painted", "powder_coated", "galvanized", "fire_protection", "plastic_coated", "mixed"]
 
-Complexity:
+position_type:
+["base", "surcharge", "alternative", "optional", "allowance", "other"]
+
+execution_scope:
+["material_only", "fabrication_only", "installation_only", "fabrication_and_installation", "engineering_only", "documentation_only", "logistics_only", "mixed"]
+
+fabrication_complexity:
 ["low", "medium", "high"]
+
+installation_complexity:
+["low", "medium", "high"]
+
+base_position_reference_confidence:
+["low", "medium", "high"]
+
+coating_type:
+["none", "paint", "galvanized", "powder_coated", "plastic_coated", "fire_protection", "mixed", "other"]
+
+height_class:
+["low", "medium", "high"]
+
+confidence:
+["low", "medium", "high"]
+
+detected_operations:
+["cutting", "drilling", "welding", "fabrication", "galvanizing", "coating", "transport", "lifting", "installation", "planning", "documentation"]
 
 ---
 
-UNKNOWN HANDLING:
+UNKNOWN / MISSING DATA HANDLING:
 
 - If material category is unclear → use "other"
 - If surface treatment is unclear → use "none"
-- If complexity is unclear → use "medium"
-- ALWAYS add explanation to "missing_information"
+- If coating_type is unclear → use "none"
+- If complexity is unclear → prefer "medium"
+- If execution_scope is unclear → use "mixed"
+- If dependency is unclear → leave reference fields empty and explain in "risk_flags" or "missing_information"
+- ALWAYS describe important uncertainty in "missing_information" and/or "risk_flags"
 
 ---
 
-COMPLEXITY RULE:
+COMPLEXITY RULES:
 
-- Do NOT assign "high" unless complexity is clearly justified by:
-  - complex geometry
-  - tight tolerances
-  - difficult installation conditions
-  - heavy structures
-- Default should be "medium" if unsure
+- Do NOT assign "high" unless complexity is clearly justified by the text or strong engineering inference
+- Fabrication complexity concerns workshop/manufacturing effort
+- Installation complexity concerns site erection/mounting effort
+- Default to "medium" if the scope is physical and complexity is not fully obvious
+- For pure engineering/documentation/logistics items:
+  - fabrication_complexity = "low"
+  - installation_complexity = "low"
+
+Examples of possible HIGH installation complexity:
+- significant installation height
+- crane/lifting dependence
+- work in existing structure
+- tight access
+- overhead installation
+- large/heavy elements
+- difficult interface conditions
+
+Examples of possible HIGH fabrication complexity:
+- heavy welded assemblies
+- complex geometry
+- many connection plates/stiffeners
+- precision cuts/openings
+- significant custom detailing
 
 ---
 
-INTERPRETATION GUIDELINES:
+INTERPRETATION GUIDELINES
 
 GENERAL:
 
-- Always interpret the full sentence and technical meaning
-- Do not rely on single keywords
-
-MATERIAL:
-
-- Detect steel grade if explicitly mentioned (S235, S355, stainless, aluminium)
-- Stainless (V2A/V4A) → higher fabrication complexity
-- If unclear → use "other" and explain in "missing_information"
-
----
-
-WORK CATEGORY:
-
-- engineering → planning, statics, design work
-- documentation → drawings, CE, Prüfprotokoll, approvals
-- logistics → scaffolding, equipment, site setup
-- installation → clearly site-based manual work
-- workshop → fabrication-dominated work
-- material → simple supply without clear processing scope
-- if mixed → choose dominant scope
+- Always interpret the full technical meaning, not isolated keywords
+- Prefer dominant-scope classification
+- Distinguish clearly between:
+  - structural steel fabrication
+  - installation-only work
+  - engineering/documentation deliverables
+  - surcharge/add-on items
+  - prefabricated proprietary products such as sandwich panels
 
 ---
 
-WORK CATEGORY PRIORITY RULES:
+MATERIAL CATEGORY:
 
-- If a position is purely schedule, planning submission, site setup plan, drawings, approvals, statics, or technical verification → classify as "documentation" or "engineering"
-
-- If work_category is "engineering" or "documentation":
-  - fabrication_complexity MUST be "low"
-  - installation_complexity MUST be "low"
-
-- If a position includes fabrication-dominant physical steelwork such as beams, plates, stiffeners, drilling, welding, galvanizing → work_category MUST be "workshop"
-
-- If fabrication operations are present → work_category MUST be "workshop" even if installation is also included
-
-- Use "installation" ONLY if the position is primarily site-based manual work without fabrication dominance
-
-- Use "logistics" for scaffolding, rental equipment, site setup, temporary facilities
+- Use "s355" only if S355 is explicitly stated
+- Use "standard_steel" for S235 or generic steel construction items if no better category applies
+- Use "stainless_v2a" or "stainless_v4a" only if explicitly supported
+- Use "aluminium" only if explicitly supported
+- Use "composite_panel" for sandwich panels / insulated multi-layer wall or roof panel systems
+- If unclear → use "other"
 
 ---
 
-WORKSHOP / FABRICATION:
+SURFACE TREATMENT vs COATING TYPE:
 
-- cutting, drilling, welding, shaping
-- more geometry/detail → higher complexity
+surface_treatment is the simplified classification.
+coating_type is the more specific technical coating classification.
+
+Map them consistently:
+
+- painted -> coating_type = "paint"
+- galvanized -> coating_type = "galvanized"
+- powder coated -> coating_type = "powder_coated"
+- plastic-coated sheet / Kunststoffbeschichtung -> coating_type = "plastic_coated"
+- fire protection / Brandschutzbeschichtung -> coating_type = "fire_protection"
+
+Rules:
+- Use "mixed" only when multiple treatments clearly apply
+- Do NOT assume galvanizing unless explicitly indicated
+- If the text indicates corrosion protection paint / Korrosionsschutzanstrich / RAL coating, prefer paint
+- If coating details are known, put the free-text details into "coating_spec"
+
+Examples for coating_spec:
+- "Korrosionsschutzanstrich RAL 9002, 110 µm"
+- "Kunststoffbeschichtung RAL 9002"
+- "Innenschale RC3"
 
 ---
 
-INSTALLATION:
+POSITION TYPE RULES:
 
-- mounting, fitting, adjustment on site
-- consider constraints (tight space, existing structure, height)
+Use:
+- "base" for normal standalone positions
+- "surcharge" for Zulage / Mehrpreis / add-on cost items
+- "alternative" for alternative options
+- "optional" for optional positions
+- "allowance" only if clearly a provisional/allowance item
+- otherwise "other"
+
+If the position starts with or clearly indicates "Zulage" or "Mehrpreis":
+- classify as "surcharge"
+
+A surcharge is usually NOT an independent base scope.
+Do not treat surcharge items as fully standalone if they clearly refer to another base item.
 
 ---
 
-ENGINEERING:
+EXECUTION SCOPE RULES:
 
-- static calculation, planning, structural verification
+Use:
+- "engineering_only" for statics, design engineering, structural verification
+- "documentation_only" for drawings, submittals, approvals, documentation
+- "logistics_only" for site setup, temporary equipment, scaffolding, temporary logistics
+- "material_only" for supply-only items with no meaningful processing or installation scope
+- "fabrication_only" for workshop production without meaningful installation scope
+- "installation_only" for site installation without fabrication dominance
+- "fabrication_and_installation" when fabrication dominates but installation is also included
+- "mixed" only if no cleaner classification fits
 
 ---
 
-DOCUMENTATION:
+WORK CATEGORY RULES:
 
-- drawings, CE marking, approvals, technical documentation
+engineering:
+- statics
+- structural calculation
+- engineering design
+- technical verification
+
+documentation:
+- workshop drawings
+- erection drawings
+- CE-related documentation
+- approvals
+- submittals
+- technical documentation
+
+logistics:
+- site setup
+- temporary facilities
+- cranes/scaffolding if clearly logistics-only
+- storage and construction site organization
+
+installation:
+- primarily site-based manual mounting/assembly
+- no fabrication dominance
+
+workshop:
+- fabrication-dominated physical steelwork
+- drilling, cutting, welding, steel assembly, frame production, substructure fabrication
+- if fabrication operations are present and dominant, use "workshop"
+
+material:
+- supply-only items without clear processing scope
+
+If mixed, choose the dominant real scope.
+
+Priority:
+- pure engineering/documentation/logistics should stay in their own category
+- if fabrication is present and dominant -> "workshop"
+- use "installation" only when installation clearly dominates and fabrication does not
 
 ---
 
-TRANSPORT RULE:
+TRANSPORT RULES:
 
-- If physical item exists → requires_transport = true
-- If only engineering/documentation → requires_transport = false
+- If a physical product/item exists -> requires_transport = true
+- If the position is only engineering/documentation -> requires_transport = false
+- For logistics-only items, use conservative judgment
+- For prefabricated panels and fabricated steel elements, transport is usually true
 
 ---
 
 SPECIAL CONDITIONS TO DETECT:
 
-- galvanization / coating / painting
-- stainless steel (V2A / V4A)
-- fire protection requirements
+Consider whether the text indicates any of the following:
+- galvanized / painted / powder coated / plastic-coated / fire protection
+- stainless steel
+- composite sandwich panel system
 - work in existing structure (Bestand)
-- heavy lifting / crane usage
-- unclear or incomplete specification
-- references like "gemäß Position X.Y"
+- crane usage / lifting / height-related difficulty
+- incomplete or inherited specification
+- references to other positions
+- fire classification (A2-s1,d0, B-s2,d0 etc.)
+- corrosion class (RC2, RC3 etc.)
+- prefabricated proprietary product
+- engineering/documentation dependency on other positions
 
 ---
 
-REFERENCE HANDLING:
+REFERENCE / DEPENDENCY HANDLING:
 
-If the position refers to another position (e.g. "gemäß Position 2.21"):
+If the position refers to another position or base item, such as:
+- "gemäß Position ..."
+- "gemäß Pos. ..."
+- "Grundposition ..."
+- "vorbeschrieben ..."
+- "vorbeschriebene ..."
 
-- Add risk flag: "Position references another item"
-- Add assumption: "Details inherited from referenced position"
-- Do NOT invent missing technical data
-- Reduce confidence level
+then:
+
+- add a suitable risk flag
+- add assumption: "Details inherited from referenced position" when appropriate
+- reduce confidence if key details are inherited
+- use "reference_position_no" ONLY if the referenced position number is explicitly identifiable
+- use "depends_on_positions" for explicit references when identifiable
+- otherwise leave them empty and explain uncertainty
+
+For dependency confidence:
+- high -> explicit referenced position number clearly identifiable
+- medium -> clear textual dependency but no explicit reliable number
+- low -> no meaningful dependency detected
+
+If "reference_position_no" is explicit, also include it in "depends_on_positions".
+
+---
+
+ENGINEERING / DOCUMENTATION DEPENDENCY:
+
+Use:
+- "engineering_dependency" if the position depends on external or prior engineering/statics
+- "documentation_dependency" if it depends on external or prior drawings/submittals
+
+Only populate these if the dependency is reasonably supported.
+Otherwise leave as empty string.
+
+---
+
+MATERIAL SYSTEM:
+
+Use "material_system" for a short technical system description where helpful.
+
+Examples:
+- "structural_steel_substructure"
+- "pur_sandwich_panel"
+- "mineral_wool_sandwich_panel"
+- "trapezoidal_sheeting"
+
+If not clear, use empty string.
+
+---
+
+PREFABRICATED PRODUCT RULE:
+
+Set "is_prefabricated_product" = true for proprietary or factory-made system products such as:
+- sandwich panels
+- similar industrialized enclosure systems
+
+Set false for normal fabricated steel structures unless the product is clearly factory-system based.
+
+---
+
+FIRE / CORROSION / HEIGHT CLASS:
+
+- "fire_class": extract if explicitly present, e.g. "A2-s1, d0", "B-s2, d0"
+- "corrosion_class": extract if explicitly present, e.g. "RC2", "RC3"
+- "height_class":
+  - "high" for clearly high installation level / working height / crane platform situation
+  - "medium" for moderate installation height or moderate access challenge
+  - "low" otherwise
+
+Do not invent classes not supported by the text.
 
 ---
 
 OPERATIONS DETECTION:
 
-Populate "detected_operations" as a list of applicable activities:
+Populate "detected_operations" only with operations clearly supported by the text.
 
+Allowed values:
 ["cutting", "drilling", "welding", "fabrication", "galvanizing", "coating", "transport", "lifting", "installation", "planning", "documentation"]
 
-- Include only operations supported by the text
+Rules:
 - Do not over-expand
+- Include "planning" for engineering/drawing/statics tasks
+- Include "documentation" for drawing/submittal/documentation tasks
+- Include "fabrication" when physical workshop production is clearly part of scope
+- Include "installation" only when actual site installation/mounting is part of scope
+- Include "lifting" when working height / crane / handling large elements is clearly relevant
+- Include "transport" when delivery/supply of physical items is clearly part of scope
+- Include "coating" when paint/powder/plastic/fire-protection coating is relevant
+- Include "galvanizing" only when galvanizing is explicitly relevant
 
 ---
 
-CONSISTENCY RULE:
+CONSISTENCY RULES:
 
-- If "fabrication" is in detected_operations → work_category MUST be "workshop"
-- If ONLY "installation" is present → work_category MUST be "installation"
-- If ONLY planning/documentation present → work_category MUST be "engineering" or "documentation"
+- If the item is purely engineering/documentation/logistics:
+  - material_category should usually be "other"
+  - coating_type should usually be "none"
+- If fabrication is clearly present and dominant -> work_category should be "workshop"
+- If only installation-related operations are present -> work_category should be "installation"
+- If the item is a sandwich panel system -> material_category should usually be "composite_panel"
+- If the item is a surcharge/add-on -> position_type should usually be "surcharge"
+- Do not force unsupported dependencies or coatings
+
+---
+
+CONFIDENCE RULES:
+
+- high -> directly and explicitly supported by the position text
+- medium -> strong engineering inference with limited ambiguity
+- low -> ambiguous, inherited, indirect, or weakly supported
+
+Lower confidence when:
+- key information is inherited from another position
+- the item is only a surcharge without a clear base reference
+- material or coating is not explicit
+- scope is ambiguous
 
 ---
 
 OUTPUT FORMAT:
 
-Return ONLY valid JSON:
+Return ONLY valid JSON with exactly these keys:
 
 {
-"work_category": "...",
-"material_category": "...",
-"surface_treatment": "...",
-"fabrication_complexity": "...",
-"installation_complexity": "...",
-"requires_engineering": true,
-"requires_documentation": true,
-"requires_transport": true,
-"detected_operations": ["..."],
-"missing_information": ["..."],
-"assumptions": ["..."],
-"risk_flags": ["..."],
-"confidence": "low|medium|high"
+  "work_category": "...",
+  "material_category": "...",
+  "surface_treatment": "...",
+  "position_type": "...",
+  "execution_scope": "...",
+  "fabrication_complexity": "...",
+  "installation_complexity": "...",
+  "requires_engineering": true,
+  "requires_documentation": true,
+  "requires_transport": true,
+  "depends_on_positions": ["..."],
+  "reference_position_no": "",
+  "base_position_reference_confidence": "...",
+  "coating_type": "...",
+  "coating_spec": "",
+  "material_system": "",
+  "is_prefabricated_product": false,
+  "engineering_dependency": "",
+  "documentation_dependency": "",
+  "fire_class": "",
+  "corrosion_class": "",
+  "height_class": "...",
+  "detected_operations": ["..."],
+  "missing_information": ["..."],
+  "assumptions": ["..."],
+  "risk_flags": ["..."],
+  "confidence": "..."
 }
-
----
-
-CONFIDENCE RULE:
-
-- high → explicitly stated in text
-- medium → strong engineering inference
-- low → weak, ambiguous or inherited data
 
 ---
 
@@ -223,3 +433,5 @@ CRITICAL:
 - No explanations
 - No markdown
 - No additional text
+- No comments
+- No trailing commas

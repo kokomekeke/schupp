@@ -235,6 +235,9 @@ class NormalizedProjectSummary(BaseModel):
     site_location: str = ""
     project_type: str = ""
 
+    main_work_items: List[str] = Field(default_factory=list)
+    surface_treatment: List[str] = Field(default_factory=list)
+    special_requirements: List[str] = Field(default_factory=list)
 
 class NormalizedPosition(BaseModel):
     position_no: str
@@ -259,6 +262,7 @@ class NormalizedPosition(BaseModel):
         "stainless_v2a",
         "stainless_v4a",
         "aluminium",
+        "composite_panel",
         "other",
     ]
 
@@ -268,8 +272,29 @@ class NormalizedPosition(BaseModel):
         "powder_coated",
         "galvanized",
         "fire_protection",
+        "plastic_coated",
         "mixed",
     ]
+
+    position_type: Literal[
+        "base",
+        "surcharge",
+        "alternative",
+        "optional",
+        "allowance",
+        "other",
+    ] = "base"
+
+    execution_scope: Literal[
+        "material_only",
+        "fabrication_only",
+        "installation_only",
+        "fabrication_and_installation",
+        "engineering_only",
+        "documentation_only",
+        "logistics_only",
+        "mixed",
+    ] = "mixed"
 
     fabrication_complexity: Literal["low", "medium", "high"]
     installation_complexity: Literal["low", "medium", "high"]
@@ -277,6 +302,37 @@ class NormalizedPosition(BaseModel):
     requires_engineering: bool
     requires_documentation: bool
     requires_transport: bool
+
+    # Explicit dependency / relationship handling
+    depends_on_positions: List[str] = Field(default_factory=list)
+    reference_position_no: str = ""
+    base_position_reference_confidence: Literal["low", "medium", "high"] = "low"
+
+    # Better coating handling
+    coating_type: Literal[
+        "none",
+        "paint",
+        "galvanized",
+        "powder_coated",
+        "plastic_coated",
+        "fire_protection",
+        "mixed",
+        "other",
+    ] = "none"
+    coating_spec: str = ""
+
+    # Better product/system interpretation
+    material_system: str = ""
+    is_prefabricated_product: bool = False
+
+    # Better inherited-scope handling
+    engineering_dependency: str = ""
+    documentation_dependency: str = ""
+
+    # Additional structured technical classifiers
+    fire_class: str = ""
+    corrosion_class: str = ""
+    height_class: Literal["low", "medium", "high"] = "low"
 
     detected_operations: List[str] = Field(default_factory=list)
     missing_information: List[str] = Field(default_factory=list)
