@@ -19,6 +19,7 @@ from .schemas import (
 from .services.tender_pipeline import TenderPipeline
 from .settings import get_settings
 from .services.logging_service import setup_logging, get_logger
+from .services.normalization.prompt_builder import build_normalization_prompt
 import logging
 
 MAX_PDFS = 10
@@ -37,22 +38,22 @@ logger = get_logger(__name__)
 RESULT_DIR = Path("generated_results")
 RESULT_DIR.mkdir(exist_ok=True)
 
+EXTRACTION_PROMPT = load_prompt(settings.EXTRACTION_PROMPT_FILE)
+NORMALIZATION_PROMPT = build_normalization_prompt()
+PRICING_PROMPT = load_prompt(settings.PRICING_PROMPT_FILE)
+
 
 def build_pipeline() -> TenderPipeline:
-    extraction_prompt = load_prompt(settings.EXTRACTION_PROMPT_FILE)
-    normalization_prompt = load_prompt(settings.NORMALIZATION_PROMPT_FILE)
-    pricing_prompt = load_prompt(settings.PRICING_PROMPT_FILE)
-
-    logger.info("Prompts loaded successfully.")
-    logger.debug(f"Extraction Prompt: {extraction_prompt[:200]}...")
-    logger.debug(f"Normalization Prompt: {normalization_prompt[:200]}...")
-    logger.debug(f"Pricing Prompt: {pricing_prompt[:200]}...")
+    logger.debug("Creating TenderPipeline instance.")
+    logger.debug(f"Extraction Prompt: {EXTRACTION_PROMPT[:200]}...")
+    logger.debug(f"Normalization Prompt: {NORMALIZATION_PROMPT[:200]}...")
+    logger.debug(f"Pricing Prompt: {PRICING_PROMPT[:200]}...")
 
     return TenderPipeline(
         llm=llm,
-        extraction_prompt=extraction_prompt,
-        normalization_prompt=normalization_prompt,
-        pricing_prompt=pricing_prompt,
+        extraction_prompt=EXTRACTION_PROMPT,
+        normalization_prompt=NORMALIZATION_PROMPT,
+        pricing_prompt=PRICING_PROMPT,
     )
 
 

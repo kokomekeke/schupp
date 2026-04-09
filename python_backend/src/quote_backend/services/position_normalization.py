@@ -13,6 +13,7 @@ from ..schemas import (
     NormalizedPosition,
     NormalizedProjectSummary,
 )
+from .normalization.contract_loader import get_enum_values
 
 
 @dataclass
@@ -49,86 +50,17 @@ class PositionNormalizer:
         "stwo": "StWo",
     }
 
-    ALLOWED_WORK_CATEGORIES = {
-        "material",
-        "workshop",
-        "installation",
-        "engineering",
-        "documentation",
-        "logistics",
-        "other",
-    }
-
-    ALLOWED_MATERIAL_CATEGORIES = {
-        "standard_steel",
-        "s355",
-        "stainless_v2a",
-        "stainless_v4a",
-        "aluminium",
-        "composite_panel",
-        "other",
-    }
-
-    ALLOWED_SURFACE_TREATMENTS = {
-        "none",
-        "painted",
-        "powder_coated",
-        "galvanized",
-        "fire_protection",
-        "plastic_coated",
-        "mixed",
-    }
-
-    ALLOWED_COMPLEXITY = {"low", "medium", "high"}
-    ALLOWED_CONFIDENCE = {"low", "medium", "high"}
-
-    ALLOWED_OPERATIONS = {
-        "cutting",
-        "drilling",
-        "welding",
-        "fabrication",
-        "galvanizing",
-        "coating",
-        "transport",
-        "lifting",
-        "installation",
-        "planning",
-        "documentation",
-    }
-
-    ALLOWED_POSITION_TYPES = {
-        "base",
-        "surcharge",
-        "alternative",
-        "optional",
-        "allowance",
-        "other",
-    }
-
-    ALLOWED_EXECUTION_SCOPES = {
-        "material_only",
-        "fabrication_only",
-        "installation_only",
-        "fabrication_and_installation",
-        "engineering_only",
-        "documentation_only",
-        "logistics_only",
-        "mixed",
-    }
-
-    ALLOWED_COATING_TYPES = {
-        "none",
-        "paint",
-        "galvanized",
-        "powder_coated",
-        "plastic_coated",
-        "fire_protection",
-        "mixed",
-        "other",
-    }
-
-    ALLOWED_REFERENCE_CONFIDENCE = {"low", "medium", "high"}
-    ALLOWED_HEIGHT_CLASS = {"low", "medium", "high"}
+    ALLOWED_WORK_CATEGORIES = set(get_enum_values("work_category"))
+    ALLOWED_MATERIAL_CATEGORIES = set(get_enum_values("material_category"))
+    ALLOWED_SURFACE_TREATMENTS = set(get_enum_values("surface_treatment"))
+    ALLOWED_POSITION_TYPES = set(get_enum_values("position_type"))
+    ALLOWED_EXECUTION_SCOPES = set(get_enum_values("execution_scope"))
+    ALLOWED_COATING_TYPES = set(get_enum_values("coating_type"))
+    ALLOWED_REFERENCE_CONFIDENCE = set(get_enum_values("base_position_reference_confidence"))
+    ALLOWED_HEIGHT_CLASS = set(get_enum_values("height_class"))
+    ALLOWED_CONFIDENCE = set(get_enum_values("confidence"))
+    ALLOWED_OPERATIONS = set(get_enum_values("detected_operations"))
+    ALLOWED_COMPLEXITY = set(get_enum_values("fabrication_complexity"))
 
     def __init__(self, llm: LLMClient, normalization_prompt: str) -> None:
         self.llm = llm

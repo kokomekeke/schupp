@@ -6,3 +6,4 @@ python-dotenv==1.0.1
 openai==2.24.0
 starlette==0.38.6
 google-genai==1.68.0
+PyYAML>=6.0

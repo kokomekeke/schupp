@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 from ..services.logging_service import get_logger
-from .normalization import PositionNormalizer
+from .position_normalization import PositionNormalizer
 
 from ..schemas import (
     ExtractionResult,
