@@ -17,7 +17,7 @@ class Settings:
     OPENAI_API_KEY: str | None = os.getenv("OPENAI_API_KEY")
 
     EXTRACTION_PROMPT_FILE: str = os.getenv(
-        "NORMALIZATION_PROMPT_FILE",
+        "EXTRACTION_PROMPT_FILE",  # ← ez volt a hiba
         "prompts/extraction_prompt.txt"
     )
     NORMALIZATION_PROMPT_FILE: str = os.getenv(

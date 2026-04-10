@@ -11,15 +11,18 @@ export default defineConfig({
     vueDevTools(),
   ],
     server: {
-    port: 5173,
-    proxy: {
-      '/api': {
-        target: 'http://localhost:5000',
-        changeOrigin: true,
-        credentials: true,
-      }
+  port: 5173,
+  proxy: {
+    '/api': {
+      target: 'http://localhost:5000',
+      changeOrigin: true,
+    },
+    '/v1': {
+      target: 'http://localhost:8000',  // ← ez az új
+      changeOrigin: true,
     }
-  },
+  }
+},
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url))

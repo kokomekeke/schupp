@@ -9,7 +9,6 @@ from . import db, mail
 
 auth = Blueprint('auth', __name__)
 
-
 def send_welcome_email(user):
     """Üdvözlő email küldése regisztráció után."""
     try:
@@ -70,7 +69,6 @@ def send_welcome_email(user):
         print(f"[MAIL ERROR] Nem sikerült emailt küldeni: {e}")
 
 
-# ── Bejelentkezés ─────────────────────────────────────────────────────────────
 @auth.route('/api/login', methods=['POST'])
 def login():
     data     = request.get_json(silent=True) or {}
@@ -88,16 +86,9 @@ def login():
 
     login_user(user, remember=remember)
 
-    flask.flash("Logged in successfully.")
-
-    next = flask.request.args.get('next')
-
-
-
     return jsonify({'message': 'Sikeres bejelentkezés', 'user': user.to_dict()}), 200
 
 
-# ── Regisztráció ──────────────────────────────────────────────────────────────
 @auth.route('/api/signup', methods=['POST'])
 def signup():
     data     = request.get_json(silent=True) or {}

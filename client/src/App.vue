@@ -1,4 +1,5 @@
 <template>
+  <NavBar></NavBar>
   <RouterView v-slot="{ Component }">
     <Transition name="fade" mode="out-in">
       <component :is="Component" />
@@ -10,6 +11,7 @@
 import { RouterView } from 'vue-router'
 import { onMounted } from 'vue'
 import { useAuthStore } from './stores/auth'
+import NavBar from "@/components/NavBar.vue";
 
 const auth = useAuthStore()
 

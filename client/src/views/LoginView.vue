@@ -84,7 +84,7 @@ async function handleLogin() {
 
   const result = await auth.login(form.email, form.password, form.remember)
   if (result.success) {
-    router.push({ name: 'Dashboard' })
+    await router.push({name: 'Dashboard'})
   }
 }
 </script>
