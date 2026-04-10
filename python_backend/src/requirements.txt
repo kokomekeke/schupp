@@ -1,7 +1,9 @@
 fastapi==0.115.0
-uvicorn[standard]==0.30.6
-pydantic==2.8.2
+uvicorn==0.30.6
+python-multipart==0.0.22
+pydantic==2.12.5
 python-dotenv==1.0.1
 openai==2.24.0
-
-
+starlette==0.38.6
+google-genai==1.68.0
+PyYAML>=6.0

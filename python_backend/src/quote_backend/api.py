@@ -3,35 +3,98 @@ import os
 import tempfile
 import uuid
 from pathlib import Path
-from typing import List
+from typing import Annotated, List
 
 from fastapi import FastAPI, UploadFile, File, HTTPException
 from fastapi.responses import FileResponse
 
 from .llm.factory import get_llm
 from .prompt_loader import load_prompt
-from .schemas import QuoteGenerateIn, QuoteGenerateOut, QuoteOut, TenderAnalysisOut, TenderPipelineResult
+from .schemas import (
+    ExtractionResult,
+    NormalizationResult,
+    TenderPipelineResult,
+    TenderAnalyzeResponse,
+)
 from .services.tender_pipeline import TenderPipeline
-from .pricing import compute_lines
-from .prompt import build_prompt, PROMPT_VERSION, load_master_prompt
 from .settings import get_settings
+from .services.logging_service import setup_logging, get_logger
+from .services.normalization.prompt_builder import build_normalization_prompt
+import logging
 
 MAX_PDFS = 10
 
-PROMPT_VERSION = "lakatos-json-v2"
-app = FastAPI()
+app = FastAPI(openapi_version="3.0.3")
 llm = get_llm()
 settings = get_settings()
+
+setup_logging(
+    log_dir=settings.LOG_DIR,
+    log_level=settings.LOG_LEVEL,
+    log_filename=settings.LOG_FILENAME,
+)
+logger = get_logger(__name__)
 
 RESULT_DIR = Path("generated_results")
 RESULT_DIR.mkdir(exist_ok=True)
 
+EXTRACTION_PROMPT = load_prompt(settings.EXTRACTION_PROMPT_FILE)
+NORMALIZATION_PROMPT = build_normalization_prompt()
+PRICING_PROMPT = load_prompt(settings.PRICING_PROMPT_FILE)
+
+
+def build_pipeline() -> TenderPipeline:
+    logger.debug("Creating TenderPipeline instance.")
+    logger.debug(f"Extraction Prompt: {EXTRACTION_PROMPT[:200]}...")
+    logger.debug(f"Normalization Prompt: {NORMALIZATION_PROMPT[:200]}...")
+    logger.debug(f"Pricing Prompt: {PRICING_PROMPT[:200]}...")
+
+    return TenderPipeline(
+        llm=llm,
+        extraction_prompt=EXTRACTION_PROMPT,
+        normalization_prompt=NORMALIZATION_PROMPT,
+        pricing_prompt=PRICING_PROMPT,
+    )
+
+
+def save_json_result(job_id: str, suffix: str, data: dict) -> str:
+    path = RESULT_DIR / f"{job_id}_{suffix}.json"
+    path.write_text(
+        json.dumps(data, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+    return f"/v1/tender/download/{job_id}_{suffix}.json"
+
+
+async def save_uploaded_pdfs(pdfs: List[UploadFile]) -> List[str]:
+    temp_paths: List[str] = []
+
+    for pdf in pdfs:
+        if not pdf.filename or not pdf.filename.lower().endswith(".pdf"):
+            raise HTTPException(status_code=400, detail=f"Invalid PDF file: {pdf.filename}")
+
+        with tempfile.NamedTemporaryFile(delete=False, suffix=".pdf") as tmp:
+            content = await pdf.read()
+            tmp.write(content)
+            temp_paths.append(tmp.name)
+
+    return temp_paths
+
+
+def cleanup_temp_files(temp_paths: List[str]) -> None:
+    for path in temp_paths:
+        try:
+            os.remove(path)
+        except OSError:
+            pass
+
 
 @app.get("/health")
 def health():
-    return {"ok": True, "llm": llm.name}
+    return {"ok": True, "llm": llm.name, "log_level": settings.LOG_LEVEL}
 
 
+<<<<<<< HEAD
 @app.post("/v1/quotes/generate", response_model=QuoteGenerateOut)
 async def generate_quote(payload: QuoteGenerateIn):
     computed_items, totals = compute_lines(payload.items, payload.discount_percent, payload.currency)
@@ -62,111 +125,112 @@ async def generate_quote(payload: QuoteGenerateIn):
         prompt_version=PROMPT_VERSION,
         llm_provider=llm.name
     )
+=======
+@app.get("/help/logging")
+def logging_help():
+    return {
+        "available_log_levels": ["CRITICAL", "ERROR", "WARNING", "INFO", "DEBUG"],
+        "current_log_level_env": os.getenv("LOG_LEVEL"),
+        "effective_log_level": logging.getLevelName(logging.getLogger().level),
+    }
+>>>>>>> develop
 
 
-@app.post("/v1/tender/analyze", response_model=TenderAnalysisOut)
+@app.post("/v1/tender/analyze", response_model=TenderAnalyzeResponse)
 async def analyze_tender(
-    pdfs: List[UploadFile] = File(...),
+    pdfs: Annotated[list[UploadFile], File(...)],
 ):
     if len(pdfs) < 1:
-        raise HTTPException(
-            status_code=400,
-            detail="At least one PDF file is required."
-        )
+        raise HTTPException(status_code=400, detail="At least one PDF file is required.")
 
     if len(pdfs) > MAX_PDFS:
-        raise HTTPException(
-            status_code=400,
-            detail=f"Too many PDF files. Maximum allowed: {MAX_PDFS}"
-        )
+        raise HTTPException(status_code=400, detail=f"Too many PDF files. Maximum allowed: {MAX_PDFS}")
 
     temp_paths: List[str] = []
 
     try:
-        # ===========================
-        # 1. PDF-ek mentése
-        # ===========================
-        for pdf in pdfs:
-            if not pdf.filename or not pdf.filename.lower().endswith(".pdf"):
-                raise HTTPException(status_code=400, detail=f"Invalid PDF file: {pdf.filename}")
+        temp_paths = await save_uploaded_pdfs(pdfs)
+        pipeline = build_pipeline()
 
-            with tempfile.NamedTemporaryFile(delete=False, suffix=".pdf") as tmp:
-                content = await pdf.read()
-                tmp.write(content)
-                temp_paths.append(tmp.name)
-
-        # ===========================
-        # 2. Prompt betöltése
-        # ===========================
-        extraction_prompt = load_prompt(settings.EXTRACTION_PROMPT_FILE)
-        normalization_prompt = load_prompt(settings.NORMALIZATION_PROMPT_FILE)
-        pricing_prompt = load_prompt(settings.PRICING_PROMPT_FILE)
-
-        pipeline = TenderPipeline(
-            llm=llm,
-            extraction_prompt=extraction_prompt,
-            normalization_prompt=normalization_prompt,
-            pricing_prompt=pricing_prompt,
-        )
-
-        # ===========================
-        # 3. Kritikus LLM rész
-        # ===========================
         try:
             result: TenderPipelineResult = await pipeline.run(temp_paths)
-
-        except ValueError as e:
-            raise HTTPException(
-                status_code=500,
-                detail=f"LLM returned invalid data: {str(e)}"
-            )
-
         except RuntimeError as e:
-            raise HTTPException(
-                status_code=502,
-                detail=f"LLM backend error: {str(e)}"
-            )
-
+            raise HTTPException(status_code=502, detail=f"LLM backend error: {str(e)}")
         except Exception as e:
-            raise HTTPException(
-                status_code=500,
-                detail=f"Unexpected pipeline error: {str(e)}"
-            )
+            logger.exception("Unexpected error during tender analysis:")
+            raise HTTPException(status_code=500, detail=f"Unexpected pipeline error: {str(e)}")
+
         job_id = str(uuid.uuid4())
 
-        extracted_path = RESULT_DIR / f"{job_id}_extracted.json"
-        normalized_path = RESULT_DIR / f"{job_id}_normalized.json"
-        priced_path = RESULT_DIR / f"{job_id}_priced.json"
-
-        extracted_path.write_text(
-            json.dumps(result.extracted.model_dump(), ensure_ascii=False, indent=2),
-            encoding="utf-8",
-        )
-        normalized_path.write_text(
-            json.dumps(result.normalized.model_dump(), ensure_ascii=False, indent=2),
-            encodings="utf-8",
-        )
-        priced_path.write_text(
-            json.dumps(result.priced.model_dump(), ensure_ascii=False, indent=2),
-            encoding="utf-8",
-        )
+        extracted_url = save_json_result(job_id, "extracted", result.extracted.model_dump(mode="json"))
+        normalized_url = save_json_result(job_id, "normalized", result.normalized.model_dump(mode="json"))
+        priced_url = save_json_result(job_id, "priced", result.priced.model_dump(mode="json"))
 
         return {
             "job_id": job_id,
             "downloads": {
-                "extracted": f"/v1/tender/download/{job_id}_extracted.json",
-                "normalized": f"/v1/tender/download/{job_id}_normalized.json",
-                "priced": f"/v1/tender/download/{job_id}_priced.json",
+                "extracted": extracted_url,
+                "normalized": normalized_url,
+                "priced": priced_url,
             }
         }
 
     finally:
-        for path in temp_paths:
-            try:
-                os.remove(path)
-            except OSError:
-                pass
+        cleanup_temp_files(temp_paths)
 
+
+@app.post("/v1/tender/extract")
+async def extract_tender(
+    pdfs: Annotated[list[UploadFile], File(...)],
+):
+    if len(pdfs) < 1:
+        raise HTTPException(status_code=400, detail="At least one PDF file is required.")
+
+    if len(pdfs) > MAX_PDFS:
+        raise HTTPException(status_code=400, detail=f"Too many PDF files. Maximum allowed: {MAX_PDFS}")
+
+    temp_paths: List[str] = []
+
+    try:
+        temp_paths = await save_uploaded_pdfs(pdfs)
+        pipeline = build_pipeline()
+        extracted: ExtractionResult = await pipeline.run_extraction(temp_paths)
+
+        job_id = str(uuid.uuid4())
+        extracted_url = save_json_result(job_id, "extracted", extracted.model_dump(mode="json"))
+
+        return {
+            "job_id": job_id,
+            "downloads": {
+                "extracted": extracted_url,
+            }
+        }
+
+    finally:
+        cleanup_temp_files(temp_paths)
+        
+@app.post("/v1/tender/normalize")
+async def normalize_tender(
+    extracted_json: dict,
+):
+    try:
+        pipeline = build_pipeline()
+        extracted = ExtractionResult.model_validate(extracted_json)
+        normalized = await pipeline.run_normalization(extracted)
+
+        job_id = str(uuid.uuid4())
+        normalized_url = save_json_result(job_id, "normalized", normalized.model_dump(mode="json"))
+
+        return {
+            "job_id": job_id,
+            "downloads": {
+                "normalized": normalized_url,
+            }
+        }
+
+    except Exception as e:
+        logger.exception("Unexpected error during tender normalization:")
+        raise HTTPException(status_code=500, detail=f"Normalization error: {str(e)}")
 
 @app.get("/v1/tender/download/{filename}")
 async def download_tender_result(filename: str):
@@ -179,29 +243,3 @@ async def download_tender_result(filename: str):
         media_type="application/json",
         filename=filename,
     )
-
-
-@app.post("/v1/tender/analyze-local-test", response_model=TenderAnalysisOut)
-async def analyze_tender_local():
-    master_prompt = load_master_prompt(settings.PROMPT_FILE)
-
-    pdf_paths = [
-        "prompts/Leistungsverzeichnis_komplett_1.pdf",
-        "prompts/Leistungsverzeichnis_komplett_2.pdf",
-        "prompts/Leistungsverzeichnis_komplett_3.pdf",
-    ]
-
-    raw = await llm.generate_json_from_pdfs(
-        system=master_prompt,
-        user="Analyze the attached 3 tender PDFs and return only valid JSON.",
-        pdf_paths=pdf_paths,
-        response_schema=TenderAnalysisOut,
-    )
-
-    return TenderAnalysisOut.model_validate({
-        **raw,
-        "prompt_version": PROMPT_VERSION,
-        "llm_provider": llm.name,
-    })
-
-

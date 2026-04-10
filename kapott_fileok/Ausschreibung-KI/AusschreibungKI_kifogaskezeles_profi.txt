@@ -1,0 +1,196 @@
+AUSSCHREIBUNG-KI – PROFI KIFOGÁSKEZELÉSI KÉZIKÖNYV
+==================================================
+
+CÉL
+Ez az anyag telefonos és személyes értékesítéshez készült. A hangnem minden esetben:
+- nyugodt,
+- udvarias,
+- tiszteletteljes,
+- partneri,
+- nem nyomulós,
+- nem lekezelő.
+
+Fontos alapelv:
+Nem vitatkozunk az ügyféllel. Nem akarjuk „legyőzni”. Az a cél, hogy megértsük, mi van a kifogás mögött, majd röviden, tisztán és üzleti logika mentén segítsünk neki tisztábban látni.
+
+────────────────────────────────────────
+1. ALAPSTRUKTÚRA KIFOGÁSKEZELÉSHEZ
+────────────────────────────────────────
+
+1. lépés – Elismerés
+„Teljesen értem, ez jogos szempont.”
+
+2. lépés – Rövid tisztázás
+„Megkérdezhetem, hogy inkább a pontosság, a bevezetés vagy a havi díj miatt bizonytalan?”
+
+3. lépés – Válasz üzleti nyelven
+Nem technológiát adunk el, hanem időnyereséget, több beadott ajánlatot és több megnyerhető munkát.
+
+4. lépés – Kockázatcsökkentés
+Utaltasd vissza a beszélgetést az ingyenes tokenre, a demóra és a pénzvisszafizetési garanciára.
+
+5. lépés – Mikrozárás
+„A legegyszerűbb az lenne, ha megnéznénk együtt egy konkrét példán. Mutassunk egy 20 perces demót?”
+
+────────────────────────────────────────
+2. ALAPMONDATOK, AMIKET ÉRDEMES SOKSZOR HASZNÁLNI
+────────────────────────────────────────
+
+- „Nem az a célunk, hogy kiváltsuk Önöket, hanem hogy felgyorsítsuk az első ajánlatverzió elkészítését.”
+- „A végső kontroll természetesen mindig az Önök kezében marad.”
+- „Mi nem szoftvert akarunk Önökre ráerőltetni, hanem kapacitást szeretnénk felszabadítani.”
+- „A legtöbb partnernek nem az a fő nyeresége, hogy pár percet spórol, hanem hogy több ajánlatot tud beadni ugyanazzal a csapattal.”
+- „A szolgáltatás értéke nem a technológiában van, hanem a megnyert munkákban és a visszanyert időben.”
+- „Pont ezért adunk kockázatmentes kipróbálást és kezdeti visszatérítési lehetőséget.”
+
+────────────────────────────────────────
+3. GYAKORI KIFOGÁSOK ÉS PROFI VÁLASZOK
+────────────────────────────────────────
+
+KIFOGÁS 1: „Nekünk erre nincs szükségünk.”
+Válasz:
+„Értem, és ez teljesen rendben is van. Általában akkor mondják ezt elsőre, amikor a jelenlegi folyamat valahogy még működik. A kérdés inkább az, hogy mennyi ajánlat marad ma beadatlanul időhiány miatt, vagy mennyi vezetői idő megy el olyan munkára, amit részben automatizálni lehetne. Mi ebben segítünk: nem lecseréljük a folyamatot, hanem gyorsítjuk a legidőigényesebb részt.”
+
+Utánkérdezés:
+„Ma körülbelül hány ajánlatkérés marad Önöknél megválaszolatlanul vagy csúszik meg kapacitás miatt?”
+
+Mikrozárás:
+„Ha csak 1-2 plusz ajánlatot tudnának havonta beadni, már megérné megnézni egy rövid demóban?”
+
+KIFOGÁS 2: „Mi eddig is megoldottuk.”
+Válasz:
+„Ezt el is hiszem. A legtöbb jól működő cég eddig is megoldotta. A kérdés nem az, hogy meg tudják-e oldani, hanem az, hogy ugyanazzal a csapattal lehet-e többet és gyorsabban megoldani. Mi pont ebben adunk pluszt: a meglévő szakértelmük mellé sebességet és skálázhatóságot.”
+
+Mikrozárás:
+„Nem a mostani rendszerük helyett, hanem mellé érdemes megnézni. Egy rövid bemutató belefér?”
+
+KIFOGÁS 3: „Nem bízom az AI-ban.”
+Válasz:
+„Ez teljesen érthető. Mi sem azt mondjuk, hogy vakon kell bízni benne. A rendszer egy gyors első verziót készít, amit Önök ellenőriznek. Tehát a döntés és a felelősség végig a cégüknél marad. Az AI itt nem helyettesít, hanem előkészít és időt takarít meg.”
+
+Tömör verzió:
+„Nem AI-ra bízzák az ajánlatot, hanem AI-val gyorsabban készítik el az első verziót.”
+
+KIFOGÁS 4: „Félünk, hogy pontatlan lesz.”
+Válasz:
+„Ezért fontos, hogy mi nem végleges beadásra szánt, ellenőrizetlen ajánlatot ígérünk. Az első verzió elkészítését gyorsítjuk fel. A szakmai kontroll ugyanúgy Önöknél marad. A valós előny az, hogy nem nulláról indulnak, hanem egy jól előkészített változatból.”
+
+Utánkérdezés:
+„Ha a kollégáiknak nem a nulláról kellene indulniuk, hanem csak ellenőrizni és finomhangolni, az Önöknél mennyi időt szabadítana fel?”
+
+KIFOGÁS 5: „Nincs időnk új rendszert bevezetni.”
+Válasz:
+„Pont az időhiány az egyik fő ok, amiért ezt a szolgáltatást létrehoztuk. Nem egy hosszú IT-projektet akarunk bevezetni. Megmutatjuk személyesen, egyszerűen elindítjuk, és az első lépéseknél segítünk. A cél az, hogy ne plusz teher legyen, hanem gyors tehercsökkentés.”
+
+Mikrozárás:
+„Éppen ezért érdemes megnézni egy rövid bemutatót. Ott azonnal látszik, mennyire egyszerű a használat.”
+
+KIFOGÁS 6: „A havi díj túl magas.”
+Válasz:
+„Megértem, mindenki figyeli a fix költségeket. Én viszont azt javaslom, hogy ne szoftverköltségként nézzék, hanem ajánlatkapacitásként. Ha a rendszer miatt havonta akár csak 1 plusz munkát nyernek meg, vagy a vezetőjük több órát tud valódi cégfejlesztésre fordítani, akkor a díj már egészen más megvilágításba kerül.”
+
+Utánkérdezés:
+„Egy átlagos megnyert munkán mennyi fedezet vagy profit marad Önöknél?”
+
+Reframing:
+„Ha egy szolgáltatás több ajánlatot, több nyerési esélyt és több szabad vezetői időt ad, akkor nem költség, hanem kapacitásvásárlás.”
+
+KIFOGÁS 7: „Majd később visszatérünk rá.”
+Válasz:
+„Rendben, ezt tiszteletben tartom. Sokszor ilyenkor valójában az a kérdés, hogy még nem látják elég konkrétan a hasznot. Éppen ezért szoktuk javasolni a demót és a 2 ingyenes lehetőséget. Így nem elméletben beszélünk róla, hanem egy valós példán látják, mit tud.”
+
+Mikrozárás:
+„Ahelyett, hogy fél év múlva újra csak beszélünk róla, nézzük meg most röviden, és utána nyugodtan eldöntik, van-e értelme továbbmenni.”
+
+KIFOGÁS 8: „A kollégáim nem fognak ilyet használni.”
+Válasz:
+„Ez gyakori kérdés. Általában akkor fogadják el a legkönnyebben, ha azt látják, hogy nem plusz adminisztrációt kapnak, hanem kevesebb nulláról induló munkát. Mi nem bonyolítani akarjuk a folyamatot, hanem a kollégák munkáját könnyíteni.”
+
+Mikrozárás:
+„A legjobb, ha egy konkrét esetre megmutatjuk nekik. Ha ott érzik az időnyereséget, sokkal könnyebb az elfogadás.”
+
+KIFOGÁS 9: „Nálunk minden projekt más, ezt nem lehet automatizálni.”
+Válasz:
+„Teljesen igaz, hogy minden projekt más. Pont ezért nem egy merev sablonrendszerről beszélünk. A dokumentumokat a rendszer értelmezi, majd Önök a saját árképzésük szerint tudják finomhangolni a végeredményt. Nem az egyediség ellen dolgozunk, hanem az előkészítés idejét csökkentjük.”
+
+KIFOGÁS 10: „Mi nem akarunk érzékeny adatokat feltölteni.”
+Válasz:
+„Értem ezt az aggodalmat. Ilyenkor a legfontosabb, hogy pontosan tisztázzuk, milyen adatkezelési és hozzáférési folyamatokkal működik a rendszer. A demó során ezt részletesen is meg tudjuk mutatni. Sok ügyfélnél már önmagában az segít, ha először egy kevésbé érzékeny mintapéldán próbálják ki.”
+
+Megjegyzés értékesítőnek:
+Itt ne ígérj olyat, amit technikailag vagy jogilag még nem rögzítettetek. Beszélj őszintén és tisztán.
+
+KIFOGÁS 11: „A tulajdonos úgysem fogja ezt jóváhagyni.”
+Válasz:
+„Ezt megértem. Ilyen esetben nem is az a cél, hogy most telefonban lezárjunk bármit, hanem hogy kapjon a döntéshozó egy rövid, világos képet arról, mennyi időt és mennyi ajánlatkapacitást lehet ezzel nyerni. Ha szeretné, adok egy rövid összefoglalót, amit tovább tud küldeni, vagy egyeztetünk egy 15–20 perces bemutatót a tulajdonossal együtt.”
+
+KIFOGÁS 12: „Túl szép, hogy igaz legyen.”
+Válasz:
+„Teljesen jogos reakció. Pont ezért nem kérünk vak bizalmat. Van bemutató, van 2 ingyenes token, és még a kezdeti vásárlásnál is van visszalépési lehetőség. Mi azt kérjük, hogy ne elhiggyék, hanem próbálják ki kis kockázattal.”
+
+Ez az egyik legerősebb mondat:
+„Nem hitet kérünk, hanem egy korrekt lehetőséget arra, hogy saját példán lássák a működést.”
+
+────────────────────────────────────────
+4. MIKOR MIT HANGSÚLYOZZ
+────────────────────────────────────────
+
+Ha a partner ügyvezető:
+- hangsúly: időfelszabadítás, kevesebb esti és hétvégi ajánlatírás, több cégvezetői kapacitás
+
+Ha kalkulátor:
+- hangsúly: nem nulláról indul, több ajánlatot tud átnézni és beadni, kisebb adminisztratív nyomás
+
+Ha projektvezető:
+- hangsúly: gyorsabb előkészítés, kevesebb torlódás, jobb reakcióidő az ajánlatkérésekre
+
+Ha növekedni akaró cég:
+- hangsúly: több tender, nagyobb ajánlatkapacitás, skálázódás
+
+Ha kisebb cég:
+- hangsúly: nem vesznek el munkák pusztán időhiány miatt
+
+────────────────────────────────────────
+5. MIT NE MONDJ
+────────────────────────────────────────
+
+Kerüld ezeket:
+- „Ez biztosan mindent megold.”
+- „Ezzel nincs többé szükség kalkulátorra.”
+- „Az AI jobban tudja, mint az ember.”
+- „Ezt minden cégnek használnia kell.”
+- „Ha most nem lépnek, lemaradnak.”
+- „Ez olcsó.”
+- „Ez garantáltan többszörös profitot hoz.”
+
+Helyette:
+- „Ez egy erős gyorsító eszköz az ajánlat-előkészítésben.”
+- „A végső kontroll az Önök kezében marad.”
+- „A legtöbb cég számára a fő nyereség a kapacitás és a gyorsaság.”
+- „A demón gyorsan kiderül, hogy illik-e az Önök működéséhez.”
+
+────────────────────────────────────────
+6. MIKROZÁRÓ MONDATOK
+────────────────────────────────────────
+
+- „A legegyszerűbb, ha nem elméletben beszélünk róla, hanem mutatunk egy példát.”
+- „Megnézzük együtt 20 percben, és utána teljesen nyugodtan eldöntik, van-e értelme.”
+- „Nem kell most dönteniük, elég ha látják, mit tud.”
+- „A 2 ingyenes lehetőség pont arra van, hogy kockázat nélkül kipróbálják.”
+- „Kezdjük egy demóval, és csak azután beszéljünk csomagról.”
+
+────────────────────────────────────────
+7. EGYMONDATOS ERŐS VÁLASZOK
+────────────────────────────────────────
+
+„Nem ajánlatíró embert cserélünk le, hanem az első, időigényes ajánlatverziót gyorsítjuk fel.”
+„Aki gyorsabban tud több ajánlatot beadni, az több munkát tud valóban megpályázni.”
+„A szolgáltatás értéke nem a felületen, hanem a felszabaduló kapacitásban van.”
+„Nem hitre épül, hanem kipróbálható.”
+„A legnagyobb veszteség sok cégnél nem a szoftverdíj, hanem a be nem adott ajánlat.”
+
+────────────────────────────────────────
+8. AJÁNLOTT BESZÉLGETÉSZÁRÁS
+────────────────────────────────────────
+
+„Azt javaslom, ne most akarjuk eldönteni, hogy ez hosszú távon tökéletes-e Önöknek. Nézzük meg röviden, hogyan működik, kapnak 2 ingyenes lehetőséget, és utána már saját tapasztalat alapján tudnak dönteni. Önnek inkább kedd vagy csütörtök lenne jobb egy rövid bemutatóra?”

@@ -1,0 +1,97 @@
+AUSSCHREIBUNG-KI – RÉSZLETES ÖSSZEFOGLALÓ
+==================================================
+
+Ez az anyag egy Németországra pozicionált, AI-támogatott ajánlatkészítő szolgáltatás koncepcióját írja le acélszerkezeti és lakatos cégek számára. A szolgáltatás neve „Ausschreibung-KI”, ahol az „Ausschreibung” németül kiírást, tendert, ajánlatkérést jelent, a „KI” pedig a „Künstliche Intelligenz”, vagyis a mesterséges intelligencia német rövidítése.
+
+1. A SZOLGÁLTATÁS LÉNYEGE
+A szolgáltatás célcsoportja németországi acélszerkezeti és lakatos cégek köre, különösen azok a vállalkozások, amelyeknél az ajánlatkészítés jelenleg túl sok időt vesz el a cégvezetőtől, a kalkulátortól vagy a projektvezetőtől. A koncepció abból indul ki, hogy egy szakszerű ajánlat elkészítése ezen a területen sokszor egy teljes napot, több napot, sőt bonyolultabb szerkezetek esetén akár egy hetet is igénybe vehet. Ez gyakran kapacitásproblémát okoz, emiatt a cégek nem tudnak minden beérkező ajánlatkérésre reagálni, illetve nem tudnak elég pályázaton elindulni.
+
+A szolgáltatás erre kínál megoldást: a felhasználó a honlapra feltölti az ajánlatkéréshez kapcsolódó dokumentumokat, például az LV-t, terveket, listákat és minden más releváns fájlt. A mesterséges intelligencia ezeket automatikusan értelmezi, majd elkészíti az ajánlat első változatát.
+
+2. TESTRESZABHATÓSÁG ÉS CÉGSPECIFIKUS ÁRKÉPZÉS
+A koncepció egyik fontos eleme, hogy minden cég másképpen áraz. Eltérőek lehetnek például az órabérek, az acélbeszerzési árak, a felületvédelem költségei, az organizációs költségek, valamint az elvárt profit. Emiatt a rendszer nem egy „kőbe vésett” ajánlatot ad, hanem egy első verziót, amelyet a cég a honlapon belül a saját paraméterei alapján módosíthat.
+
+A felhasználó utólag át tudja írni többek között:
+- a lakatosok, hegesztők, szerelők órabéreit,
+- a profitelvárást,
+- a céges árképzés egyéb kulcstényezőit.
+
+A módosítások hatására a rendszer automatikusan frissíti a korábban elkészített ajánlatot, és azonnal újraszámolja mind a végösszeget, mind az egyes pozíciók árait.
+
+3. AZ ÜGYFÉLNEK NYÚJTOTT FŐ ELŐNY
+A fő értékajánlat az, hogy a cégek sokkal gyorsabban tudnak ajánlatot készíteni, mint nulláról indulva. Az AI által elkészített első verziót természetesen ellenőrizni kell, és a végső felelősség a szolgáltatást használó cégnél marad. Ugyanakkor az ellenőrzés nagyságrendekkel gyorsabb, mint a teljes ajánlat manuális felépítése.
+
+Ennek közvetlen üzleti előnye, hogy:
+- több ajánlat készülhet el ugyanannyi idő alatt,
+- több tenderen indulhat a cég,
+- arányosan több megbízást nyerhet el,
+- nőhet az árbevétel és a profit,
+- felszabadul a cégvezető, a kalkulátor vagy a projektvezető ideje.
+
+A koncepcióban konkrét példa is szerepel: ha egy cég korábban havi 15 ajánlatot tudott elkészíteni, és abból 2 munkát nyert meg, akkor a szolgáltatás használatával akár többszörösére növelheti az elkészített ajánlatok számát, ez pedig várhatóan a megnyert munkák számát is növeli.
+
+4. KÜLÖNÖSEN ERŐS PROBLÉMA, AMIRE A SZOLGÁLTATÁS REAGÁL
+A leírás hangsúlyozza, hogy a kisebb lakatos cégeknél különösen nagy gond, hogy az ügyvezető készíti az ajánlatokat, gyakran munkaidő után, esténként vagy hétvégén. Emiatt hiába érkezik be ajánlatkérés, sokszor nincs idő korrekt ajánlatot adni rá. A szolgáltatás ezt a szűk keresztmetszetet oldja fel, így nem vesznek el potenciális munkák pusztán időhiány miatt.
+
+5. SKÁLÁZHATÓSÁG ÉS KÖZBESZERZÉSI / NYILVÁNOS KIÍRÁSI LEHETŐSÉGEK
+A koncepció külön kiemeli, hogy Németországban ezen a területen napi szinten sok öffentliche Ausschreibung, vagyis nyilvános állami kiírás jelenik meg. Ez azt jelenti, hogy még azok a cégek is tudnak növekedni, amelyek nem kapnak elég ajánlatkérést meglévő partnerektől vagy privát megrendelőktől. A szolgáltatás segítségével könnyebben és gyorsabban tudnak ilyen kiírásokra ajánlatot készíteni, így a növekedésüket nem kizárólag a meglévő kapcsolatrendszerük korlátozza.
+
+A szöveg szerint ez két irányban is javíthatja a cég helyzetét:
+- több pályázaton indulhatnak,
+- akár az árazásukat is finomíthatják, mert a nagyobb volumen miatt versenyképesebbek lehetnek.
+
+6. SZEMÉLYES BEMUTATÓ ÉS BEVEZETÉSI TÁMOGATÁS
+A szolgáltatás nem pusztán szoftverként jelenik meg, hanem személyes támogatással együtt. Ha egy cég érdeklődik, a szolgáltató igény szerint személyesen elmegy hozzájuk és bemutatja a működést. A koncepció hangsúlyozza, hogy a rendszer logikus és egyszerű, de az első lépésekben személyes segítséget is adnak.
+
+Ez fontos bizalmi elem, mert csökkenti az új technológiával szembeni ellenállást, és azt az üzenetet közvetíti, hogy a szolgáltató nem csak eladni akar, hanem segít a bevezetésben is.
+
+7. TOKENES / KREDITES CSOMAGRENDSZER
+A használat csomagokban vásárolható tokenekhez vagy kreditekhez kötődik. Egy token egy komplett ajánlat kidolgozására használható fel. A koncepció alapján várhatóan különböző csomagméretek lesznek, például:
+- 10 token,
+- 20 token,
+- 30 token,
+- 40 token.
+
+A kisebb vagy nagyobb csomag kiválasztása attól függ, hogy az adott cég egy hónapban körülbelül hány ajánlatot szeretne készíteni.
+
+8. INGYENES KIPRÓBÁLÁS ÉS KOCKÁZATCSÖKKENTÉS
+A koncepcióban nagyon erős értékesítési elem a kipróbálhatóság. A személyes bemutatóhoz kapcsolódva a cég 2 darab ingyenes ajánlatkészítési lehetőséget kap. Ez azt jelenti, hogy kockázat nélkül kipróbálhatja a rendszert, és akár már ebből a két ajánlatból is származhat számára több ezer vagy akár több tízezer euró profitot hozó megbízás.
+
+Ezen felül szerepel egy pénzvisszafizetési garancia is az első vásárlásra. A leírás szerint ha a cég megvesz például egy 10 tokenes csomagot, de az első 2 token felhasználása után úgy látja, hogy a szolgáltatás mégsem segít neki annyit, mint várta, akkor kérdés nélkül visszakaphatja a pénzét. A visszatérítés lehetősége a harmadik token felhasználása előtt él. A harmadik token használatától kezdve már nincs visszatérítés.
+
+Ez a modell erős bizalomépítő elem, mert azt kommunikálja, hogy a szolgáltatásnak nincs valódi „belépési kockázata”.
+
+9. ÉRTÉKESÍTÉSI ÉS KOMMUNIKÁCIÓS CSATORNA
+A koncepció szerint a potenciális ügyfelek megkeresése telefonos AI voice megoldással történne. A hívás során egy rövid, körülbelül 1–2 perces bemutatás után az érdeklődő időpontot tud foglalni. A foglalásról automatikusan e-mail megy ki, majd emlékeztető e-mailek érkeznek 48, 24 és 12 órával a megbeszélt időpont előtt.
+
+Az AI voice hangjára is van elképzelés: tapasztalt, középkorú férfi hangot szeretnének, ami a célcsoport számára bizalmat keltő, szakmai és komoly benyomást ad.
+
+10. CHATBOT ÉS KIFOGÁSKEZELÉS
+A honlapon AI-alapú chatfunkció is lenne, ahol az érdeklődők kérdéseket tehetnek fel. Ha a chatbot nem tud válaszolni, akkor e-mailen keresztül lehet felvenni a kapcsolatot a csapattal. A koncepció hangsúlyozza, hogy a kifogáskezelés is fontos elem: ha a döntéshozó valami miatt nem érdeklődik, de az ellenérvei nem valós problémákon alapulnak, akkor a cél az, hogy udvarias, segítő módon rá lehessen vezetni arra, miért hasznos számára a szolgáltatás.
+
+A hangsúly nem az erőszakos eladáson van, hanem azon, hogy a szolgáltatás értéket teremt, segíti a céget, javítja az eredményességét és több bevételt hozhat neki.
+
+11. POZICIONÁLÁS ÉS ÜZENET
+A teljes koncepció legfontosabb üzenete az, hogy ez a szolgáltatás:
+- időt szabadít fel,
+- több ajánlat elkészítését teszi lehetővé,
+- több megnyerhető munkát hozhat,
+- segíti a cég növekedését,
+- a döntéshozó terhelését csökkenti,
+- kockázatmentesen kipróbálható,
+- személyes támogatással indul.
+
+A szolgáltató saját megfogalmazása szerint nem egyszerűen szoftvert akar eladni, hanem valódi értéket akar teremteni az ügyfeleknek: több pénzt, több szabad kapacitást és jobb működést szeretne adni nekik. A havidíj és a tokenes csomagolás ezért úgy van pozicionálva, mint az átadott üzleti érték ellenértéke, nem pusztán mint szoftverdíj.
+
+12. ÖSSZKÉP
+A dokumentum alapján az Ausschreibung-KI egy erősen értékesítés-orientált, de a gyakorlati problémából kiinduló szolgáltatási koncepció. A legerősebb elemei:
+- világos, konkrét célcsoport,
+- nagyon valós és fájdalmas probléma megoldása,
+- egyértelmű üzleti előny,
+- testreszabható árazási logika,
+- ingyenes kipróbálás,
+- kérdés nélküli pénzvisszafizetési lehetőség az elején,
+- személyes bemutató és támogatás,
+- AI chatbot és AI voice értékesítési folyamat.
+
+Összességében ez a koncepció nem pusztán „AI ajánlatgenerálásról” szól, hanem arról, hogy egy acélos vagy lakatos cég rövidebb idő alatt több üzleti lehetőségre tudjon reagálni, ezáltal több munkát nyerjen el és gyorsabban tudjon növekedni.

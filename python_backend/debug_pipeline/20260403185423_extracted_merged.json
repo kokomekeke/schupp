@@ -1,0 +1,1070 @@
+{
+  "project_summary": {
+    "project_name": "NAK_SCHULE HAMMELBURG",
+    "site_location": "Hammelburg",
+    "project_type": "Schule (Fluchtbalkone und Treppen)",
+    "main_work_items": [
+      "Fluchtbalkone Stahlbau",
+      "Fluchtbalkone Geländer",
+      "Fluchtbalkone Gitterroste",
+      "Fluchtbalkone Blechbekleidung",
+      "Treppen Stahlbau",
+      "Verbindungsmittel",
+      "Elastomerlager"
+    ],
+    "surface_treatment": [
+      "verzinkt",
+      "Feuerverzinkung"
+    ],
+    "special_requirements": [
+      "Statische Nachweise für alternative Verbindungsmittel erforderlich",
+      "Nachweise über Tragwerksplaner an Prüfingenieur, Freigabe spätestens 4 Wochen vor Einbau",
+      "Prüfgebühren in Einheitspreise einkalkulieren",
+      "V4A Senkkopfschrauben für Blechbefestigung",
+      "Hinterlüftete Fassade",
+      "Brandschutzanforderungen",
+      "Gewindestangen müssen vor Erstellung der Außenfassade und vor Treppenmontage eingebaut werden (separater Termin)",
+      "Ausführung gemäß Plänen HAB_A_A_GYM_DE_FA-A01, HAB_A_A_GYM_DE_FA-A02, HAB_A_A_GYM_DE_S_TR-A-05 bis TR-A-08 und Statik Details"
+    ]
+  },
+  "positions": [
+    {
+      "position_no": "1.1",
+      "source_description_verbatim": "Bauzeitenplan Der AN hat innerhalb von vier Wochen nach Auftragserteilung einen detaillierten Bauzeitenplan für die von ihm zu erbringenden Leistungen digital an den AG und die Bauleitung zu übergeben. Der vorzulegende Bauzeitenplan ist unter Beachtung der vertraglichen Fristen und außerdem unter Berücksichtigung der Abhängigkeiten zu anderen Gewerken zu erstellen. Der Terminplan hat sowohl die Planungs- als auch die Ausführungs-phase zu umfassen. Insbesondere sind auch die Fristen für Planung und Prüfung von Freigabezeichnungen, Material-bestellung und Vorfertigung aufzunehmen. Der AN hat diesen Feinterminplan koordinierend mit der Bauleitung abzustimmen, der Bauleitung zur Genehmigung vorzulegen und verbindlich einzuhalten. Der Plan dient als Nachweis und zur Kontrolle der Einhaltung der Vertragfristen und ist vom Zeitpunkt der ersten Erstellung bis zum Abschluss der Arbeiten auf dem aktuellen Stand zu halten und bei Änderungen anzupassen. Auf Verlangen sind der Bauleitung die aktualisierten Versionen innerhalb von einer Woche zu übergeben. Parallel zu den in diesem Leistungsverzeichnis enthaltenen Arbeiten werden die Freianlagen hergestellt. Durch die gleichzeitige Ausführung kann es zu gegenseitigen Beeinträchtigungen und Einschränkungen im Bauablauf kommen. Die Abstimmung zwischen den Auftragnehmern hat gemeinsam mit der Bauleitung frühzeitig zu erfolgen und ist in den Bauzeitenplan mit aufzunehmen.",
+      "quantity": "1",
+      "unit": "psch",
+      "material_spec": "",
+      "special_requirements": [
+        "innerhalb von vier Wochen nach Auftragserteilung",
+        "digitale Übergabe an AG und Bauleitung",
+        "Beachtung vertraglicher Fristen",
+        "Berücksichtigung Abhängigkeiten zu anderen Gewerken",
+        "Planungs- und Ausführungsphase umfassend",
+        "Fristen für Planung und Prüfung von Freigabezeichnungen, Materialbestellung und Vorfertigung",
+        "Koordinierung mit Bauleitung",
+        "Genehmigung durch Bauleitung",
+        "verbindlich einhalten",
+        "aktualisierte Versionen innerhalb einer Woche auf Verlangen",
+        "Koordinierung mit Freianlagen"
+      ]
+    },
+    {
+      "position_no": "1.2",
+      "source_description_verbatim": "Baustelleneinrichtungsplan Der AN hat innerhalb von 15 Tagen nach Auftragserteilung einen Plan vorzulegen, der seine Baustelleinrichtung darstellt. Dieser ist unter Berücksichtigung der bereits bestehenden Bautelleneinrichtung anderer Unternehmer und auf Basis der zur Verfügung gestellten digitalen Unterlage in PDF-Format zu erstellen. Der AN hat diesen Plan koordinierend mit der Bauleitung abzustimmen. Der Baustelleneinrichtungsplan muss insbesondere folgende Angaben enthalten: - Anzahl und Lage Tagesunterkünfte, Magazine, Lagerplätze. - Standorte von Kränen und temporären Mobilkränen inkl. der Angabe von dazugehörigen Anlagen, dem Schwenkbereich und der Standzeit. - Standorte von sonstigen stationären Baumaschinen und Anlagen. - Anzahl und Lage der eigenen Ver- und Entsorgungseinrichtungen (Strom, Wasser, Abwasser) Im Baustelleneinrichtungsplan sind die verschiedenen Bauabschnitte zu berücksichtigen und bei Änderungen ist dieser ohne besondere Aufforderung fortzuschreiben.",
+      "quantity": "1",
+      "unit": "psch",
+      "material_spec": "",
+      "special_requirements": [
+        "innerhalb von 15 Tagen nach Auftragserteilung",
+        "PDF-Format",
+        "Berücksichtigung bestehender Baustelleneinrichtung anderer Unternehmer",
+        "Koordinierung mit Bauleitung",
+        "Angabe Tagesunterkünfte, Magazine, Lagerplätze",
+        "Standorte Kräne und Mobilkräne mit Schwenkbereich und Standzeit",
+        "Standorte stationäre Baumaschinen",
+        "Ver- und Entsorgungseinrichtungen",
+        "Bauabschnitte berücksichtigen",
+        "Fortschreibung bei Änderungen"
+      ]
+    },
+    {
+      "position_no": "1.3",
+      "source_description_verbatim": "Aufenthalts- und Lagerräume Aufenthalts- und Lager-räume außerhalb der Bauwerke einrichten und vorhalten. Es dürfen keine Räume des Gebäudes oder Gebäudeteile genutzt und verschlossen werden.",
+      "quantity": "1",
+      "unit": "psch",
+      "material_spec": "",
+      "special_requirements": [
+        "außerhalb der Bauwerke",
+        "keine Nutzung von Gebäuderäumen oder Gebäudeteilen"
+      ]
+    },
+    {
+      "position_no": "1.4",
+      "source_description_verbatim": "Technische Bearbeitung Stahlbau Erstellen und Übergeben von Ausführungs-, Werkstatt- und Montageplanung und vollständige technische Bearbeitung der in diesem Leistungsverzeichnis beschriebenen Arbeiten, mit produktspezifischen Detailnachweisen auf Grundlage der Werk- und Detailpläne des Architekten sowie der statischen Berechnung, den Konstruktionsplänen bzw. der Detailskizzen in der Statischen Berechnung des Tragwerkplaners bestehend aus: - Anfertigung entsprechender Ausführungs-, Werkstatt- und Montagepläne einschließlich Aufmaßergebnis und Toleranzausgleich - Angabe der Transport- und Montagevorkehrungen (Montagehilfen) - Erstellung des Nachweises der Bau- und Montagezustände inkl. Montagekonzept - Lagesicherung der Bauteile im Bauzustand durch AN zu planen - Erstellung und Übergabe der Protokolle zur zerstörungs-freien Prüfung für Schweißarbeiten an der Stahlkonstruktion - Übergabe der eigenen Planung im Format DWG und PDF an den Architekten, Prüfingenieur und Tragwerksplaner zur Prüfung mit mindestens 4 Wochen Vorlauf vor Fertigung und zusätzlich 2-fach in Papierform beim Prüfingenieur. - Dokumentation und Gleichstellung mit dem Prüfexemplar und Einarbeitung eventueller Korrekturen.",
+      "quantity": "1",
+      "unit": "psch",
+      "material_spec": "",
+      "special_requirements": [
+        "Ausführungs-, Werkstatt- und Montageplanung",
+        "produktspezifische Detailnachweise",
+        "Aufmaßergebnis und Toleranzausgleich",
+        "Transport- und Montagevorkehrungen",
+        "Nachweis Bau- und Montagezustände inkl. Montagekonzept",
+        "Lagesicherung Bauteile im Bauzustand",
+        "Protokolle zerstörungsfreie Prüfung Schweißarbeiten",
+        "Format DWG und PDF",
+        "4 Wochen Vorlauf vor Fertigung",
+        "2-fach Papierform beim Prüfingenieur",
+        "Dokumentation und Gleichstellung mit Prüfexemplar"
+      ]
+    },
+    {
+      "position_no": "1.5",
+      "source_description_verbatim": "Statische Berechnung _ Stahlbau Vollständige statische Berechnung, mit sämtlichen Anschluss- und Detailnachweisen, des gesamten Stahlbaus, inkl. Geländer und Gitterrosten, auf Basis der beiliegenden geprüften Statischen Berechnung. Außerdem sind alle Detail- und Anschlusspunkte an den Rohbau aus Stahlbeton statisch nachzuweisen. Sowie erforderlich, ist auch die statische Berechnung von Montage-zuständen und Traggerüsten auf Grundlage des beschriebenen oder gegebenenfalls des eigenen Montageab-laufs vorzulegen. Statische Berechnung bestehend aus: - Erstellung einer statischen Berechnung mit sämtlichen Anschluss- und Detailnachweisen inkl. des Anschlusses der Wände an das Tragwerk aus Beton, Dimensionierung aller Bauteile und Verbindungsmittel und produkt-spezifische Nachweise der Tragfähigkeit und Gebrauchstauglichkeit - Digitale Vorlage der Unterlagen mindestens 6 Wochen vor Ausführung zur Prüfung und Freigabe beim Architekten, dem Tragwerksplaner und zusätzlich 2-fach in Papierform beim Prüfingenieur - Dokumentation und Gleichstellung mit dem Prüfexemplar und Einarbeitung eventueller Korrekturen.",
+      "quantity": "1",
+      "unit": "psch",
+      "material_spec": "",
+      "special_requirements": [
+        "vollständige statische Berechnung",
+        "Anschluss- und Detailnachweise",
+        "inkl. Geländer und Gitterrosten",
+        "Anschlusspunkte an Rohbau aus Stahlbeton",
+        "statische Berechnung Montagezustände und Traggerüste",
+        "Dimensionierung aller Bauteile und Verbindungsmittel",
+        "Nachweise Tragfähigkeit und Gebrauchstauglichkeit",
+        "digitale Vorlage mindestens 6 Wochen vor Ausführung",
+        "2-fach Papierform beim Prüfingenieur",
+        "Dokumentation und Gleichstellung mit Prüfexemplar"
+      ]
+    },
+    {
+      "position_no": "1.6",
+      "source_description_verbatim": "Gerüste _ Montagehilfsmittel Herstellen Vorhalten und wieder abbauen aller für die eigenen Arbeiten notwendigen Gerüste und Montagehilfsmittel wie z. B. Hubbühnen. Das Gebäude ist zum Montagezeitpunkt nicht eingerüstet und frei zugänglich. Außerdem besteht ein befestigter, befahrbarer, 5 Meter breiter Streifen um das Gebäude.",
+      "quantity": "1",
+      "unit": "psch",
+      "material_spec": "",
+      "special_requirements": [
+        "Herstellen, Vorhalten und Abbauen",
+        "Gerüste und Montagehilfsmittel wie Hubbühnen",
+        "Gebäude nicht eingerüstet und frei zugänglich",
+        "befestigter befahrbarer 5m breiter Streifen um Gebäude"
+      ]
+    },
+    {
+      "position_no": "1.7",
+      "source_description_verbatim": "Hubbühne _ Fremdgewerk Gebrauchsüberlassung einer Hubbühne für das Fremdgewerk Zimmererarbeiten. Nach der vorgezogenen Montage der Stahlträger, Anschlusstyp 06, im 1. und 2. OG, muss hier die Holzfassade vom Zimmerer an die Stahlträger angearbeitet werden.",
+      "quantity": "1",
+      "unit": "StWo",
+      "material_spec": "",
+      "special_requirements": [
+        "Gebrauchsüberlassung für Fremdgewerk Zimmererarbeiten",
+        "nach vorgezogener Montage Stahlträger Anschlusstyp 06 im 1. und 2. OG",
+        "Holzfassade an Stahlträger anarbeiten"
+      ]
+    },
+    {
+      "position_no": "3.1",
+      "source_description_verbatim": "Prüffähige statische Berechnung der Seilkonstruktion Prüffähige statische Berechnung der Seile und Netze auf Grundlage der Zulassung inkl. Nachweis der Anschlussdetails an den Stahlbau und Ermittlung der Auflagerlasten zur Übernahme in die ebenfalls zu erstellende statische Berechnung Stahlbau. Die Unterlagen sind digital, mindestens 6 Wochen vor Ausführung, zur Prüfung und Freigabe beim Architekten, dem Tragwerksplaner und zusätzlich 2-fach in Papierform beim Prüfingenieur vorzulegen.",
+      "quantity": "1",
+      "unit": "psch",
+      "material_spec": "",
+      "special_requirements": [
+        "Digitale Vorlage mindestens 6 Wochen vor Ausführung",
+        "Prüfung und Freigabe beim Architekten und Tragwerksplaner",
+        "Zusätzlich 2-fach in Papierform beim Prüfingenieur"
+      ]
+    },
+    {
+      "position_no": "2.53",
+      "source_description_verbatim": "Stahlplatten _ verschiedene Größen Stahlplatten in verschiedenen Größen für Knaggen, Anschluss- bleche, Steifen, usw., soweit sie nicht in den Positionen beschreiben sind, inkl. erforderlicher Befestigungsbohrungen und an Stahlbauteile geschweißt. Blechstärke: 10-20mm Materialgüte: S235 Oberfläche: verzinkt",
+      "quantity": "500",
+      "unit": "kg",
+      "material_spec": "S235",
+      "special_requirements": [
+        "Blechstärke: 10-20mm",
+        "verzinkt",
+        "inkl. erforderlicher Befestigungsbohrungen und an Stahlbauteile geschweißt"
+      ]
+    },
+    {
+      "position_no": "2.54",
+      "source_description_verbatim": "Mehrpreis S235 _ S355 Mehrpreis für die Verwendung von Stahlbauteilen der Stahlqualität S355 anstatt S235, wenn dies nicht in der Position beschrieben ist.",
+      "quantity": "2000",
+      "unit": "kg",
+      "material_spec": "S355 anstatt S235",
+      "special_requirements": [
+        "Mehrpreis für Stahlqualität S355"
+      ]
+    },
+    {
+      "position_no": "3.2",
+      "source_description_verbatim": "Edelstahl Seilnetze Geländerfüllung mit Netzen aus Edelstahlseilen und Randseil- System liefern und an den Haltelaschen und vertikalen Tragstäben der Stahlkonstruktion montieren. Anzahl + Länge: 4 Felder a 63.2 m 4 Felder a 68.5 m Höhe: 2.320mm Seilnetzkonstruktion bestehend aus: 1. Netz: Werkstoff Seile und Klemmen: V4A 1.4401 Netzseil-Durchmesser: 2,0 mm Seilkonstruktion: 7x7 Maschengeometrie: Raute mit 60° Öffnungswinkel Maschenweite: 60 mm Maschenausrichtung: Vertikal Randausbildung: Geschlossene Maschen + Ösen 2. Rand-System mittels Randseilen: Menge: ca. 1.580 m Profile: drei horizontale Randseile Werkstoff: V4A 1.4401 Durchmesser: 8 mm Seilkonstruktion: 7x7 Seilführung-Abstände: ca. 1.320-2.640 mm",
+      "quantity": "1300",
+      "unit": "m²",
+      "material_spec": "V4A 1.4401",
+      "special_requirements": [
+        "Gesamtsystem aus Netz, Seilen, Seilhaltern, Spannschlössern und Befestigungsmitteln",
+        "nach durch AN zu erstellender Statik",
+        "Ausführung nach Plänen HAB_A_A_GYM_DE_S-FB_A20, HAB_A_A_GYM_AN_N_V, HAB_A_A_GYM_AN_O_V, HAB_A_A_GYM_AN_S_V, HAB_A_A_GYM_AN_W_V"
+      ]
+    },
+    {
+      "position_no": "3.3",
+      "source_description_verbatim": "Vertikale Tragstäbe _ Netze Die seitliche Befestigung der Netze erfolgt durch vertikale zweigeteilte Rundstäbe die seitlich an den Haltelaschen der Tragseile befestigt werden. Hierfür erhalten die Rundstäbe an den Enden und am Stoß 3 Stück gebohrte Flachstahlstücke, 35/35/10 mm, die mit diesen verschweißt sind. Die Halteseile der Netzkonstruktion werden dann sowohl durch die Haltelaschen als auch durch die Flachstahlstücke der Rundstäbe geführt. Gesamtlänge: ca. 2.340 mm Durchmesser Rundstäbe: 10 mm Material: V4A",
+      "quantity": "16",
+      "unit": "St",
+      "material_spec": "V4A",
+      "special_requirements": [
+        "Ausführung nach Plänen HAB_A_A_GYM_DE_S-FB_A20, HAB_A_A_GYM_AN_N_V, HAB_A_A_GYM_AN_O_V, HAB_A_A_GYM_AN_S_V, HAB_A_A_GYM_AN_W_V"
+      ]
+    },
+    {
+      "position_no": "3.4",
+      "source_description_verbatim": "Haltenlaschen Tragseile _ 50/35/10 mm Die Befestigung und Führung der Tragseile erfolgt durch Haltelaschen sowohl an den Stützen als auch an den Winkelprofilen der Stahlkonstruktion. Die Laschen werden an die Stahlprofile geschweißt, mit verzinkt und sind für die Durchführung der Seile und die Befestigung gebohrt. Abmessung: 50/35/10mm",
+      "quantity": "900",
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": [
+        "verzinkt",
+        "an Stahlprofile geschweißt",
+        "Ausführung nach Plänen HAB_A_A_GYM_DE_S-FB_A20, HAB_A_A_GYM_AN_N_V, HAB_A_A_GYM_AN_O_V, HAB_A_A_GYM_AN_S_V, HAB_A_A_GYM_AN_W_V"
+      ]
+    },
+    {
+      "position_no": "3.5",
+      "source_description_verbatim": "Haltenlaschen Tragseile _ 70/35/10 mm Abmessung: 70/35/10 mm",
+      "quantity": "450",
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": [
+        "gemäß Position 3..4"
+      ]
+    },
+    {
+      "position_no": "3.6",
+      "source_description_verbatim": "Edelstahlrahmen mit Seilnetzfüllung _ 2.450 x 3.550 mm Edelstahlrahmen gefüllt mit Netzen aus Edelstahlseilen als Absturzsicherung zwischen der Stahlkonstruktion. Typ 1: rechteckig Abmessung des Rahmens: 2.450 x 3.550 mm Absturzsicherung bestehend aus: 1. vierseitiger Rahmen, im Werk mit Netz bespannt: Rechteckprofil: ca. 30x30x1,5 mm Werkstoff: Edelstahl Bearbeitungsqualität: Ecken sauber auf Gehrung geschweißt Oberfläche: geschliffen Korn 240 Oberflächenbehandlung: Rahmen tauchgebeizt Befestigungsabstand: nach vom AN zu erstellenden Statik 2. Netz: Werkstoff Seile und Klemmen: V4A 1.4401 Netzseil-Durchmesser: 1,5 mm Maschengeometrie: Raute mit 60° Öffnungswinkel Maschenweite: 60 mm Maschenausrichtung: Vertikal 3. Befestigung Die Befestigung der Rahmen an der bauseitigen Stahl- konstruktion erfolgt mittel Stahllaschen und sichtbarer Verschraubung. Edelstahllasche ca. 40/30/8 mm an Rahmenprofil verschweißt, Stahllasche ca. 40/30/8 mm (seitlich + oben) bzw. ca. 80/30/8 mm (unten) an Stahlkonstruktion verschweißt und mit verzinkt, beide Laschen gebohrt inkl. der Verschraubung in Edelstahl.",
+      "quantity": "15",
+      "unit": "St",
+      "material_spec": "Edelstahl V4A 1.4401",
+      "special_requirements": [
+        "Ausführung nach Plänen HAB_A_A_GYM_DE_S_TR-A-04-01, HAB_A_A_GYM_DE_S_TR-A-04-02, HAB_A_A_GYM_DE_S_TR-A-05, HAB_A_A_GYM_DE_S_TR-A-06, HAB_A_A_GYM_DE_S_TR-A-07, HAB_A_A_GYM_DE_S_TR-A-08",
+        "Anzahl der Befestigungspunkte nach statischer Berechnung"
+      ]
+    },
+    {
+      "position_no": "3.7",
+      "source_description_verbatim": "Edelstahlrahmen mit Seilnetzfüllung _ 2.450 x 1.060 mm Typ 2: rechteckig Abmessung des Rahmens: 2.450 x 1.060 mm Zusätzlich ein Handlaufprofil als Flachstahl 30/10 mm, Länge ca. 2.520 mm, mit an der Stahlkonstruktion verschweißten Laschen 30/50/10 mm und mittels Senkkopfschrauben in Edelstahl verschraubt, inkl. der erforderlichen Senkungen und Bohrungen.",
+      "quantity": "9",
+      "unit": "St",
+      "material_spec": "Edelstahl",
+      "special_requirements": [
+        "gemäß Position 3..6"
+      ]
+    },
+    {
+      "position_no": "3.8",
+      "source_description_verbatim": "Edelstahlrahmen mit Seilnetzfüllung _ 1.520 x 1.060 mm Typ 10: rechteckig Abmessung des Rahmens: 1.520 x 1.060 mm Zusätzlich ein Handlaufprofil als Flachstahl 30/10 mm, Länge ca. 1.600 mm, mit an der Stahlkonstruktion und dem Geländerpfosten verschweißten Laschen 30/50/10 mm und mittels Senkkopfschrauben in Edelstahl verschraubt, inkl. der erforderlichen Senkungen und Bohrungen. Außerdem ein Geländerpfosten als Quadratrohr 50/50 mm, Länge ca. 1.150 mm, oberseitig mit aufgeschweißtem Deckel verschlossen und unten auf Stahlträger verschweißt.",
+      "quantity": "3",
+      "unit": "St",
+      "material_spec": "Edelstahl",
+      "special_requirements": [
+        "gemäß Position 3..6"
+      ]
+    },
+    {
+      "position_no": "3.9",
+      "source_description_verbatim": "Edelstahlrahmen mit Seilnetzfüllung _ 2.290 x 1.310 mm Typ 3: dreieckig Abmessung des Rahmens: 2.290 x 1.310 mm",
+      "quantity": "4",
+      "unit": "St",
+      "material_spec": "Edelstahl",
+      "special_requirements": [
+        "gemäß Position 3..6"
+      ]
+    },
+    {
+      "position_no": "3.10",
+      "source_description_verbatim": "Edelstahlrahmen mit Seilnetzfüllung _ 2.450 x 1.430 / 2.220 mm Typ 4: rechteckig abgeschrägt Abmessung des Rahmens: 2.450 x 1.430 / 2.220 mm",
+      "quantity": "4",
+      "unit": "St",
+      "material_spec": "Edelstahl",
+      "special_requirements": [
+        "gemäß Position 3..6"
+      ]
+    },
+    {
+      "position_no": "3.11",
+      "source_description_verbatim": "Edelstahlrahmen mit Seilnetzfüllung _ 2.450 x 2.220 / 3.460 mm Typ 5: rechteckig abgeschrägt Abmessung des Rahmens: 2.450 x 2.220 / 3.460 mm",
+      "quantity": "3",
+      "unit": "St",
+      "material_spec": "Edelstahl",
+      "special_requirements": [
+        "gemäß Position 3..6"
+      ]
+    },
+    {
+      "position_no": "3.12",
+      "source_description_verbatim": "Edelstahlrahmen mit Seilnetzfüllung _ 1.420 x 1.680 mm Typ 6: rautenförmig Abmessung des Rahmens: 1.420 x 1.680 mm",
+      "quantity": "1",
+      "unit": "St",
+      "material_spec": "Edelstahl",
+      "special_requirements": [
+        "gemäß Position 3..6"
+      ]
+    },
+    {
+      "position_no": "3.13",
+      "source_description_verbatim": "Edelstahlrahmen mit Seilnetzfüllung _ 1.600 x 1.680 mm Typ 6: rautenförmig Abmessung des Rahmens: 1.600 x 1.680 mm",
+      "quantity": "2",
+      "unit": "St",
+      "material_spec": "Edelstahl",
+      "special_requirements": [
+        "gemäß Position 3..6"
+      ]
+    },
+    {
+      "position_no": "3.14",
+      "source_description_verbatim": "Edelstahlrahmen mit Seilnetzfüllung _ 920 x 1.680 mm Typ 8: rautenförmig Abmessung des Rahmens: 920 x 1.680 mm",
+      "quantity": "2",
+      "unit": "St",
+      "material_spec": "Edelstahl",
+      "special_requirements": [
+        "gemäß Position 3..6"
+      ]
+    },
+    {
+      "position_no": "3.15",
+      "source_description_verbatim": "Edelstahlrahmen mit Seilnetzfüllung _ 1.240 x 1.680 / 900 mm Typ 7: trapezförmig Abmessung des Rahmens: 1.240 x 1.680 / 900 mm",
+      "quantity": "2",
+      "unit": "St",
+      "material_spec": "Edelstahl",
+      "special_requirements": [
+        "gemäß Position 3..6"
+      ]
+    },
+    {
+      "position_no": "3.16",
+      "source_description_verbatim": "Edelstahlrahmen mit Seilnetzfüllung _ 1.380 x 1.680 / 900 mm Typ 7: trapezförmig Abmessung des Rahmens: 1.380 x 1.680 / 900 mm",
+      "quantity": "2",
+      "unit": "St",
+      "material_spec": "Edelstahl",
+      "special_requirements": [
+        "gemäß Position 3..6"
+      ]
+    },
+    {
+      "position_no": "3.17",
+      "source_description_verbatim": "Edelstahlrahmen mit Seilnetzfüllung _ 2.450 x 3.010 / 2.200 mm Typ 9: rechteckig abgeschrägt Abmessung des Rahmens: 2.450 x 3.010 / 2.200 mm",
+      "quantity": "1",
+      "unit": "St",
+      "material_spec": "Edelstahl",
+      "special_requirements": [
+        "gemäß Position 3..6"
+      ]
+    },
+    {
+      "position_no": "3.18",
+      "source_description_verbatim": "Türen _ Zugangssperre Türe als Aufgangssperre der Fluchttreppen als Stahlkonstruk- tion, der Türflügel mit Edelstahlnetzfüllung. Türkonstruktion aus Stahl bestehend aus: 1. Türrahmen aus QRO 60/60 mm, aus drei Teilstücken auf Gehrung verschweißt, Gesamtlänge ca. 5.900 mm und auf den Stahlwangen der Treppenkonstruktion nach Wahl des AN schräg verschweißt oder verschraubt. Rahmen an einer Seite mit Edlestahlschließblech passend zum Schloss der Türe. 2. Türflügel aus QRO 60/60 mm, aus vier Teilstücken auf Gehrung verschweißt, Gesamtlänge ca. 6.650 mm und beidseitig bündiger Füllung aus Blechen zur Aufnahme des Schlosses, Breite 250 mm, Höhe 2.000 mm, Tiefe 60 mm. Füllung und Rahmen mit entsprechenden Aussparungen und Bohrungen zur Aufnahme des Schlosses und der Beschläge. 3. Anschweißbänder in ausreichender Anzahl entsprechend dem Türgewicht, mit dem Türrahmen und dem Türflügel verschweißt. 4. PZ-Schloss für Stahlrahmentüren in Edelstahl für den Außenbereich geeignet, inkl. Wechselgarnitur in V2A, innen Edelstahl Drücker, außen Edelstahl Knauf, Form wie FSB 1268. 5. Füllung des Türflügels mit Seilnetzfüllung analog der Pos. 03.006, Abmessung ca. 870 x 2.000 mm, direkt im Rahmen des Türflügels befestigt oder mit Edelstahlrahmen. Gesamte Stahlkonstruktion aus S235, verzinkt, inkl. der notwendiger Verschraubung, mit den Treppenkonstruktion auf Baustelle liefern und montieren.",
+      "quantity": "5",
+      "unit": "St",
+      "material_spec": "S235 verzinkt, Edelstahl",
+      "special_requirements": [
+        "Ausführung nach Plänen HAB_A_A_GYM_DE_S_TR-A-04-01, HAB_A_A_GYM_DE_S_TR-A-05, HAB_A_A_GYM_DE_S_TR-A-06, HAB_A_A_GYM_DE_S_TR-A-07, HAB_A_A_GYM_DE_S_TR-A-08"
+      ]
+    },
+    {
+      "position_no": "3.19",
+      "source_description_verbatim": "Geländerstäbe _ Flachstahl 50/20 mm Geländerstäbe in unterschiedlichen Längen schräg an die Treppenwangen bzw. auf den Durchtrittschutz geschweißt und mit verzinkt. Querschnitt: 50 x 20 mm Längen: von 800 - 1.200 mm",
+      "quantity": "205",
+      "unit": "m",
+      "material_spec": "",
+      "special_requirements": [
+        "verzinkt",
+        "Ausführung nach Plänen HAB_A_A_GYM_DE_S_TR-A-05, HAB_A_A_GYM_DE_S_TR-A-06, HAB_A_A_GYM_DE_S_TR-A-07, HAB_A_A_GYM_DE_S_TR-A-08"
+      ]
+    },
+    {
+      "position_no": "3.20",
+      "source_description_verbatim": "Geländerfüllung _ Flachstahl 50/20 mm Horizontale Geländerstäbe in unterschiedlichen Längen zwischen die Geländerstäbe geschweißt und mit verzinkt. Querschnitt: 50 x 20 mm Längen: von 500 - 950 mm Ausführung nach Plan: HAB_A_A_GYM_DE_S_TR-A-06",
+      "quantity": "10",
+      "unit": "m",
+      "material_spec": "",
+      "special_requirements": [
+        "verzinkt"
+      ]
+    },
+    {
+      "position_no": "3.21",
+      "source_description_verbatim": "Handlaufhalter _ Rundstab D= 10 mm Handlaufhalter aus Rundstäben zwischen Geländerstäbe und Handlauf geschweißt und mit der Gesamtkonstruktion verzinkt. Durchmesser: 10 mm Länge: ca. 100 mm",
+      "quantity": "210",
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": [
+        "verzinkt"
+      ]
+    },
+    {
+      "position_no": "3.22",
+      "source_description_verbatim": "Handlauf _ Stahlrohr D= 33 mm Handlauf aus Stahlrundrohren in verschiedenen Längen, Ecken auf Gehrung, mit den Handlaufhaltern verschweißt und mit der Gesamtkonstruktion mit verzinkt. Durchmesser: ca. 33 mm",
+      "quantity": "195",
+      "unit": "m",
+      "material_spec": "",
+      "special_requirements": [
+        "verzinkt",
+        "Ecken auf Gehrung"
+      ]
+    },
+    {
+      "position_no": "3.23",
+      "source_description_verbatim": "Zulage Handlauf _ Eckverbindungen Zulage zu den Handläufen für die Ausführung von auf Gehrung verschweißten und geschliffenen Eckverbindungen in unter- schiedlichen Winkeln und Neigungen.",
+      "quantity": "66",
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": []
+    },
+    {
+      "position_no": "3.24",
+      "source_description_verbatim": "Zulage Handlauf _ Viertelskreis Zulage zu den Handläufen für die Ausbildung eines Viertelkreises im Radius von ca. 70 mm.",
+      "quantity": "16",
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": []
+    },
+    {
+      "position_no": "3.25",
+      "source_description_verbatim": "Zulage Handlauf _ Halbkreis Zulage zu den Handläufen für die Ausbildung eines Halbkreises im Radius von ca. 70 mm.",
+      "quantity": "12",
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": []
+    },
+    {
+      "position_no": "3.26",
+      "source_description_verbatim": "Zulage Handlauf _ Versatz Zulage zu den Handläufen für die Ausbildung eines seitlichen Versatzes um ca. 50 mm mittels zweier Viertelkreise.",
+      "quantity": "1",
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": []
+    },
+    {
+      "position_no": "3.27",
+      "source_description_verbatim": "Zulage Endkappen Zulage zu den Handläufen für die Ausführung des Handlaufendes mittels verschweißter und verschliffener Endkappe.",
+      "quantity": "56",
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": []
+    },
+    {
+      "position_no": "3.28",
+      "source_description_verbatim": "Geländerkonstruktion Treppe 06 _ Vorderseite Geländerkonstruktion zur Aufnahme der Netzrahmen am Treppenlauf TYP B von Treppe 06, Vorderseite, nach den technischen Vorbemerkungen und den beigefügten Plänen liefern und am Rohbau montieren. Materialgüte: S 235 Oberfläche: verzinkt Konstruktion bestehend aus: 1. 1 Stück Pfosten, QRO 80/80/5 mm, Länge ca. 1.300 mm, an der Oberseite in Treppenneigung abgeschrägt, und zur Entwässerung seitlich gebohrt. 2. 1 Stück Fußplatte, 200/200/20 mm, gebohrt zur Verdübelung auf dem Fundament und unten an Pfosten angeschweißt. 3. 1 Stück Pfosten, QRO 80/80/5 mm, Länge ca. 1.800 mm, an Ober- und Unterseite in Treppenneigung abgeschrägt, mit unten angeschweißter Abschlussplatte 80/90/5 mm. Platte mit dem Pfosten bündig verschliffen und zur Entwässerung unterseitig gebohrt. Der Pfosten erhält außerdem seitliche Bohrungen zur Befestigung an der Treppenwange. 4. 1 Stück Abschlussprofil, Flachstahl 80/15 mm, Länge ca. 3.150 mm, und mit den Pfosten oberseitig verschweißt. Flachstahl mit dem Pfosten bündig verschliffen und zur Befestigung an den Befestigungslaschen gebohrt. Ausführung nach Plan HAB_A_A_GYM_DE_S_TR-A-06",
+      "quantity": "72",
+      "unit": "kg",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt"
+      ]
+    },
+    {
+      "position_no": "3.29",
+      "source_description_verbatim": "Geländerkonstruktion Treppe 06 _ Rückseite Geländerkonstruktion zur Aufnahme der Netzrahmen am Treppenlauf TYP B von Treppe 06, Rückseite. Konstruktion bestehend aus: 3. 2 Stück Pfosten 4. 1 Stück Abschlussprofil, Länge ca. 2.750 mm",
+      "quantity": "90",
+      "unit": "kg",
+      "material_spec": "S235",
+      "special_requirements": [
+        "gemäß Position 3..28"
+      ]
+    },
+    {
+      "position_no": "3.30",
+      "source_description_verbatim": "Geländerkonstruktion Treppe 07 _ Vorderseite Geländerkonstruktion zur Aufnahme der Netzrahmen am Treppenlauf TYP C von Treppe 07, Vorderseite. 4. 1 Stück Abschlussprofil, Länge ca. 3.500 mm Ausführung nach Plan HAB_A_A_GYM_DE_S_TR-A-07",
+      "quantity": "75",
+      "unit": "kg",
+      "material_spec": "S235",
+      "special_requirements": [
+        "gemäß Position 3..28"
+      ]
+    },
+    {
+      "position_no": "3.31",
+      "source_description_verbatim": "Geländerkonstruktion Treppe 07 _ Rückseite Geländerkonstruktion zur Aufnahme der Netzrahmen am Treppenlauf TYP C von Treppe 07, Rückseite. Konstruktion bestehend aus: 3. 3 Stück Pfosten 4. 1 Stück Abschlussprofil, Länge ca. 4.750 mm Ausführung nach Plan HAB_A_A_GYM_DE_S_TR-A-07",
+      "quantity": "130",
+      "unit": "kg",
+      "material_spec": "S235",
+      "special_requirements": [
+        "gemäß Position 3..28"
+      ]
+    },
+    {
+      "position_no": "3.32",
+      "source_description_verbatim": "Horizontale Riegel Seilnetzfüllungen _ 30/15 mm Horizontale Riegel aus Flachstahl 30/15 mm, nach den technischen Vorbemerkungen und den beigefügten Plänen liefern und für die Befestigung der Seilnetzfüllung Typ 2 und 10 auf Befestigungslaschen mit V4A Senkkopfschrauben, nach Wahl des AN, inkl. der erforderlichen Bohrungen und Senkungen montieren. Anzahl: 12 Stück Längen: 1.565-2.520 mm Materialgüte: S 235 Oberfläche: verzinkt Ausführung nach Plan HAB_A_A_GYM_DE_S_TR-A-05",
+      "quantity": "90",
+      "unit": "kg",
+      "material_spec": "S 235",
+      "special_requirements": [
+        "verzinkt"
+      ]
+    },
+    {
+      "position_no": "3.33",
+      "source_description_verbatim": "Stützen RRO 50/50/5 mm _ L=1.150 mm Stahlstütze RRO 50/50/5 mm, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und vor den Randträgern montieren. Länge: ca. 1.150 mm Anzahl: 3 Stück Materialgüte: S 235 Oberfläche: verzinkt Stützen aus Stahl bestehend aus: 1. 1 Stück Stütze, RRO 50/50/8 mm, Länge ca. 1.150 mm, an der Oberseite mittels Kopfplatte 50/50/5 mm verschlossen und zur Entwässerung seilich gebohrt. 2. 1 Stück Fußplatte, Stahlblech 100/100/10 mm, unten an Stahlrohr angeschweißt und gebohrt zur Befestigung auf Stahlträger. Ausführung nach Plan HAB_A_A_GYM_DE_S_TR-A-05",
+      "quantity": "30",
+      "unit": "kg",
+      "material_spec": "S 235",
+      "special_requirements": [
+        "verzinkt"
+      ]
+    },
+    {
+      "position_no": "3.34",
+      "source_description_verbatim": "Befestigungslaschen _ 40/80/15 mm Zulage zur Stahlkonstruktion für angeschweißte und mit verzinkte Befestigungslaschen, aus Flachstahl und zur Ver- schraubung gebohrt. Abmessung: 40/80/15 mm",
+      "quantity": "2",
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": [
+        "verzinkt"
+      ]
+    },
+    {
+      "position_no": "3.35",
+      "source_description_verbatim": "Befestigungslaschen _ 30/40/15 mm Abmessung: 30/40/15 mm",
+      "quantity": "24",
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": [
+        "gemäß Position 3..34"
+      ]
+    },
+    {
+      "position_no": "4",
+      "source_description_verbatim": "FLUCHTBALKONE_GITTERROSTE",
+      "quantity": "0",
+      "unit": "",
+      "material_spec": "",
+      "special_requirements": []
+    },
+    {
+      "position_no": "4.1",
+      "source_description_verbatim": "Podestbelag _ Gitterrost 1.320 x 1.770 mm Schweißpressrost, Trag- und Querstab rutschhemmend, als Belag und Abdeckung der Stahlkonstruktion der Fluchtbalkone. Schweißpressrost, auf den verschiedenen Stahlprofilen der Tragkonstruktion aufgelegt und mit Gitterrost-Klemmen gesichert. Abmessung: ca.1.320x1.770mm Maschenweite: ca.40x10mm Tragstab: ca.2x30mm Rutschhemmung: RG11 Schweißpressrost aus S 235, verzinkt, inkl. der notwendiger Verschraubung auf Baustelle liefern und montieren. Ausführung nach folgenden Plänen: HAB_A_A_GYM_UE_S-FB_A15 HAB_A_A_GYM_UE_S-FB_A16 HAB_A_A_GYM_UE_S-FB_A17",
+      "quantity": "414",
+      "unit": "St",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt",
+        "Maschenweite ca.40x10mm",
+        "Tragstab ca.2x30mm",
+        "Rutschhemmung RG11"
+      ]
+    },
+    {
+      "position_no": "4.2",
+      "source_description_verbatim": "Podestbelag _ Gitterrost 1.290 x 1.770 mm Abmessung: ca. 1.290 x 1.770 mm",
+      "quantity": "12",
+      "unit": "St",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt",
+        "gemäß Position 4..1"
+      ]
+    },
+    {
+      "position_no": "4.3",
+      "source_description_verbatim": "Podestbelag _ Gitterrost 1.220 x 1.770 mm Abmessung: ca. 1.220 x 1.770 mm",
+      "quantity": "6",
+      "unit": "St",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt",
+        "gemäß Position 4..1"
+      ]
+    },
+    {
+      "position_no": "4.4",
+      "source_description_verbatim": "Podestbelag _ Gitterrost 1.190 x 1.770 mm Abmessung: ca. 1.190 x 1.770 mm",
+      "quantity": "12",
+      "unit": "St",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt",
+        "gemäß Position 4..1"
+      ]
+    },
+    {
+      "position_no": "4.5",
+      "source_description_verbatim": "Podestbelag _ Gitterrost 670 x 1.770 mm Abmessung: ca. 670 x 1.770 mm",
+      "quantity": "6",
+      "unit": "St",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt",
+        "gemäß Position 4..1"
+      ]
+    },
+    {
+      "position_no": "4.6",
+      "source_description_verbatim": "Podestbelag _ Gitterrost 530 x 1.770 mm Abmessung: ca. 530 x 1.770 mm",
+      "quantity": "18",
+      "unit": "St",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt",
+        "gemäß Position 4..1"
+      ]
+    },
+    {
+      "position_no": "4.7",
+      "source_description_verbatim": "Podestbelag _ Gitterrost 1.020 x 1.710 mm Abmessung: ca. 1.020 x 1.710 mm",
+      "quantity": "24",
+      "unit": "St",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt",
+        "gemäß Position 4..1"
+      ]
+    },
+    {
+      "position_no": "4.8",
+      "source_description_verbatim": "Podestbelag _ Gitterrost 850 x 1.710 mm Abmessung: ca. 850 x 1.710 mm",
+      "quantity": "24",
+      "unit": "St",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt",
+        "gemäß Position 4..1"
+      ]
+    },
+    {
+      "position_no": "4.9",
+      "source_description_verbatim": "Podestbelag _ Gitterrost 230 x 1.540 mm Abmessung: ca. 230 x 1.540 mm",
+      "quantity": "16",
+      "unit": "St",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt",
+        "gemäß Position 4..1"
+      ]
+    },
+    {
+      "position_no": "4.10",
+      "source_description_verbatim": "Podestbelag _ Gitterrost 1.020 x 1.480 mm Abmessung: ca. 1.020 x 1.480 mm",
+      "quantity": "24",
+      "unit": "St",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt",
+        "gemäß Position 4..1"
+      ]
+    },
+    {
+      "position_no": "4.11",
+      "source_description_verbatim": "Podestbelag _ Gitterrost 1.430 x 1.470 mm Abmessung: ca. 1.430 x 1.470 mm",
+      "quantity": "12",
+      "unit": "St",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt",
+        "gemäß Position 4..1"
+      ]
+    },
+    {
+      "position_no": "4.12",
+      "source_description_verbatim": "Podestbelag _ Gitterrost 1.400 x 1.470 mm Abmessung: ca. 1.400 x 1.470 mm",
+      "quantity": "12",
+      "unit": "St",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt",
+        "gemäß Position 4..1"
+      ]
+    },
+    {
+      "position_no": "4.13",
+      "source_description_verbatim": "Podestbelag _ Gitterrost 1.320 x 1.470 mm Abmessung: ca. 1.320 x 1.470 mm",
+      "quantity": "60",
+      "unit": "St",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt",
+        "gemäß Position 4..1"
+      ]
+    },
+    {
+      "position_no": "4.14",
+      "source_description_verbatim": "Podestbelag _ Gitterrost 860 x 1.470 mm Abmessung: ca. 860 x 1.470 mm",
+      "quantity": "12",
+      "unit": "St",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt",
+        "gemäß Position 4..1"
+      ]
+    },
+    {
+      "position_no": "4.15",
+      "source_description_verbatim": "Podestbelag _ Gitterrost 1.710 x 500 mm Abmessung: ca. 1.710 x 500 mm",
+      "quantity": "12",
+      "unit": "St",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt",
+        "gemäß Position 4..1"
+      ]
+    },
+    {
+      "position_no": "4.16",
+      "source_description_verbatim": "Podestbelag _ Gitterrost 1.390 x 290 mm Abmessung: ca. 1.390 x 290 mm",
+      "quantity": "16",
+      "unit": "St",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt",
+        "gemäß Position 4..1"
+      ]
+    },
+    {
+      "position_no": "4.17",
+      "source_description_verbatim": "Podestbelag _ Gitterrost 2.200 x 250 mm Abmessung: ca. 2.200 x 250 mm",
+      "quantity": "48",
+      "unit": "St",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt",
+        "gemäß Position 4..1"
+      ]
+    },
+    {
+      "position_no": "4.18",
+      "source_description_verbatim": "Treppenpodestbelag _ Gitterrost 1.340 x 930 mm Schweißpressrost, Trag- und Querstab rutschhemmend, als Podestbelag der Stahltreppen. Schweißpressrost, auf den verschiedenen Stahlprofilen der Tragkonstruktion aufgelegt und mit Gitterrost-Klemmen gesichert. Abmessung: ca.1.340x930mm Maschenweite: ca.40x10mm Tragstab: ca.2x40mm Rutschhemmung: RG11 Schweißpressrost aus S 235, verzinkt, inkl. der notwendiger Verschraubung auf Baustelle liefern und montieren.",
+      "quantity": "5",
+      "unit": "St",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt",
+        "Maschenweite ca.40x10mm",
+        "Tragstab ca.2x40mm",
+        "Rutschhemmung RG11"
+      ]
+    },
+    {
+      "position_no": "4.19",
+      "source_description_verbatim": "Treppenpodestbelag _ Gitterrost 1.340 x 1.480 mm Abmessung: ca. 1.340 x 1.480 mm",
+      "quantity": "1",
+      "unit": "St",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt",
+        "gemäß Position 4..18"
+      ]
+    },
+    {
+      "position_no": "4.20",
+      "source_description_verbatim": "Treppenpodestbelag _ Gitterrost 1.340 x 1.520 mm Abmessung: ca. 1.340 x 1.520 mm",
+      "quantity": "2",
+      "unit": "St",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt",
+        "gemäß Position 4..18"
+      ]
+    },
+    {
+      "position_no": "4.21",
+      "source_description_verbatim": "Treppenpodestbelag _ Gitterrost 1.340 x 1.570 mm Abmessung: ca. 1.340 x 1.570 mm",
+      "quantity": "1",
+      "unit": "St",
+      "material_spec": "S235",
+      "special_requirements": [
+        "verzinkt",
+        "gemäß Position 4..18"
+      ]
+    },
+    {
+      "position_no": "4.22",
+      "source_description_verbatim": "Gitterroststufen _ B= 1.100 mm Gitterroststufen mit Stahlwangen seitlich verschraubt. Stufen als Gitterrost-Treppenstufen aus Stahl im Vollbad feuerverzinkt mit Sicherheitsantrittskante und vorgebohrten Seitenplatten entsprechend DIN 2453, Trag- und Querstab rutschhemmend. Abmessung: 1.340x290mm Maschenweite: 40x40mm Einzukalkulieren sind bei dieser Position außerdem die erforderlichen Bohrungen in den Treppenwangen und die Befestigungsmittel mit Senkkopfschrauben in V2A nach Wahl des AN.",
+      "quantity": "228",
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": [
+        "feuerverzinkt",
+        "DIN 2453",
+        "Maschenweite 40x40mm",
+        "Sicherheitsantrittskante",
+        "Senkkopfschrauben V2A"
+      ]
+    },
+    {
+      "position_no": "4.23",
+      "source_description_verbatim": "Ausschnitte Gitterroste _ 55 x 25 mm Herstellen von Ausschnitten in den Ecken der Gitterroststufen und in den Gitterrosten der Podestbeläge für die Durchführung der Geländerstäbe. Ausschnittgröße: 55 x 25 mm",
+      "quantity": "165",
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": []
+    },
+    {
+      "position_no": "4.24",
+      "source_description_verbatim": "Ausschnitte Gitterroste _ 65 x 65 mm für die Türrahmen der Zugangssperren Abmessung: 65 x 65 mm",
+      "quantity": "10",
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": [
+        "gemäß Position 4..23"
+      ]
+    },
+    {
+      "position_no": "4.25",
+      "source_description_verbatim": "Auflagekonsolen _ Gitterroste Auflagerkonsolen für die schmalen Gitterroste an Türöffnungen, als verzinkter Winkel mit Steifen, aus Stahlblechen 250/80/10 mm + 140/80/10 mm, miteinander verschweißt und für Verschraubung entsprechend gebohrt. Anzahl: ca.204St. Einzukalkulieren ist ist die Verschraubung mittels Edelstahl- schrauben und die Bohrungen in den Randträgern (UPE 140).",
+      "quantity": "612",
+      "unit": "kg",
+      "material_spec": "",
+      "special_requirements": [
+        "verzinkt",
+        "Edelstahlschrauben"
+      ]
+    },
+    {
+      "position_no": "5.1",
+      "source_description_verbatim": "Glattblechband _ H= 380 mm Glattblechfassade als Fassadenband aus verzinktem Stahlblech ohne Abkantungen auf nachfolgend beschriebenen Unter-konstruktionen. Blechstärke: ca.3mm Höhe Blechband: 380mm Aufteilung der Bänder und Plattenstöße jeweils an den Kragträgern bzw. nach den technischen Erfordernissen. Befestigung mit V4A Senkkopfschrauben mit der zur jeweiligen Unterkonstruktion und für diesem Anwendungsfall zugelassenen Ausführung, nach Wahl des AN Ausführung gemäß den Plänen HAB_A_A_GYM_DE_FA-A01 HAB_A_A_GYM_DE_FA-A02",
+      "quantity": "495",
+      "unit": "m",
+      "material_spec": "verzinktes Stahlblech ca. 3 mm",
+      "special_requirements": [
+        "Befestigung mit V4A Senkkopfschrauben",
+        "nach Plänen HAB_A_A_GYM_DE_FA-A01 und HAB_A_A_GYM_DE_FA-A02"
+      ]
+    },
+    {
+      "position_no": "5.2",
+      "source_description_verbatim": "Glattblechband _ H= 520 mm Höhe Blechband: 520 mm",
+      "quantity": "248",
+      "unit": "m",
+      "material_spec": "",
+      "special_requirements": [
+        "gemäß Position 5..1"
+      ]
+    },
+    {
+      "position_no": "5.3",
+      "source_description_verbatim": "Zulage Ausklinkung Stahlträger_ HEB 340 Zulage zu den Glattblechbändern beider Blechhöhen für das genaue Ausschneiden und Anarbeiten der Bleche an die Kragträger mit Ausbildung eines Blechstoßes. Trägerprofil: HEB 340",
+      "quantity": "104",
+      "unit": "St",
+      "material_spec": "HEB 340",
+      "special_requirements": []
+    },
+    {
+      "position_no": "5.4",
+      "source_description_verbatim": "Zulage Ausklinkung Stahlträger_ IPE 200 Trägerprofil: IPE 200",
+      "quantity": "160",
+      "unit": "St",
+      "material_spec": "IPE 200",
+      "special_requirements": [
+        "gemäß Position 5..3"
+      ]
+    },
+    {
+      "position_no": "5.5",
+      "source_description_verbatim": "Zulage Ausklinkung Stahlträger_ IPE 140 Trägerprofil: IPE 140",
+      "quantity": "12",
+      "unit": "St",
+      "material_spec": "IPE 140",
+      "special_requirements": [
+        "gemäß Position 5..3"
+      ]
+    },
+    {
+      "position_no": "5.6",
+      "source_description_verbatim": "Zulage Ausklinkung Stahlträger_ UPE 140 Trägerprofil: UPE 140",
+      "quantity": "12",
+      "unit": "St",
+      "material_spec": "UPE 140",
+      "special_requirements": [
+        "gemäß Position 5..3"
+      ]
+    },
+    {
+      "position_no": "5.7",
+      "source_description_verbatim": "Zulage Eckausbildung _ Außenecke Zulage zu den Glattblechbändern beider Blechhöhen für die Ausbildung einer Außenecke als verschweißte Ecke.",
+      "quantity": "24",
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": [
+        "verschweißte Ecke"
+      ]
+    },
+    {
+      "position_no": "5.8",
+      "source_description_verbatim": "Zulage Eckausbildung _ Innenecke Zulage zu den Glattblechbändern beider Blechhöhen für die Ausbildung einer Innenecke als verschweißte Ecke.",
+      "quantity": "12",
+      "unit": "St",
+      "material_spec": "",
+      "special_requirements": [
+        "verschweißte Ecke"
+      ]
+    },
+    {
+      "position_no": "5.9",
+      "source_description_verbatim": "Unterkonstruktion Holzrahmenwände _ H= 400 mm Unterkonstruktion im 1. und 2. OG auf den bauseitigen Holzrahmenwänden. Der Abstand zwischen Holzrahmenwand und Vorderkante Blechverkleidung beträgt ca. 72mm. Die Befestigung der UK ist ausschließlich an den Ständern und Riegeln der Wände möglich. Unterkonstruktion nach Wahl des AN, horizontal oder vertikal, jedoch muss der Lüftungsquerschnitt für hinterlüftete Fassaden erhalten bleiben. Tiefe Unterkonstruktion: ca.70mm Höhe Unterkonstruktion: ca.400mm Herstellen, liefern und montieren inkl. passgenauem einfügen zwischen die Holzrahmenwände. Siehe hierzu Fassadenschnitt HAB_A_A_GYM_DE_FA-A01",
+      "quantity": "395",
+      "unit": "m",
+      "material_spec": "",
+      "special_requirements": [
+        "Befestigung nur an Ständern und Riegeln",
+        "Lüftungsquerschnitt erhalten",
+        "horizontal oder vertikal",
+        "nach Plan HAB_A_A_GYM_DE_FA-A01"
+      ]
+    },
+    {
+      "position_no": "5.10",
+      "source_description_verbatim": "Unterkonstruktion Stahlbetonwände _ H= 400 mm Unterkonstruktion im 1. und 2. OG auf der bauseitigen Unterkonstruktion der Holzfassade, bestehend aus vertikalen Holzlatten 20/50 mm auf einem Aluminiumwinkel befestigt, im Abstand von ca. 62,5 cm. Der Abstand zwischen diesen Latten und Vorderkante Blechverkleidung beträgt ca. 52mm. Unterkonstruktion nach Wahl des AN, horizontal an den senkrechten Latten befestigt. Tiefe Unterkonstruktion: ca.49mm Höhe Unterkonstruktion: ca.400mm Herstellen, liefern und montieren inkl. passgenauem einfügen zwischen die schon montierte Holzfassade. Siehe hierzu Fassadenschnitt HAB_A_A_GYM_DE_FA-A02",
+      "quantity": "100",
+      "unit": "m",
+      "material_spec": "",
+      "special_requirements": [
+        "horizontal befestigt",
+        "nach Plan HAB_A_A_GYM_DE_FA-A02"
+      ]
+    },
+    {
+      "position_no": "5.11",
+      "source_description_verbatim": "Unterkonstruktion Stahlbetonwände _ H= 540 mm Höhe Unterkonstruktion: 540 mm",
+      "quantity": "50",
+      "unit": "m",
+      "material_spec": "",
+      "special_requirements": [
+        "gemäß Position 5..10"
+      ]
+    },
+    {
+      "position_no": "5.12",
+      "source_description_verbatim": "Unterkonstruktion Holzrahmen / Betonwände _ H= 540 mm Unterkonstruktion im EG sowohl auf auf den bauseitigen Holzrahmenwänden als auch Unterhalb im Bereich der Deckenstirn. Unterkonstruktion auf Holzrahmenwänden analog Pos. 05.009. Unterkonstruktion nach Wahl des AN auf der Deckenstirn, der Abstand zwischen Beton und Vorderkante Blechverkleidung beträgt ca. 370 mm. Tiefe Unterkonstruktion: ca. 70 - 367 mm Höhe UK Holzrahmenwand: ca. 180 mm Höhe UK Deckenstirn: ca. 360 mm Herstellen, liefern und montieren inkl. passgenauem Einfügen zwischen die Holzrahmenwand und Brandsperre. Siehe hierzu Fassadenschnitt HAB_A_A_GYM_DE_FA-A01",
+      "quantity": "198",
+      "unit": "m",
+      "material_spec": "",
+      "special_requirements": [
+        "analog Pos. 05.009 auf Holzrahmen",
+        "nach Plan HAB_A_A_GYM_DE_FA-A01"
+      ]
+    },
+    {
+      "position_no": "5.13",
+      "source_description_verbatim": "Dämmung MW _ D= 300 mm Mineralwolleplatten-Wärmedämmung hinter der Glattblech- verkleidung, einseitig mit schwarzem Glasvlies kaschiert, zwischen den Brandsperren und der Unterseite der Holzrahmenwände auf die Stirnseite der Stahlbetondecke aufbringen. Die Dämmung mittels Dämmstoffhalter mechanisch zu sichern und im Ansschluss an die Brandsperre abzuschrägen. Untergrund: Außenwände aus Beton Wärmedämmung: MW Anwendungstyp: WAB Brandverhalten: A1 nach DIN EN 13501, λBW ≤ 0,035 W/mK Dämmdicke: 300 mm, 2-lagig Höhe: ca. 360 mm Herstellen, liefern und montieren inkl. passgenauem Zuschnitt der Dämmung an die eigenen Unterkonstruktion. Siehe hierzu Fassadenschnitt HAB_A_A_GYM_DE_FA-A01",
+      "quantity": "198",
+      "unit": "m",
+      "material_spec": "MW, WAB, A1 nach DIN EN 13501, λBW ≤ 0,035 W/mK, 300 mm 2-lagig",
+      "special_requirements": [
+        "einseitig mit schwarzem Glasvlies kaschiert",
+        "mechanisch gesichert",
+        "Produkt- und Herstellereintrag erforderlich",
+        "nach Plan HAB_A_A_GYM_DE_FA-A01"
+      ]
+    },
+    {
+      "position_no": "5.14",
+      "source_description_verbatim": "Zulage Dämmung anarbeiten _ HEB 340 Zulage zu den Dämmstoffstreifen aus Pos. 05.013 für das Anarbeiten und Ausschneiden an die Kragträger HEB 350.",
+      "quantity": "84",
+      "unit": "St",
+      "material_spec": "HEB 340",
+      "special_requirements": []
+    },
+    {
+      "position_no": "6.1",
+      "source_description_verbatim": "Stahlkonstruktion _ Treppenwange A Treppenwange aus Stahlblechen und UPN 400, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern auf Fundament und an Stahlkonstruktion montieren.",
+      "quantity": "2880",
+      "unit": "kg",
+      "material_spec": "S235, verzinkt",
+      "special_requirements": [
+        "Anzahl: 2 Stück",
+        "1 Stück UPN 400, Länge ca. 9.360 mm, aus 3 Teilstücken 2-fach auf Gehrung verschweißt, beidseitig abgeschrägt und gebohrt für Aussteifungsriegel, seitliche Befestigung und Geländerkonstruktion",
+        "1 Stück Seitenblech, Stärke 15 mm, Fläche ca. 5,53 m², in Form des Treppenverlaufs, beidseitig abgeschrägt, die Schnittkanten glatt nachgearbeitet, mit dem UPN 400 verschweißt und gebohrt für die seitliche Befestigung, die Geländerkonstruktion und alle Gitterroststufen inkl. Senkung",
+        "1 Stück Kopfplatte 285/460/15 mm, an die Stirnseite des UPN 400 geschweißt und gebohrt für die Verschraubung an der Anschlussplatte des Stahlbaus der Fluchtbalkone",
+        "1 Stück Hohlkasten, aus je 2 Stück Stahlblechen, ca. 900/170/15 mm und ca. 95/170/15 mm geschweißt und bündig mit UPN 400 und das Seitenblech verschweißt",
+        "1 Stück Fußplatte 900/325/15 mm, an die Unterseite des Hohlkastens geschweißt und gebohrt für die Befestigung auf dem Fundament",
+        "Ausführung nach den Plänen HAB_A_A_GYM_DE_S_TR-A-05, HAB_A_A_GYM_DE_S_TR-A-06, HAB_A_A_GYM_DE_S_TR-A-07, HAB_A_A_GYM_DE_S_TR-A-08 und den Statik Details D02.1 + D02.3 + D02.4"
+      ]
+    },
+    {
+      "position_no": "6.2",
+      "source_description_verbatim": "Stahlkonstruktion _ Treppenwange B 1. 1 Stück UPN 400, Länge ca. 11.040 mm 2. 1 Stück Seitenblech, Fläche ca. 6,51 m²",
+      "quantity": "3360",
+      "unit": "kg",
+      "material_spec": "",
+      "special_requirements": [
+        "gemäß Position 6..1"
+      ]
+    },
+    {
+      "position_no": "6.3",
+      "source_description_verbatim": "Stahlkonstruktion _ Treppenwange C 1. 1 Stück UPN 400, Länge ca. 11.380 mm 2. 1 Stück Seitenblech, Fläche ca. 6,69 m²",
+      "quantity": "3460",
+      "unit": "kg",
+      "material_spec": "",
+      "special_requirements": [
+        "gemäß Position 6..1"
+      ]
+    },
+    {
+      "position_no": "6.4",
+      "source_description_verbatim": "Stahlkonstruktion _ Treppenwange D 1. 1 Stück UPN 400, Länge ca. 8.310 mm 2. 1 Stück Seitenblech, Fläche ca. 4,88 m²",
+      "quantity": "2570",
+      "unit": "kg",
+      "material_spec": "",
+      "special_requirements": [
+        "gemäß Position 6..1"
+      ]
+    },
+    {
+      "position_no": "6.5",
+      "source_description_verbatim": "Stahlkonstruktion _ Treppenwange E Treppenwange aus Stahlblechen und UPN 400, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern und an Stahlkonstruktion montieren.",
+      "quantity": "10880",
+      "unit": "kg",
+      "material_spec": "S235, verzinkt",
+      "special_requirements": [
+        "Anzahl: 8 Stück",
+        "1 Stück UPN 400, Länge ca. 8.720 mm, aus 3 Teilstücken 2-fach auf Gehrung verschweißt, beidseitig abgeschrägt und gebohrt für Aussteifungsriegel und seitliche Befestigung",
+        "1 Stück Seitenblech, Stärke 15 mm, Fläche ca. 5,70 m², in Form des Treppenverlaufs, beidseitig abgeschrägt, die Schnittkanten glatt nachgearbeitet, mit dem UPN 400 verschweißt und gebohrt für die seitliche Befestigung und alle Gitterroststufen inkl. Senkung",
+        "1 Stück Kopfplatte 285/460/15 mm, an die Stirnseite des UPN 400 geschweißt und gebohrt für die Verschraubung an der Anschlussplatte des Stahlbaus der Fluchtbalkone",
+        "1 Stück Fußplatte 285/535/15 mm, an die Stirnseite des UPN 400 geschweißt und gebohrt für die Verschraubung am Stahlträger des Stahlbaus der Fluchtbalkone",
+        "1 Stück Stirnplatte 125/130/15 mm, an die Vorderseite des Hohlkastens geschweißt",
+        "Ausführung nach den Plänen HAB_A_A_GYM_DE_S_TR-A-05, HAB_A_A_GYM_DE_S_TR-A-06, HAB_A_A_GYM_DE_S_TR-A-07, HAB_A_A_GYM_DE_S_TR-A-08 und den Statik Details D02.3 + D02.4 + D02.5"
+      ]
+    },
+    {
+      "position_no": "6.6",
+      "source_description_verbatim": "Stahlkonstruktion _ Treppenwange F Anzahl: 2 Stück 1. 1 Stück UPN 400, Länge ca. 8.460 mm 2. 1 Stück Seitenblech, Stärke 15 mm, Fläche ca. 5,0 m² 4. 1 Stück Fußplatte 285/840/15 mm 5. entfällt",
+      "quantity": "2530",
+      "unit": "kg",
+      "material_spec": "",
+      "special_requirements": [
+        "gemäß Position 6..5"
+      ]
+    },
+    {
+      "position_no": "6.7",
+      "source_description_verbatim": "Aussteifungsriegel _ QRO 40/3,2 mm Aussteifungsriegel QRO 40/3,2 mm, nach den statischen Unterlagen, den technischen Vorbemerkungen und den beigefügten Plänen liefern montieren.",
+      "quantity": "90",
+      "unit": "kg",
+      "material_spec": "S235, verzinkt",
+      "special_requirements": [
+        "Anzahl: 18 Stück",
+        "1. 1 Stück QRO 40/3,2 mm, Länge ca. 1.100 mm, mit nachfolgenden Platten verschweißt und mit unterseitiger Entwässerungsbohrung",
+        "2. 2 Stück Stirnplatten, 140/60/10 mm, gebohrt für die Verschraubung an der Treppenwange inkl. der Bohrungen in den Wangen",
+        "Ausführung nach Statik Detail seitlicher Anschluss D02.3"
+      ]
+    },
+    {
+      "position_no": "6.8",
+      "source_description_verbatim": "Zulage Durchtrittschutz _ B= 120/10 mm Zulage zu den Treppenwangen für das seitliche Anschweißen von Flachstählen in Teilstücken als Durchtrittschutz, inkl. der erforderlichen Gehrungen für die Anpassung and den Verlauf des Seitenblechs. Länge Teilstücke: 300-5.000 mm Abmessung: 120 x 10 mm",
+      "quantity": "750",
+      "unit": "kg",
+      "material_spec": "",
+      "special_requirements": [
+        "gemäß Position 6..8"
+      ]
+    },
+    {
+      "position_no": "6.9",
+      "source_description_verbatim": "Zulage Durchtrittschutz _ B= 50/10 mm Länge Teilstücke: 2.000 - 4.400 mm Abmessung: 50 x 10 mm",
+      "quantity": "30",
+      "unit": "kg",
+      "material_spec": "",
+      "special_requirements": [
+        "gemäß Position 6..8"
+      ]
+    }
+  ],
+  "missing_information": [
+    "Keine Preisangaben im LV enthalten",
+    "Umsatzsteuersatz nicht angegeben auf Summenzusammenstellung",
+    "Keine Ausführungspläne im Dokument sichtbar (nur referenziert)",
+    "Keine statischen Unterlagen im Dokument enthalten (nur referenziert)",
+    "Materialgüte bei einigen Positionen nicht eindeutig spezifiziert",
+    "Oberflächenbehandlung teilweise unklar (verzinkt vs. Feuerverzinkung)"
+  ],
+  "warnings": [
+    "Dokument enthält nur Leistungsverzeichnis-Auszug (Seiten 52-71 von 71)",
+    "Anfangsseiten (1-51) fehlen - möglicherweise wichtige Vorbemerkungen, technische Spezifikationen und allgemeine Vertragsbedingungen nicht erfasst",
+    "Referenzierte Pläne und Statik-Details müssen separat beschafft werden",
+    "Alternative Produktangebote erfordern umfangreiche Nachweisführung und Freigabeprozedur",
+    "Stundenlohnarbeiten nur nach schriftlicher Anordnung",
+    "Separate Anfahrt für Gewindestangen-Einbau vor Fassadenbau erforderlich (Position 7.29)",
+    "Mehrere Positionen mit Bietereintrag für Produkt/Hersteller - Auswahl beeinflusst ggf. Statik und Zulassung"
+  ]
+}

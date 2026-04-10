@@ -1,0 +1,161 @@
+model_name: NormalizedPosition
+
+fields:
+  work_category:
+    type: enum
+    description: Dominant scope of work
+    values:
+      - material
+      - workshop
+      - installation
+      - engineering
+      - documentation
+      - logistics
+      - other
+
+  material_category:
+    type: enum
+    description: Main material family
+    values:
+      - standard_steel
+      - s355
+      - stainless_v2a
+      - stainless_v4a
+      - aluminium
+      - composite_panel
+      - other
+
+  surface_treatment:
+    type: enum
+    description: Simplified surface treatment classification
+    values:
+      - none
+      - painted
+      - powder_coated
+      - galvanized
+      - fire_protection
+      - plastic_coated
+      - mixed
+
+  position_type:
+    type: enum
+    description: Whether the position is a base item or an add-on / surcharge / option
+    values:
+      - base
+      - surcharge
+      - alternative
+      - optional
+      - allowance
+      - other
+
+  execution_scope:
+    type: enum
+    description: Dominant execution scope
+    values:
+      - material_only
+      - fabrication_only
+      - installation_only
+      - fabrication_and_installation
+      - engineering_only
+      - documentation_only
+      - logistics_only
+      - mixed
+
+  fabrication_complexity:
+    type: enum
+    description: Workshop / fabrication difficulty
+    values:
+      - low
+      - medium
+      - high
+
+  installation_complexity:
+    type: enum
+    description: Installation / erection difficulty
+    values:
+      - low
+      - medium
+      - high
+
+  base_position_reference_confidence:
+    type: enum
+    description: Confidence of detected dependency to base/reference position
+    values:
+      - low
+      - medium
+      - high
+
+  coating_type:
+    type: enum
+    description: Detailed coating/coating-family classification
+    values:
+      - none
+      - paint
+      - galvanized
+      - powder_coated
+      - plastic_coated
+      - fire_protection
+      - mixed
+      - other
+
+  height_class:
+    type: enum
+    description: Simplified installation height/access classification
+    values:
+      - low
+      - medium
+      - high
+
+  confidence:
+    type: enum
+    description: Overall normalization confidence
+    values:
+      - low
+      - medium
+      - high
+
+  detected_operations:
+    type: list_enum
+    description: Explicitly detected operations
+    values:
+      - cutting
+      - drilling
+      - welding
+      - fabrication
+      - galvanizing
+      - coating
+      - transport
+      - lifting
+      - installation
+      - planning
+      - documentation
+
+required_output_keys:
+  - work_category
+  - material_category
+  - surface_treatment
+  - position_type
+  - execution_scope
+  - fabrication_complexity
+  - installation_complexity
+  - requires_engineering
+  - requires_documentation
+  - requires_transport
+  - depends_on_positions
+  - reference_position_no
+  - base_position_reference_confidence
+  - coating_type
+  - coating_spec
+  - material_system
+  - is_prefabricated_product
+  - engineering_dependency
+  - documentation_dependency
+  - fire_class
+  - corrosion_class
+  - height_class
+  - detected_operations
+  - missing_information
+  - assumptions
+  - risk_flags
+  - confidence
+  
