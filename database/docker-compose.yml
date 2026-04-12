@@ -1,0 +1,17 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: tndr22_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: tndr22_db
+      POSTGRES_USER: tndr22_user
+      POSTGRES_PASSWORD: tndr22_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init:/docker-entrypoint-initdb.d
+
+volumes:
+  postgres_data:
