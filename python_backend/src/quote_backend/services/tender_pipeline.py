@@ -1,5 +1,8 @@
 import json
+from decimal import Decimal
 from pathlib import Path
+from typing import Any
+
 from ..services.logging_service import get_logger
 from .position_normalization import PositionNormalizer
 
@@ -14,11 +17,27 @@ from ..schemas import (
     NormalizationResult,
 )
 
+from quote_backend.db.session import SessionLocal
+from quote_backend.services.pricing import calculate_line_item
+from quote_backend.services.quote_persistence import (
+    create_quote_project,
+    create_quote_run,
+    save_line_items,
+    finalize_quote_run,
+)
+from quote_backend.services.category_mapper import derive_rate_category
+
 logger = get_logger(__name__)
 
 
 class TenderPipeline:
-    def __init__(self, llm, extraction_prompt: str, normalization_prompt: str, pricing_prompt: str):
+    def __init__(
+        self,
+        llm,
+        extraction_prompt: str,
+        normalization_prompt: str,
+        pricing_prompt: str,
+    ):
         self.llm = llm
         self.extraction_prompt = extraction_prompt
         self.normalization_prompt = normalization_prompt
@@ -31,13 +50,13 @@ class TenderPipeline:
         except ValueError:
             return (1, value)
 
-    def _write_pipeline_debug_json(self, name: str, data: dict) -> None:
+    def _write_pipeline_debug_json(self, name: str, data: Any) -> None:
         debug_dir = Path("debug_pipeline")
         debug_dir.mkdir(exist_ok=True)
 
         from time import strftime
-        ts = strftime("%Y%m%d%H%M%S")
 
+        ts = strftime("%Y%m%d%H%M%S")
         path = debug_dir / f"{ts}_{name}.json"
         path.write_text(
             json.dumps(data, ensure_ascii=False, indent=2, default=str),
@@ -148,7 +167,9 @@ class TenderPipeline:
 
             merged_project_summary["main_work_items"] = list(dict.fromkeys(merged_project_summary["main_work_items"]))
             merged_project_summary["surface_treatment"] = list(dict.fromkeys(merged_project_summary["surface_treatment"]))
-            merged_project_summary["special_requirements"] = list(dict.fromkeys(merged_project_summary["special_requirements"]))
+            merged_project_summary["special_requirements"] = list(
+                dict.fromkeys(merged_project_summary["special_requirements"])
+            )
 
             all_missing_information = list(dict.fromkeys(all_missing_information))
             all_warnings = list(dict.fromkeys(all_warnings))
@@ -207,14 +228,124 @@ class TenderPipeline:
         return normalized
 
     async def run_pricing(self, normalized: NormalizationResult) -> PricingResult:
-        logger.debug("Start: Pricing step (dummy)")
-        priced = PricingResult(
-            positions=[],
-            totals=PricingTotals(),
-            warnings=["Pricing step is temporarily disabled."],
-        )
-        logger.debug("End: Pricing step")
-        return priced
+        logger.debug("Start: Pricing step")
+
+        db = SessionLocal()
+
+        try:
+            user_id = None
+            company_id = None
+
+            project = create_quote_project(
+                db,
+                user_id=user_id,
+                company_id=company_id,
+                name=normalized.project_summary.project_name or "Auto project",
+                filename="uploaded.pdf",
+            )
+
+            run = create_quote_run(
+                db,
+                project_id=project.id,
+                llm_model="unknown",
+                prompt_version="v1",
+            )
+
+            priced_positions = []
+
+            for pos in normalized.normalized_positions:
+                item = {
+                    "position_id": pos.position_no,
+                    "description": pos.source_description_verbatim,
+                    "category": derive_rate_category(pos),
+                    "unit": pos.unit,
+                    "quantity": pos.quantity,
+                    "work_category": pos.work_category,
+                    "material_category": pos.material_category,
+                }
+
+                result = calculate_line_item(
+                    db,
+                    user_id=user_id,
+                    company_id=company_id,
+                    item=item,
+                )
+
+                logger.debug(
+                    f"Pricing item position={pos.position_no} "
+                    f"rate_category={item['category']} "
+                    f"line_total={result.line_totals.line_total_eur}"
+                )
+                priced_positions.append(result)
+
+            save_line_items(db, run.id, priced_positions)
+
+            material_total = sum(
+                (p.line_totals.material_total_eur for p in priced_positions),
+                Decimal("0"),
+            )
+            workshop_total = sum(
+                (p.line_totals.workshop_total_eur for p in priced_positions),
+                Decimal("0"),
+            )
+            installation_total = sum(
+                (p.line_totals.installation_total_eur for p in priced_positions),
+                Decimal("0"),
+            )
+            other_total = sum(
+                (p.line_totals.other_total_eur for p in priced_positions),
+                Decimal("0"),
+            )
+
+            net_total = (
+                material_total
+                + workshop_total
+                + installation_total
+                + other_total
+            )
+
+            finalize_quote_run(db, run, net_total)
+
+            vat_percent = Decimal("19")
+            vat_eur = net_total * vat_percent / Decimal("100")
+            gross_total = net_total + vat_eur
+
+            pricing_warnings = []
+            for priced in priced_positions:
+                pricing_warnings.extend(priced.risk_flags)
+
+            pricing_warnings = list(dict.fromkeys(pricing_warnings))
+
+            totals = PricingTotals(
+                material_total_eur=material_total,
+                workshop_total_eur=workshop_total,
+                installation_total_eur=installation_total,
+                other_total_eur=other_total,
+                net_total_eur=net_total,
+                vat_percent=vat_percent,
+                vat_eur=vat_eur,
+                gross_total_eur=gross_total,
+            )
+
+            pricing_result = PricingResult(
+                positions=priced_positions,
+                totals=totals,
+                warnings=pricing_warnings,
+            )
+
+            self._write_pipeline_debug_json(
+                "pricing_result",
+                pricing_result.model_dump(mode="json"),
+            )
+
+            logger.info(
+                f"Pricing completed. Net total: {net_total}, "
+                f"warnings: {len(pricing_warnings)}"
+            )
+            return pricing_result
+
+        finally:
+            db.close()
 
     async def run(self, pdf_paths: list[str]) -> TenderPipelineResult:
         extracted = await self.run_extraction(pdf_paths)
