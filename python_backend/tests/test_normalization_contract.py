@@ -1,5 +1,5 @@
-from ..src.quote_backend.services.position_normalization.contract_loader import get_enum_values
-from ..src.quote_backend.services.position_normalization.prompt_builder import build_normalization_prompt
+from quote_backend.services.normalization.contract_loader import get_enum_values
+from quote_backend.services.normalization.prompt_builder import build_normalization_prompt
 
 def test_contract_has_work_category():
     values = get_enum_values("work_category")

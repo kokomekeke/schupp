@@ -20,6 +20,11 @@ Debug mode:
 PYTHONPATH=src uvicorn quote_backend.api:app --reload --log-level debug
 ~~~
 
+**Van egy futtató bash script is ez ugyanzt futtatja mint az előző kódok a jövőben majd ezt fogom bővíteni**  
+~~~bash
+./start_backend.sh
+~~~
+
 ## elérés
 > http://127.0.0.1:8000/docs
 

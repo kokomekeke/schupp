@@ -41,6 +41,7 @@ class Settings:
     LOG_DIR: str = os.getenv("LOG_DIR", "logs")
     LOG_FILENAME: str = os.getenv("LOG_FILENAME", "app.log")
 
+    DATABASE_URL: str = os.getenv("DATABASE_URL", "postgresql+psycopg://tndr22_user:tndr22_password@localhost:5432/tndr22_db")
 
 @lru_cache
 def get_settings() -> Settings:
