@@ -24,6 +24,12 @@ const routes = [
     component: () => import('../views/DashboardView.vue'),
     meta: { requiresAuth: true },
   },
+  {
+    path: '/result',
+    name: 'Result',
+    component: () => import('../views/ResultView.vue'),
+    meta: { requiresAuth: true },
+  },
 ]
 
 const router = createRouter({
@@ -31,24 +37,20 @@ const router = createRouter({
   routes,
 })
 
-// Navigációs őr
-router.beforeEach(async (to, from, next) => {
+router.beforeEach(async (to, from) => {
   const auth = useAuthStore()
 
-  // Ha még nem töltöttük be a felhasználót, próbáljuk meg
   if (auth.user === null && to.meta.requiresAuth) {
     await auth.fetchMe()
   }
 
   if (to.meta.requiresAuth && !auth.isLoggedIn) {
-    return next({ name: 'Login' })
+    return { name: 'Login' }
   }
 
   if (to.meta.guest && auth.isLoggedIn) {
-    return next({ name: 'Dashboard' })
+    return { name: 'Dashboard' }
   }
-
-  next()
 })
 
 export default router

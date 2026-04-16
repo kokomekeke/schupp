@@ -2,7 +2,7 @@ from sqlalchemy import Column, String, Numeric, DateTime
 from sqlalchemy.dialects.postgresql import UUID
 from sqlalchemy.sql import func
 
-from quote_backend.db.models.base import Base
+from .base import Base
 
 
 class MarketRate(Base):

@@ -2,7 +2,7 @@ from uuid import uuid4
 
 from sqlalchemy.orm import Session
 
-from quote_backend.db.models import (
+from ..db.models import (
     QuoteProject,
     QuoteRun,
     QuoteLineItem,

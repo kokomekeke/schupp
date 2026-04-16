@@ -17,15 +17,15 @@ from ..schemas import (
     NormalizationResult,
 )
 
-from quote_backend.db.session import SessionLocal
-from quote_backend.services.pricing import calculate_line_item
-from quote_backend.services.quote_persistence import (
+from ..db.session import SessionLocal
+from ..services.pricing import calculate_line_item
+from ..services.quote_persistence import (
     create_quote_project,
     create_quote_run,
     save_line_items,
     finalize_quote_run,
 )
-from quote_backend.services.category_mapper import derive_rate_category
+from ..services.category_mapper import derive_rate_category
 
 logger = get_logger(__name__)
 

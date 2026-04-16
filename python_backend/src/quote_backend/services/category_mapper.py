@@ -1,4 +1,4 @@
-from quote_backend.schemas import NormalizedPosition
+from ..schemas import NormalizedPosition
 
 
 def derive_rate_category(pos: NormalizedPosition) -> str:
@@ -65,4 +65,3 @@ def derive_rate_category(pos: NormalizedPosition) -> str:
         return "material_generic"
 
     return "material_generic"
-
